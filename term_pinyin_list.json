@@ -1,0 +1,3278 @@
+[
+  {
+    "term": "2型糖尿病",
+    "pinyin": "2 xing2 tang2 niao4 bing4",
+    "pinyin_tone": "2 xing2 tang2 niao4 bing4",
+    "length": 5
+  },
+  {
+    "term": "B超",
+    "pinyin": "B chao1",
+    "pinyin_tone": "B chao1",
+    "length": 2
+  },
+  {
+    "term": "一下子看不清",
+    "pinyin": "yi1 xia4 zi kan4 bu4 qing1",
+    "pinyin_tone": "yi1 xia4 zi kan4 bu4 qing1",
+    "length": 6
+  },
+  {
+    "term": "一个看成两个",
+    "pinyin": "yi2 ge4 kan4 cheng2 liang3 ge4",
+    "pinyin_tone": "yi2 ge4 kan4 cheng2 liang3 ge4",
+    "length": 6
+  },
+  {
+    "term": "一圈一圈的",
+    "pinyin": "yi1 quan1 yi1 quan1 de",
+    "pinyin_tone": "yi1 quan1 yi1 quan1 de",
+    "length": 5
+  },
+  {
+    "term": "一般",
+    "pinyin": "yi4 ban1",
+    "pinyin_tone": "yi4 ban1",
+    "length": 2
+  },
+  {
+    "term": "一般情况",
+    "pinyin": "yi4 ban1 qing2 kuang4",
+    "pinyin_tone": "yi4 ban1 qing2 kuang4",
+    "length": 4
+  },
+  {
+    "term": "不由自主流",
+    "pinyin": "bu4 you2 zi4 zhu3 liu2",
+    "pinyin_tone": "bu4 you2 zi4 zhu3 liu2",
+    "length": 5
+  },
+  {
+    "term": "专科检查",
+    "pinyin": "zhuan1 ke1 jian3 cha2",
+    "pinyin_tone": "zhuan1 ke1 jian3 cha2",
+    "length": 4
+  },
+  {
+    "term": "东西颜色变了",
+    "pinyin": "dong1 xi1 yan2 se4 bian4 le",
+    "pinyin_tone": "dong1 xi1 yan2 se4 bian4 le",
+    "length": 6
+  },
+  {
+    "term": "个人史",
+    "pinyin": "ge4 ren2 shi3",
+    "pinyin_tone": "ge4 ren2 shi3",
+    "length": 3
+  },
+  {
+    "term": "中央视野缺损",
+    "pinyin": "zhong1 yang1 shi4 ye3 que1 sun3",
+    "pinyin_tone": "zhong1 yang1 shi4 ye3 que1 sun3",
+    "length": 6
+  },
+  {
+    "term": "中心凹反光存",
+    "pinyin": "zhong1 xin1 ao1 fan3 guang1 cun2",
+    "pinyin_tone": "zhong1 xin1 ao1 fan3 guang1 cun2",
+    "length": 6
+  },
+  {
+    "term": "中心凹水肿",
+    "pinyin": "zhong1 xin1 ao1 shui3 zhong3",
+    "pinyin_tone": "zhong1 xin1 ao1 shui3 zhong3",
+    "length": 5
+  },
+  {
+    "term": "中心性浆液性",
+    "pinyin": "zhong1 xin1 xing4 jiang1 ye4 xing4",
+    "pinyin_tone": "zhong1 xin1 xing4 jiang1 ye4 xing4",
+    "length": 6
+  },
+  {
+    "term": "中心性浆液性脉络膜视网膜病变",
+    "pinyin": "zhong1 xin1 xing4 jiang1 ye4 xing4 mai4 luo4 mo2 shi4 wang3 mo2 bing4 bian4",
+    "pinyin_tone": "zhong1 xin1 xing4 jiang1 ye4 xing4 mai4 luo4 mo2 shi4 wang3 mo2 bing4 bian4",
+    "length": 14
+  },
+  {
+    "term": "中心暗点",
+    "pinyin": "zhong1 xin1 an4 dian3",
+    "pinyin_tone": "zhong1 xin1 an4 dian3",
+    "length": 4
+  },
+  {
+    "term": "中浆",
+    "pinyin": "zhong1 jiang1",
+    "pinyin_tone": "zhong1 jiang1",
+    "length": 2
+  },
+  {
+    "term": "为求进一步",
+    "pinyin": "wei4 qiu2 jin4 yi2 bu4",
+    "pinyin_tone": "wei4 qiu2 jin4 yi2 bu4",
+    "length": 5
+  },
+  {
+    "term": "为求进一步手",
+    "pinyin": "wei4 qiu2 jin4 yi2 bu4 shou3",
+    "pinyin_tone": "wei4 qiu2 jin4 yi2 bu4 shou3",
+    "length": 6
+  },
+  {
+    "term": "主诉",
+    "pinyin": "zhu3 su4",
+    "pinyin_tone": "zhu3 su4",
+    "length": 2
+  },
+  {
+    "term": "乳肉",
+    "pinyin": "ru3 rou4",
+    "pinyin_tone": "ru3 rou4",
+    "length": 2
+  },
+  {
+    "term": "二便",
+    "pinyin": "er4 bian4",
+    "pinyin_tone": "er4 bian4",
+    "length": 2
+  },
+  {
+    "term": "二便正常",
+    "pinyin": "er4 bian4 zheng4 chang2",
+    "pinyin_tone": "er4 bian4 zheng4 chang2",
+    "length": 4
+  },
+  {
+    "term": "人工晶体",
+    "pinyin": "ren2 gong1 jing1 ti3",
+    "pinyin_tone": "ren2 gong1 jing1 ti3",
+    "length": 4
+  },
+  {
+    "term": "人工晶体在位",
+    "pinyin": "ren2 gong1 jing1 ti3 zai4 wei4",
+    "pinyin_tone": "ren2 gong1 jing1 ti3 zai4 wei4",
+    "length": 6
+  },
+  {
+    "term": "人工晶体置入术",
+    "pinyin": "ren2 gong1 jing1 ti3 zhi4 ru4 shu4",
+    "pinyin_tone": "ren2 gong1 jing1 ti3 zhi4 ru4 shu4",
+    "length": 7
+  },
+  {
+    "term": "今来我院",
+    "pinyin": "jin1 lai2 wo3 yuan4",
+    "pinyin_tone": "jin1 lai2 wo3 yuan4",
+    "length": 4
+  },
+  {
+    "term": "今来我院门诊",
+    "pinyin": "jin1 lai2 wo3 yuan4 men2 zhen3",
+    "pinyin_tone": "jin1 lai2 wo3 yuan4 men2 zhen3",
+    "length": 6
+  },
+  {
+    "term": "传染病筛查",
+    "pinyin": "chuan2 ran3 bing4 shai1 cha2",
+    "pinyin_tone": "chuan2 ran3 bing4 shai1 cha2",
+    "length": 5
+  },
+  {
+    "term": "伤口愈合",
+    "pinyin": "shang1 kou3 yu4 he2",
+    "pinyin_tone": "shang1 kou3 yu4 he2",
+    "length": 4
+  },
+  {
+    "term": "伴异物感",
+    "pinyin": "ban4 yi4 wu4 gan3",
+    "pinyin_tone": "ban4 yi4 wu4 gan3",
+    "length": 4
+  },
+  {
+    "term": "伴视力下降",
+    "pinyin": "ban4 shi4 li4 xia4 jiang4",
+    "pinyin_tone": "ban4 shi4 li4 xia4 jiang4",
+    "length": 5
+  },
+  {
+    "term": "低眼压",
+    "pinyin": "di1 yan3 ya1",
+    "pinyin_tone": "di1 yan3 ya1",
+    "length": 3
+  },
+  {
+    "term": "住院治疗",
+    "pinyin": "zhu4 yuan4 zhi4 liao2",
+    "pinyin_tone": "zhu4 yuan4 zhi4 liao2",
+    "length": 4
+  },
+  {
+    "term": "体格检查",
+    "pinyin": "ti3 ge2 jian3 cha2",
+    "pinyin_tone": "ti3 ge2 jian3 cha2",
+    "length": 4
+  },
+  {
+    "term": "侵及",
+    "pinyin": "qin1 ji2",
+    "pinyin_tone": "qin1 ji2",
+    "length": 2
+  },
+  {
+    "term": "侵及角膜约",
+    "pinyin": "qin1 ji2 jiao3 mo2 yue1",
+    "pinyin_tone": "qin1 ji2 jiao3 mo2 yue1",
+    "length": 5
+  },
+  {
+    "term": "假性翼状胬肉",
+    "pinyin": "jia3 xing4 yi4 zhuang4 nu3 rou4",
+    "pinyin_tone": "jia3 xing4 yi4 zhuang4 nu3 rou4",
+    "length": 6
+  },
+  {
+    "term": "偏头痛",
+    "pinyin": "pian1 tou2 tong4",
+    "pinyin_tone": "pian1 tou2 tong4",
+    "length": 3
+  },
+  {
+    "term": "做白内障",
+    "pinyin": "zuo4 bai2 nei4 zhang4",
+    "pinyin_tone": "zuo4 bai2 nei4 zhang4",
+    "length": 4
+  },
+  {
+    "term": "像隔着东西看",
+    "pinyin": "xiang4 ge2 zhe dong1 xi1 kan4",
+    "pinyin_tone": "xiang4 ge2 zhe dong1 xi1 kan4",
+    "length": 6
+  },
+  {
+    "term": "充血",
+    "pinyin": "chong1 xue4",
+    "pinyin_tone": "chong1 xue4",
+    "length": 2
+  },
+  {
+    "term": "先天性白内障",
+    "pinyin": "xian1 tian1 xing4 bai2 nei4 zhang4",
+    "pinyin_tone": "xian1 tian1 xing4 bai2 nei4 zhang4",
+    "length": 6
+  },
+  {
+    "term": "先天白内障",
+    "pinyin": "xian1 tian1 bai2 nei4 zhang4",
+    "pinyin_tone": "xian1 tian1 bai2 nei4 zhang4",
+    "length": 5
+  },
+  {
+    "term": "光反射灵敏",
+    "pinyin": "guang1 fan3 she4 ling2 min3",
+    "pinyin_tone": "guang1 fan3 she4 ling2 min3",
+    "length": 5
+  },
+  {
+    "term": "光学相干断层扫描",
+    "pinyin": "guang1 xue2 xiang1 gan1 duan4 ceng2 sao3 miao2",
+    "pinyin_tone": "guang1 xue2 xiang1 gan1 duan4 ceng2 sao3 miao2",
+    "length": 8
+  },
+  {
+    "term": "光学相干断层扫描血管成像",
+    "pinyin": "guang1 xue2 xiang1 gan1 duan4 ceng2 sao3 miao2 xue4 guan3 cheng2 xiang4",
+    "pinyin_tone": "guang1 xue2 xiang1 gan1 duan4 ceng2 sao3 miao2 xue4 guan3 cheng2 xiang4",
+    "length": 12
+  },
+  {
+    "term": "光学眼轴测量仪",
+    "pinyin": "guang1 xue2 yan3 zhou2 ce4 liang2 yi2",
+    "pinyin_tone": "guang1 xue2 yan3 zhou2 ce4 liang2 yi2",
+    "length": 7
+  },
+  {
+    "term": "光定位",
+    "pinyin": "guang1 ding4 wei4",
+    "pinyin_tone": "guang1 ding4 wei4",
+    "length": 3
+  },
+  {
+    "term": "光感",
+    "pinyin": "guang1 gan3",
+    "pinyin_tone": "guang1 gan3",
+    "length": 2
+  },
+  {
+    "term": "入院诊断",
+    "pinyin": "ru4 yuan4 zhen3 duan4",
+    "pinyin_tone": "ru4 yuan4 zhen3 duan4",
+    "length": 4
+  },
+  {
+    "term": "全白了",
+    "pinyin": "quan2 bai2 le",
+    "pinyin_tone": "quan2 bai2 le",
+    "length": 3
+  },
+  {
+    "term": "全身",
+    "pinyin": "quan2 shen1",
+    "pinyin_tone": "quan2 shen1",
+    "length": 2
+  },
+  {
+    "term": "其他",
+    "pinyin": "qi2 ta1",
+    "pinyin_tone": "qi2 ta1",
+    "length": 2
+  },
+  {
+    "term": "内眦",
+    "pinyin": "nei4 zi4",
+    "pinyin_tone": "nei4 zi4",
+    "length": 2
+  },
+  {
+    "term": "内眦赘片",
+    "pinyin": "nei4 zi4 zhui4 pian4",
+    "pinyin_tone": "nei4 zi4 zhui4 pian4",
+    "length": 4
+  },
+  {
+    "term": "内眦部",
+    "pinyin": "nei4 zi4 bu4",
+    "pinyin_tone": "nei4 zi4 bu4",
+    "length": 3
+  },
+  {
+    "term": "冠心病",
+    "pinyin": "guan1 xin1 bing4",
+    "pinyin_tone": "guan1 xin1 bing4",
+    "length": 3
+  },
+  {
+    "term": "凝血功能",
+    "pinyin": "ning2 xue4 gong1 neng2",
+    "pinyin_tone": "ning2 xue4 gong1 neng2",
+    "length": 4
+  },
+  {
+    "term": "出血",
+    "pinyin": "chu1 xie3",
+    "pinyin_tone": "chu1 xie3",
+    "length": 2
+  },
+  {
+    "term": "出院医嘱",
+    "pinyin": "chu1 yuan4 yi1 zhu3",
+    "pinyin_tone": "chu1 yuan4 yi1 zhu3",
+    "length": 4
+  },
+  {
+    "term": "出院情况",
+    "pinyin": "chu1 yuan4 qing2 kuang4",
+    "pinyin_tone": "chu1 yuan4 qing2 kuang4",
+    "length": 4
+  },
+  {
+    "term": "出院诊断",
+    "pinyin": "chu1 yuan4 zhen3 duan4",
+    "pinyin_tone": "chu1 yuan4 zhen3 duan4",
+    "length": 4
+  },
+  {
+    "term": "分支静脉阻塞",
+    "pinyin": "fen1 zhi1 jing4 mai4 zu3 se4",
+    "pinyin_tone": "fen1 zhi1 jing4 mai4 zu3 se4",
+    "length": 6
+  },
+  {
+    "term": "分泌物增多",
+    "pinyin": "fen1 mi4 wu4 zeng1 duo1",
+    "pinyin_tone": "fen1 mi4 wu4 zeng1 duo1",
+    "length": 5
+  },
+  {
+    "term": "分泌物多",
+    "pinyin": "fen1 mi4 wu4 duo1",
+    "pinyin_tone": "fen1 mi4 wu4 duo1",
+    "length": 4
+  },
+  {
+    "term": "初如",
+    "pinyin": "chu1 ru2",
+    "pinyin_tone": "chu1 ru2",
+    "length": 2
+  },
+  {
+    "term": "初步诊断",
+    "pinyin": "chu1 bu4 zhen3 duan4",
+    "pinyin_tone": "chu1 bu4 zhen3 duan4",
+    "length": 4
+  },
+  {
+    "term": "剂状",
+    "pinyin": "ji4 zhuang4",
+    "pinyin_tone": "ji4 zhuang4",
+    "length": 2
+  },
+  {
+    "term": "前房",
+    "pinyin": "qian2 fang2",
+    "pinyin_tone": "qian2 fang2",
+    "length": 2
+  },
+  {
+    "term": "前房形成",
+    "pinyin": "qian2 fang2 xing2 cheng2",
+    "pinyin_tone": "qian2 fang2 xing2 cheng2",
+    "length": 4
+  },
+  {
+    "term": "前房积血",
+    "pinyin": "qian2 fang2 ji1 xue4",
+    "pinyin_tone": "qian2 fang2 ji1 xue4",
+    "length": 4
+  },
+  {
+    "term": "前房角",
+    "pinyin": "qian2 fang2 jiao3",
+    "pinyin_tone": "qian2 fang2 jiao3",
+    "length": 3
+  },
+  {
+    "term": "剧烈恶心呕吐",
+    "pinyin": "ju4 lie4 e3 xin1 ou3 tu4",
+    "pinyin_tone": "ju4 lie4 e3 xin1 ou3 tu4",
+    "length": 6
+  },
+  {
+    "term": "割攀睛",
+    "pinyin": "ge1 pan1 jing1",
+    "pinyin_tone": "ge1 pan1 jing1",
+    "length": 3
+  },
+  {
+    "term": "割胬肉",
+    "pinyin": "ge1 nu3 rou4",
+    "pinyin_tone": "ge1 nu3 rou4",
+    "length": 3
+  },
+  {
+    "term": "半边头痛",
+    "pinyin": "ban4 bian1 tou2 tong4",
+    "pinyin_tone": "ban4 bian1 tou2 tong4",
+    "length": 4
+  },
+  {
+    "term": "单眼复视",
+    "pinyin": "dan1 yan3 fu4 shi4",
+    "pinyin_tone": "dan1 yan3 fu4 shi4",
+    "length": 4
+  },
+  {
+    "term": "压冠心病史",
+    "pinyin": "ya1 guan1 xin1 bing4 shi3",
+    "pinyin_tone": "ya1 guan1 xin1 bing4 shi3",
+    "length": 5
+  },
+  {
+    "term": "原发性高血压",
+    "pinyin": "yuan2 fa1 xing4 gao1 xue4 ya1",
+    "pinyin_tone": "yuan2 fa1 xing4 gao1 xue4 ya1",
+    "length": 6
+  },
+  {
+    "term": "双氯芬酸钠",
+    "pinyin": "shuang1 lv4 fen1 suan1 na4",
+    "pinyin_tone": "shuang1 lv4 fen1 suan1 na4",
+    "length": 5
+  },
+  {
+    "term": "双眼复视",
+    "pinyin": "shuang1 yan3 fu4 shi4",
+    "pinyin_tone": "shuang1 yan3 fu4 shi4",
+    "length": 4
+  },
+  {
+    "term": "双眼）",
+    "pinyin": "shuang1 yan3 ",
+    "pinyin_tone": "shuang1 yan3 ）",
+    "length": 3
+  },
+  {
+    "term": "发散",
+    "pinyin": "fa1 san4",
+    "pinyin_tone": "fa1 san4",
+    "length": 2
+  },
+  {
+    "term": "发病以来",
+    "pinyin": "fa1 bing4 yi3 lai2",
+    "pinyin_tone": "fa1 bing4 yi3 lai2",
+    "length": 4
+  },
+  {
+    "term": "发病以来精神",
+    "pinyin": "fa1 bing4 yi3 lai2 jing1 shen2",
+    "pinyin_tone": "fa1 bing4 yi3 lai2 jing1 shen2",
+    "length": 6
+  },
+  {
+    "term": "发黄发暗",
+    "pinyin": "fa1 huang2 fa1 an4",
+    "pinyin_tone": "fa1 huang2 fa1 an4",
+    "length": 4
+  },
+  {
+    "term": "口服",
+    "pinyin": "kou3 fu2",
+    "pinyin_tone": "kou3 fu2",
+    "length": 2
+  },
+  {
+    "term": "另一只眼也有白内障",
+    "pinyin": "ling4 yi1 zhi1 yan3 ye3 you3 bai2 nei4 zhang4",
+    "pinyin_tone": "ling4 yi1 zhi1 yan3 ye3 you3 bai2 nei4 zhang4",
+    "length": 9
+  },
+  {
+    "term": "右眼年龄相关",
+    "pinyin": "you4 yan3 nian2 ling2 xiang1 guan1",
+    "pinyin_tone": "you4 yan3 nian2 ling2 xiang1 guan1",
+    "length": 6
+  },
+  {
+    "term": "右眼视物变形",
+    "pinyin": "you4 yan3 shi4 wu4 bian4 xing2",
+    "pinyin_tone": "you4 yan3 shi4 wu4 bian4 xing2",
+    "length": 6
+  },
+  {
+    "term": "吃什么吐什么",
+    "pinyin": "chi1 shen2 me tu3 shen2 me",
+    "pinyin_tone": "chi1 shen2 me tu3 shen2 me",
+    "length": 6
+  },
+  {
+    "term": "同侧头痛（青光眼相关）",
+    "pinyin": "tong2 ce4 tou2 tong4  qing1 guang1 yan3 xiang1 guan1 ",
+    "pinyin_tone": "tong2 ce4 tou2 tong4 （ qing1 guang1 yan3 xiang1 guan1 ）",
+    "length": 11
+  },
+  {
+    "term": "后发障",
+    "pinyin": "hou4 fa1 zhang4",
+    "pinyin_tone": "hou4 fa1 zhang4",
+    "length": 3
+  },
+  {
+    "term": "后囊混浊",
+    "pinyin": "hou4 nang2 hun4 zhuo2",
+    "pinyin_tone": "hou4 nang2 hun4 zhuo2",
+    "length": 4
+  },
+  {
+    "term": "后囊白内障",
+    "pinyin": "hou4 nang2 bai2 nei4 zhang4",
+    "pinyin_tone": "hou4 nang2 bai2 nei4 zhang4",
+    "length": 5
+  },
+  {
+    "term": "后房",
+    "pinyin": "hou4 fang2",
+    "pinyin_tone": "hou4 fang2",
+    "length": 2
+  },
+  {
+    "term": "否认",
+    "pinyin": "fou3 ren4",
+    "pinyin_tone": "fou3 ren4",
+    "length": 2
+  },
+  {
+    "term": "吲哚青绿血管造影",
+    "pinyin": "yin3 duo3 qing1 lv4 xue4 guan3 zao4 ying3",
+    "pinyin_tone": "yin3 duo3 qing1 lv4 xue4 guan3 zao4 ying3",
+    "length": 8
+  },
+  {
+    "term": "呈渐进性",
+    "pinyin": "cheng2 jian4 jin4 xing4",
+    "pinyin_tone": "cheng2 jian4 jin4 xing4",
+    "length": 4
+  },
+  {
+    "term": "呈进行性",
+    "pinyin": "cheng2 jin4 xing2 xing4",
+    "pinyin_tone": "cheng2 jin4 xing2 xing4",
+    "length": 4
+  },
+  {
+    "term": "呕吐",
+    "pinyin": "ou3 tu4",
+    "pinyin_tone": "ou3 tu4",
+    "length": 2
+  },
+  {
+    "term": "商品名",
+    "pinyin": "shang1 pin3 ming2",
+    "pinyin_tone": "shang1 pin3 ming2",
+    "length": 3
+  },
+  {
+    "term": "囊外摘除",
+    "pinyin": "nang2 wai4 zhai1 chu2",
+    "pinyin_tone": "nang2 wai4 zhai1 chu2",
+    "length": 4
+  },
+  {
+    "term": "囊膜混浊",
+    "pinyin": "nang2 mo2 hun4 zhuo2",
+    "pinyin_tone": "nang2 mo2 hun4 zhuo2",
+    "length": 4
+  },
+  {
+    "term": "囊袋",
+    "pinyin": "nang2 dai4",
+    "pinyin_tone": "nang2 dai4",
+    "length": 2
+  },
+  {
+    "term": "地塞米松玻璃体腔植入剂",
+    "pinyin": "di4 sai1 mi3 song1 bo1 li2 ti3 qiang1 zhi2 ru4 ji4",
+    "pinyin_tone": "di4 sai1 mi3 song1 bo1 li2 ti3 qiang1 zhi2 ru4 ji4",
+    "length": 11
+  },
+  {
+    "term": "填写区",
+    "pinyin": "tian2 xie3 qu1",
+    "pinyin_tone": "tian2 xie3 qu1",
+    "length": 3
+  },
+  {
+    "term": "复发性翼状胬肉",
+    "pinyin": "fu4 fa1 xing4 yi4 zhuang4 nu3 rou4",
+    "pinyin_tone": "fu4 fa1 xing4 yi4 zhuang4 nu3 rou4",
+    "length": 7
+  },
+  {
+    "term": "复发性胬肉",
+    "pinyin": "fu4 fa1 xing4 nu3 rou4",
+    "pinyin_tone": "fu4 fa1 xing4 nu3 rou4",
+    "length": 5
+  },
+  {
+    "term": "复方托吡卡胺",
+    "pinyin": "fu4 fang1 tuo1 bi3 ka3 an4",
+    "pinyin_tone": "fu4 fang1 tuo1 bi3 ka3 an4",
+    "length": 6
+  },
+  {
+    "term": "复查",
+    "pinyin": "fu4 cha2",
+    "pinyin_tone": "fu4 cha2",
+    "length": 2
+  },
+  {
+    "term": "复视",
+    "pinyin": "fu4 shi4",
+    "pinyin_tone": "fu4 shi4",
+    "length": 2
+  },
+  {
+    "term": "复视（单眼",
+    "pinyin": "fu4 shi4  dan1 yan3",
+    "pinyin_tone": "fu4 shi4 （ dan1 yan3",
+    "length": 5
+  },
+  {
+    "term": "外伤性白内障",
+    "pinyin": "wai4 shang1 xing4 bai2 nei4 zhang4",
+    "pinyin_tone": "wai4 shang1 xing4 bai2 nei4 zhang4",
+    "length": 6
+  },
+  {
+    "term": "外用",
+    "pinyin": "wai4 yong4",
+    "pinyin_tone": "wai4 yong4",
+    "length": 2
+  },
+  {
+    "term": "外眦",
+    "pinyin": "wai4 zi4",
+    "pinyin_tone": "wai4 zi4",
+    "length": 2
+  },
+  {
+    "term": "外眦赘片",
+    "pinyin": "wai4 zi4 zhui4 pian4",
+    "pinyin_tone": "wai4 zi4 zhui4 pian4",
+    "length": 4
+  },
+  {
+    "term": "外眦部",
+    "pinyin": "wai4 zi4 bu4",
+    "pinyin_tone": "wai4 zi4 bu4",
+    "length": 3
+  },
+  {
+    "term": "外院就诊",
+    "pinyin": "wai4 yuan4 jiu4 zhen3",
+    "pinyin_tone": "wai4 yuan4 jiu4 zhen3",
+    "length": 4
+  },
+  {
+    "term": "夜盲",
+    "pinyin": "ye4 mang2",
+    "pinyin_tone": "ye4 mang2",
+    "length": 2
+  },
+  {
+    "term": "头晕",
+    "pinyin": "tou2 yun1",
+    "pinyin_tone": "tou2 yun1",
+    "length": 2
+  },
+  {
+    "term": "头部",
+    "pinyin": "tou2 bu4",
+    "pinyin_tone": "tou2 bu4",
+    "length": 2
+  },
+  {
+    "term": "妥布霉素",
+    "pinyin": "tuo3 bu4 mei2 su4",
+    "pinyin_tone": "tuo3 bu4 mei2 su4",
+    "length": 4
+  },
+  {
+    "term": "妥布霉素地塞",
+    "pinyin": "tuo3 bu4 mei2 su4 di4 sai1",
+    "pinyin_tone": "tuo3 bu4 mei2 su4 di4 sai1",
+    "length": 6
+  },
+  {
+    "term": "妥布霉素地塞米松",
+    "pinyin": "tuo3 bu4 mei2 su4 di4 sai1 mi3 song1",
+    "pinyin_tone": "tuo3 bu4 mei2 su4 di4 sai1 mi3 song1",
+    "length": 8
+  },
+  {
+    "term": "安维汀(Avastin)",
+    "pinyin": "an1 wei2 ting1 (Avastin)",
+    "pinyin_tone": "an1 wei2 ting1 (Avastin)",
+    "length": 12
+  },
+  {
+    "term": "家族史",
+    "pinyin": "jia1 zu2 shi3",
+    "pinyin_tone": "jia1 zu2 shi3",
+    "length": 3
+  },
+  {
+    "term": "小孔视力",
+    "pinyin": "xiao3 kong3 shi4 li4",
+    "pinyin_tone": "xiao3 kong3 shi4 li4",
+    "length": 4
+  },
+  {
+    "term": "小梁切除术",
+    "pinyin": "xiao3 liang2 qie1 chu2 shu4",
+    "pinyin_tone": "xiao3 liang2 qie1 chu2 shu4",
+    "length": 5
+  },
+  {
+    "term": "尚可",
+    "pinyin": "shang4 ke3",
+    "pinyin_tone": "shang4 ke3",
+    "length": 2
+  },
+  {
+    "term": "就诊",
+    "pinyin": "jiu4 zhen3",
+    "pinyin_tone": "jiu4 zhen3",
+    "length": 2
+  },
+  {
+    "term": "居中",
+    "pinyin": "ju1 zhong1",
+    "pinyin_tone": "ju1 zhong1",
+    "length": 2
+  },
+  {
+    "term": "屈光不正",
+    "pinyin": "qu1 guang1 bu4 zheng4",
+    "pinyin_tone": "qu1 guang1 bu4 zheng4",
+    "length": 4
+  },
+  {
+    "term": "左氧氟沙星",
+    "pinyin": "zuo3 yang3 fu2 sha1 xing1",
+    "pinyin_tone": "zuo3 yang3 fu2 sha1 xing1",
+    "length": 5
+  },
+  {
+    "term": "左眼内眦部赘",
+    "pinyin": "zuo3 yan3 nei4 zi4 bu4 zhui4",
+    "pinyin_tone": "zuo3 yan3 nei4 zi4 bu4 zhui4",
+    "length": 6
+  },
+  {
+    "term": "左眼翼状胬肉",
+    "pinyin": "zuo3 yan3 yi4 zhuang4 nu3 rou4",
+    "pinyin_tone": "zuo3 yan3 yi4 zhuang4 nu3 rou4",
+    "length": 6
+  },
+  {
+    "term": "巩膜",
+    "pinyin": "gong3 mo2",
+    "pinyin_tone": "gong3 mo2",
+    "length": 2
+  },
+  {
+    "term": "已婚",
+    "pinyin": "yi3 hun1",
+    "pinyin_tone": "yi3 hun1",
+    "length": 2
+  },
+  {
+    "term": "干巴",
+    "pinyin": "gan1 ba",
+    "pinyin_tone": "gan1 ba",
+    "length": 2
+  },
+  {
+    "term": "干性AMD",
+    "pinyin": "gan4 xing4 AMD",
+    "pinyin_tone": "gan4 xing4 AMD",
+    "length": 5
+  },
+  {
+    "term": "干性黄斑变性",
+    "pinyin": "gan4 xing4 huang2 ban1 bian4 xing4",
+    "pinyin_tone": "gan4 xing4 huang2 ban1 bian4 xing4",
+    "length": 6
+  },
+  {
+    "term": "干涩",
+    "pinyin": "gan1 se4",
+    "pinyin_tone": "gan1 se4",
+    "length": 2
+  },
+  {
+    "term": "干眼症",
+    "pinyin": "gan4 yan3 zheng4",
+    "pinyin_tone": "gan4 yan3 zheng4",
+    "length": 3
+  },
+  {
+    "term": "年龄相关性后囊下白内障",
+    "pinyin": "nian2 ling2 xiang1 guan1 xing4 hou4 nang2 xia4 bai2 nei4 zhang4",
+    "pinyin_tone": "nian2 ling2 xiang1 guan1 xing4 hou4 nang2 xia4 bai2 nei4 zhang4",
+    "length": 11
+  },
+  {
+    "term": "年龄相关性核性白内障",
+    "pinyin": "nian2 ling2 xiang1 guan1 xing4 he2 xing4 bai2 nei4 zhang4",
+    "pinyin_tone": "nian2 ling2 xiang1 guan1 xing4 he2 xing4 bai2 nei4 zhang4",
+    "length": 10
+  },
+  {
+    "term": "年龄相关性白内障",
+    "pinyin": "nian2 ling2 xiang1 guan1 xing4 bai2 nei4 zhang4",
+    "pinyin_tone": "nian2 ling2 xiang1 guan1 xing4 bai2 nei4 zhang4",
+    "length": 8
+  },
+  {
+    "term": "年龄相关性白内障（对侧眼）",
+    "pinyin": "nian2 ling2 xiang1 guan1 xing4 bai2 nei4 zhang4  dui4 ce4 yan3 ",
+    "pinyin_tone": "nian2 ling2 xiang1 guan1 xing4 bai2 nei4 zhang4 （ dui4 ce4 yan3 ）",
+    "length": 13
+  },
+  {
+    "term": "年龄相关性皮质性白内障",
+    "pinyin": "nian2 ling2 xiang1 guan1 xing4 pi2 zhi4 xing4 bai2 nei4 zhang4",
+    "pinyin_tone": "nian2 ling2 xiang1 guan1 xing4 pi2 zhi4 xing4 bai2 nei4 zhang4",
+    "length": 11
+  },
+  {
+    "term": "年龄相关性黄",
+    "pinyin": "nian2 ling2 xiang1 guan1 xing4 huang2",
+    "pinyin_tone": "nian2 ling2 xiang1 guan1 xing4 huang2",
+    "length": 6
+  },
+  {
+    "term": "年龄相关性黄斑变性",
+    "pinyin": "nian2 ling2 xiang1 guan1 xing4 huang2 ban1 bian4 xing4",
+    "pinyin_tone": "nian2 ling2 xiang1 guan1 xing4 huang2 ban1 bian4 xing4",
+    "length": 9
+  },
+  {
+    "term": "并发性白内障",
+    "pinyin": "bing4 fa1 xing4 bai2 nei4 zhang4",
+    "pinyin_tone": "bing4 fa1 xing4 bai2 nei4 zhang4",
+    "length": 6
+  },
+  {
+    "term": "庆及",
+    "pinyin": "qing4 ji2",
+    "pinyin_tone": "qing4 ji2",
+    "length": 2
+  },
+  {
+    "term": "康柏西普",
+    "pinyin": "kang1 bai3 xi1 pu3",
+    "pinyin_tone": "kang1 bai3 xi1 pu3",
+    "length": 4
+  },
+  {
+    "term": "康柏西普玻璃体腔注射",
+    "pinyin": "kang1 bai3 xi1 pu3 bo1 li2 ti3 qiang1 zhu4 she4",
+    "pinyin_tone": "kang1 bai3 xi1 pu3 bo1 li2 ti3 qiang1 zhu4 she4",
+    "length": 10
+  },
+  {
+    "term": "异常",
+    "pinyin": "yi4 chang2",
+    "pinyin_tone": "yi4 chang2",
+    "length": 2
+  },
+  {
+    "term": "异物",
+    "pinyin": "yi4 wu4",
+    "pinyin_tone": "yi4 wu4",
+    "length": 2
+  },
+  {
+    "term": "异物感",
+    "pinyin": "yi4 wu4 gan3",
+    "pinyin_tone": "yi4 wu4 gan3",
+    "length": 3
+  },
+  {
+    "term": "异状",
+    "pinyin": "yi4 zhuang4",
+    "pinyin_tone": "yi4 zhuang4",
+    "length": 2
+  },
+  {
+    "term": "形成良好",
+    "pinyin": "xing2 cheng2 liang2 hao3",
+    "pinyin_tone": "xing2 cheng2 liang2 hao3",
+    "length": 4
+  },
+  {
+    "term": "微血管瘤",
+    "pinyin": "wei1 xue4 guan3 liu2",
+    "pinyin_tone": "wei1 xue4 guan3 liu2",
+    "length": 4
+  },
+  {
+    "term": "心电图",
+    "pinyin": "xin1 dian4 tu2",
+    "pinyin_tone": "xin1 dian4 tu2",
+    "length": 3
+  },
+  {
+    "term": "心电监护",
+    "pinyin": "xin1 dian4 jian1 hu4",
+    "pinyin_tone": "xin1 dian4 jian1 hu4",
+    "length": 4
+  },
+  {
+    "term": "心肌缺血",
+    "pinyin": "xin1 ji1 que1 xue4",
+    "pinyin_tone": "xin1 ji1 que1 xue4",
+    "length": 4
+  },
+  {
+    "term": "必要时",
+    "pinyin": "bi4 yao4 shi2",
+    "pinyin_tone": "bi4 yao4 shi2",
+    "length": 3
+  },
+  {
+    "term": "怕光",
+    "pinyin": "pa4 guang1",
+    "pinyin_tone": "pa4 guang1",
+    "length": 2
+  },
+  {
+    "term": "性白内障",
+    "pinyin": "xing4 bai2 nei4 zhang4",
+    "pinyin_tone": "xing4 bai2 nei4 zhang4",
+    "length": 4
+  },
+  {
+    "term": "息肉状脉络膜血管病变",
+    "pinyin": "xi1 rou4 zhuang4 mai4 luo4 mo2 xue4 guan3 bing4 bian4",
+    "pinyin_tone": "xi1 rou4 zhuang4 mai4 luo4 mo2 xue4 guan3 bing4 bian4",
+    "length": 10
+  },
+  {
+    "term": "恶心呕吐（排除急闭青）",
+    "pinyin": "e3 xin1 ou3 tu4  pai2 chu2 ji2 bi4 qing1 ",
+    "pinyin_tone": "e3 xin1 ou3 tu4 （ pai2 chu2 ji2 bi4 qing1 ）",
+    "length": 11
+  },
+  {
+    "term": "恶心想吐",
+    "pinyin": "e3 xin1 xiang3 tu3",
+    "pinyin_tone": "e3 xin1 xiang3 tu3",
+    "length": 4
+  },
+  {
+    "term": "患者约",
+    "pinyin": "huan4 zhe3 yue1",
+    "pinyin_tone": "huan4 zhe3 yue1",
+    "length": 3
+  },
+  {
+    "term": "悬韧带",
+    "pinyin": "xuan2 ren4 dai4",
+    "pinyin_tone": "xuan2 ren4 dai4",
+    "length": 3
+  },
+  {
+    "term": "意识状态",
+    "pinyin": "yi4 shi2 zhuang4 tai4",
+    "pinyin_tone": "yi4 shi2 zhuang4 tai4",
+    "length": 4
+  },
+  {
+    "term": "成熟期年龄相关性白内障",
+    "pinyin": "cheng2 shu2 ji1 nian2 ling2 xiang1 guan1 xing4 bai2 nei4 zhang4",
+    "pinyin_tone": "cheng2 shu2 ji1 nian2 ling2 xiang1 guan1 xing4 bai2 nei4 zhang4",
+    "length": 11
+  },
+  {
+    "term": "戴镜视力",
+    "pinyin": "dai4 jing4 shi4 li4",
+    "pinyin_tone": "dai4 jing4 shi4 li4",
+    "length": 4
+  },
+  {
+    "term": "房角",
+    "pinyin": "fang2 jiao3",
+    "pinyin_tone": "fang2 jiao3",
+    "length": 2
+  },
+  {
+    "term": "房角关闭",
+    "pinyin": "fang2 jiao3 guan1 bi4",
+    "pinyin_tone": "fang2 jiao3 guan1 bi4",
+    "length": 4
+  },
+  {
+    "term": "房角开放",
+    "pinyin": "fang2 jiao3 kai1 fang4",
+    "pinyin_tone": "fang2 jiao3 kai1 fang4",
+    "length": 4
+  },
+  {
+    "term": "手动",
+    "pinyin": "shou3 dong4",
+    "pinyin_tone": "shou3 dong4",
+    "length": 2
+  },
+  {
+    "term": "打Ozurdex",
+    "pinyin": "da3 Ozurdex",
+    "pinyin_tone": "da3 Ozurdex",
+    "length": 8
+  },
+  {
+    "term": "打康柏西普",
+    "pinyin": "da3 kang1 bai3 xi1 pu3",
+    "pinyin_tone": "da3 kang1 bai3 xi1 pu3",
+    "length": 5
+  },
+  {
+    "term": "打抗VEGF",
+    "pinyin": "da3 kang4 VEGF",
+    "pinyin_tone": "da3 kang4 VEGF",
+    "length": 6
+  },
+  {
+    "term": "打朗沐",
+    "pinyin": "da3 lang3 mu4",
+    "pinyin_tone": "da3 lang3 mu4",
+    "length": 3
+  },
+  {
+    "term": "打激素缓释剂",
+    "pinyin": "da3 ji1 su4 huan3 shi4 ji4",
+    "pinyin_tone": "da3 ji1 su4 huan3 shi4 ji4",
+    "length": 6
+  },
+  {
+    "term": "打艾力雅(Eylea)",
+    "pinyin": "da3 ai4 li4 ya3 (Eylea)",
+    "pinyin_tone": "da3 ai4 li4 ya3 (Eylea)",
+    "length": 11
+  },
+  {
+    "term": "打诺适得(Lucentis)",
+    "pinyin": "da3 nuo4 shi4 de2 (Lucentis)",
+    "pinyin_tone": "da3 nuo4 shi4 de2 (Lucentis)",
+    "length": 14
+  },
+  {
+    "term": "打过眼",
+    "pinyin": "da3 guo4 yan3",
+    "pinyin_tone": "da3 guo4 yan3",
+    "length": 3
+  },
+  {
+    "term": "打阿柏西普",
+    "pinyin": "da3 a1 bai3 xi1 pu3",
+    "pinyin_tone": "da3 a1 bai3 xi1 pu3",
+    "length": 5
+  },
+  {
+    "term": "打雷珠单抗",
+    "pinyin": "da3 lei2 zhu1 dan1 kang4",
+    "pinyin_tone": "da3 lei2 zhu1 dan1 kang4",
+    "length": 5
+  },
+  {
+    "term": "抗VEGF治疗",
+    "pinyin": "kang4 VEGF zhi4 liao2",
+    "pinyin_tone": "kang4 VEGF zhi4 liao2",
+    "length": 7
+  },
+  {
+    "term": "抗VEGF药物玻璃体腔注射",
+    "pinyin": "kang4 VEGF yao4 wu4 bo1 li2 ti3 qiang1 zhu4 she4",
+    "pinyin_tone": "kang4 VEGF yao4 wu4 bo1 li2 ti3 qiang1 zhu4 she4",
+    "length": 13
+  },
+  {
+    "term": "指数",
+    "pinyin": "zhi3 shu4",
+    "pinyin_tone": "zhi3 shu4",
+    "length": 2
+  },
+  {
+    "term": "描述",
+    "pinyin": "miao2 shu4",
+    "pinyin_tone": "miao2 shu4",
+    "length": 2
+  },
+  {
+    "term": "摘除",
+    "pinyin": "zhai1 chu2",
+    "pinyin_tone": "zhai1 chu2",
+    "length": 2
+  },
+  {
+    "term": "攀睛",
+    "pinyin": "pan1 jing1",
+    "pinyin_tone": "pan1 jing1",
+    "length": 2
+  },
+  {
+    "term": "收入日间病区",
+    "pinyin": "shou1 ru4 ri4 jian1 bing4 qu1",
+    "pinyin_tone": "shou1 ru4 ri4 jian1 bing4 qu1",
+    "length": 6
+  },
+  {
+    "term": "收入院",
+    "pinyin": "shou1 ru4 yuan4",
+    "pinyin_tone": "shou1 ru4 yuan4",
+    "length": 3
+  },
+  {
+    "term": "放过支架",
+    "pinyin": "fang4 guo4 zhi1 jia4",
+    "pinyin_tone": "fang4 guo4 zhi1 jia4",
+    "length": 4
+  },
+  {
+    "term": "散光",
+    "pinyin": "san3 guang1",
+    "pinyin_tone": "san3 guang1",
+    "length": 2
+  },
+  {
+    "term": "数值范围",
+    "pinyin": "shu4 zhi2 fan4 wei2",
+    "pinyin_tone": "shu4 zhi2 fan4 wei2",
+    "length": 4
+  },
+  {
+    "term": "斑变性",
+    "pinyin": "ban1 bian4 xing4",
+    "pinyin_tone": "ban1 bian4 xing4",
+    "length": 3
+  },
+  {
+    "term": "新生血管",
+    "pinyin": "xin1 sheng1 xue4 guan3",
+    "pinyin_tone": "xin1 sheng1 xue4 guan3",
+    "length": 4
+  },
+  {
+    "term": "无倾斜",
+    "pinyin": "wu2 qing1 xie2",
+    "pinyin_tone": "wu2 qing1 xie2",
+    "length": 3
+  },
+  {
+    "term": "无充血",
+    "pinyin": "wu2 chong1 xue4",
+    "pinyin_tone": "wu2 chong1 xue4",
+    "length": 3
+  },
+  {
+    "term": "无内外翻",
+    "pinyin": "wu2 nei4 wai4 fan1",
+    "pinyin_tone": "wu2 nei4 wai4 fan1",
+    "length": 4
+  },
+  {
+    "term": "无异常",
+    "pinyin": "wu2 yi4 chang2",
+    "pinyin_tone": "wu2 yi4 chang2",
+    "length": 3
+  },
+  {
+    "term": "无明显变化",
+    "pinyin": "wu2 ming2 xian3 bian4 hua4",
+    "pinyin_tone": "wu2 ming2 xian3 bian4 hua4",
+    "length": 5
+  },
+  {
+    "term": "无明显视力下",
+    "pinyin": "wu2 ming2 xian3 shi4 li4 xia4",
+    "pinyin_tone": "wu2 ming2 xian3 shi4 li4 xia4",
+    "length": 6
+  },
+  {
+    "term": "无明显视力下降",
+    "pinyin": "wu2 ming2 xian3 shi4 li4 xia4 jiang4",
+    "pinyin_tone": "wu2 ming2 xian3 shi4 li4 xia4 jiang4",
+    "length": 7
+  },
+  {
+    "term": "无明显诱因",
+    "pinyin": "wu2 ming2 xian3 you4 yin1",
+    "pinyin_tone": "wu2 ming2 xian3 you4 yin1",
+    "length": 5
+  },
+  {
+    "term": "无明显诱因下",
+    "pinyin": "wu2 ming2 xian3 you4 yin1 xia4",
+    "pinyin_tone": "wu2 ming2 xian3 you4 yin1 xia4",
+    "length": 6
+  },
+  {
+    "term": "无水肿",
+    "pinyin": "wu2 shui3 zhong3",
+    "pinyin_tone": "wu2 shui3 zhong3",
+    "length": 3
+  },
+  {
+    "term": "无特殊",
+    "pinyin": "wu2 te4 shu1",
+    "pinyin_tone": "wu2 te4 shu1",
+    "length": 3
+  },
+  {
+    "term": "无畏光流泪",
+    "pinyin": "wu2 wei4 guang1 liu2 lei4",
+    "pinyin_tone": "wu2 wei4 guang1 liu2 lei4",
+    "length": 5
+  },
+  {
+    "term": "无眩光",
+    "pinyin": "wu2 xuan4 guang1",
+    "pinyin_tone": "wu2 xuan4 guang1",
+    "length": 3
+  },
+  {
+    "term": "无眼痛",
+    "pinyin": "wu2 yan3 tong4",
+    "pinyin_tone": "wu2 yan3 tong4",
+    "length": 3
+  },
+  {
+    "term": "无眼红眼痛",
+    "pinyin": "wu2 yan3 hong2 yan3 tong4",
+    "pinyin_tone": "wu2 yan3 hong2 yan3 tong4",
+    "length": 5
+  },
+  {
+    "term": "无移位",
+    "pinyin": "wu2 yi2 wei4",
+    "pinyin_tone": "wu2 yi2 wei4",
+    "length": 3
+  },
+  {
+    "term": "无红肿",
+    "pinyin": "wu2 hong2 zhong3",
+    "pinyin_tone": "wu2 hong2 zhong3",
+    "length": 3
+  },
+  {
+    "term": "既往史",
+    "pinyin": "ji4 wang3 shi3",
+    "pinyin_tone": "ji4 wang3 shi3",
+    "length": 3
+  },
+  {
+    "term": "既往无",
+    "pinyin": "ji4 wang3 wu2",
+    "pinyin_tone": "ji4 wang3 wu2",
+    "length": 3
+  },
+  {
+    "term": "既往有",
+    "pinyin": "ji4 wang3 you3",
+    "pinyin_tone": "ji4 wang3 you3",
+    "length": 3
+  },
+  {
+    "term": "日间手术",
+    "pinyin": "ri4 jian1 shou3 shu4",
+    "pinyin_tone": "ri4 jian1 shou3 shu4",
+    "length": 4
+  },
+  {
+    "term": "明显(核呈黄褐色)",
+    "pinyin": "ming2 xian3 ( he2 cheng2 huang2 he4 se4 )",
+    "pinyin_tone": "ming2 xian3 ( he2 cheng2 huang2 he4 se4 )",
+    "length": 9
+  },
+  {
+    "term": "晚上不能出门",
+    "pinyin": "wan3 shang4 bu4 neng2 chu1 men2",
+    "pinyin_tone": "wan3 shang4 bu4 neng2 chu1 men2",
+    "length": 6
+  },
+  {
+    "term": "晚上看不见",
+    "pinyin": "wan3 shang4 kan4 bu2 jian4",
+    "pinyin_tone": "wan3 shang4 kan4 bu2 jian4",
+    "length": 5
+  },
+  {
+    "term": "晚上看灯有光圈",
+    "pinyin": "wan3 shang4 kan4 deng1 you3 guang1 quan1",
+    "pinyin_tone": "wan3 shang4 kan4 deng1 you3 guang1 quan1",
+    "length": 7
+  },
+  {
+    "term": "普拉洛芬",
+    "pinyin": "pu3 la1 luo4 fen1",
+    "pinyin_tone": "pu3 la1 luo4 fen1",
+    "length": 4
+  },
+  {
+    "term": "晶体皮质混浊",
+    "pinyin": "jing1 ti3 pi2 zhi4 hun4 zhuo2",
+    "pinyin_tone": "jing1 ti3 pi2 zhi4 hun4 zhuo2",
+    "length": 6
+  },
+  {
+    "term": "晶状体",
+    "pinyin": "jing1 zhuang4 ti3",
+    "pinyin_tone": "jing1 zhuang4 ti3",
+    "length": 3
+  },
+  {
+    "term": "曾于我院门诊",
+    "pinyin": "ceng2 yu2 wo3 yuan4 men2 zhen3",
+    "pinyin_tone": "ceng2 yu2 wo3 yuan4 men2 zhen3",
+    "length": 6
+  },
+  {
+    "term": "最佳矫正视力",
+    "pinyin": "zui4 jia1 jiao3 zheng4 shi4 li4",
+    "pinyin_tone": "zui4 jia1 jiao3 zheng4 shi4 li4",
+    "length": 6
+  },
+  {
+    "term": "有无眼红眼痛",
+    "pinyin": "you3 wu2 yan3 hong2 yan3 tong4",
+    "pinyin_tone": "you3 wu2 yan3 hong2 yan3 tong4",
+    "length": 6
+  },
+  {
+    "term": "有特殊",
+    "pinyin": "you3 te4 shu1",
+    "pinyin_tone": "you3 te4 shu1",
+    "length": 3
+  },
+  {
+    "term": "有线状物飘",
+    "pinyin": "you3 xian4 zhuang4 wu4 piao1",
+    "pinyin_tone": "you3 xian4 zhuang4 wu4 piao1",
+    "length": 5
+  },
+  {
+    "term": "有黑点挡着",
+    "pinyin": "you3 hei1 dian3 dang3 zhe",
+    "pinyin_tone": "you3 hei1 dian3 dang3 zhe",
+    "length": 5
+  },
+  {
+    "term": "朗沐",
+    "pinyin": "lang3 mu4",
+    "pinyin_tone": "lang3 mu4",
+    "length": 2
+  },
+  {
+    "term": "未熟期年龄相关性白内障",
+    "pinyin": "wei4 shu2 ji1 nian2 ling2 xiang1 guan1 xing4 bai2 nei4 zhang4",
+    "pinyin_tone": "wei4 shu2 ji1 nian2 ling2 xiang1 guan1 xing4 bai2 nei4 zhang4",
+    "length": 11
+  },
+  {
+    "term": "未见变性区",
+    "pinyin": "wei4 jian4 bian4 xing4 qu1",
+    "pinyin_tone": "wei4 jian4 bian4 xing4 qu1",
+    "length": 5
+  },
+  {
+    "term": "未见异常",
+    "pinyin": "wei4 jian4 yi4 chang2",
+    "pinyin_tone": "wei4 jian4 yi4 chang2",
+    "length": 4
+  },
+  {
+    "term": "未见明显异常",
+    "pinyin": "wei4 jian4 ming2 xian3 yi4 chang2",
+    "pinyin_tone": "wei4 jian4 ming2 xian3 yi4 chang2",
+    "length": 6
+  },
+  {
+    "term": "未见水肿",
+    "pinyin": "wei4 jian4 shui3 zhong3",
+    "pinyin_tone": "wei4 jian4 shui3 zhong3",
+    "length": 4
+  },
+  {
+    "term": "术后",
+    "pinyin": "shu4 hou4",
+    "pinyin_tone": "shu4 hou4",
+    "length": 2
+  },
+  {
+    "term": "术后恢复",
+    "pinyin": "shu4 hou4 hui1 fu4",
+    "pinyin_tone": "shu4 hou4 hui1 fu4",
+    "length": 4
+  },
+  {
+    "term": "术后第一天",
+    "pinyin": "shu4 hou4 di4 yi1 tian1",
+    "pinyin_tone": "shu4 hou4 di4 yi1 tian1",
+    "length": 5
+  },
+  {
+    "term": "术治疗收入日",
+    "pinyin": "shu4 zhi4 liao2 shou1 ru4 ri4",
+    "pinyin_tone": "shu4 zhi4 liao2 shou1 ru4 ri4",
+    "length": 6
+  },
+  {
+    "term": "术眼",
+    "pinyin": "shu4 yan3",
+    "pinyin_tone": "shu4 yan3",
+    "length": 2
+  },
+  {
+    "term": "杯盘比",
+    "pinyin": "bei1 pan2 bi3",
+    "pinyin_tone": "bei1 pan2 bi3",
+    "length": 3
+  },
+  {
+    "term": "极重度(核呈黑色)",
+    "pinyin": "ji2 zhong4 du4 ( he2 cheng2 hei1 se4 )",
+    "pinyin_tone": "ji2 zhong4 du4 ( he2 cheng2 hei1 se4 )",
+    "length": 9
+  },
+  {
+    "term": "核性混浊",
+    "pinyin": "he2 xing4 hun4 zhuo2",
+    "pinyin_tone": "he2 xing4 hun4 zhuo2",
+    "length": 4
+  },
+  {
+    "term": "格子样变性",
+    "pinyin": "ge2 zi yang4 bian4 xing4",
+    "pinyin_tone": "ge2 zi yang4 bian4 xing4",
+    "length": 5
+  },
+  {
+    "term": "棉绒斑",
+    "pinyin": "mian2 rong2 ban1",
+    "pinyin_tone": "mian2 rong2 ban1",
+    "length": 3
+  },
+  {
+    "term": "植片脱落",
+    "pinyin": "zhi2 pian4 tuo1 luo4",
+    "pinyin_tone": "zhi2 pian4 tuo1 luo4",
+    "length": 4
+  },
+  {
+    "term": "模拟医生口述",
+    "pinyin": "mo2 ni3 yi1 sheng1 kou3 shu4",
+    "pinyin_tone": "mo2 ni3 yi1 sheng1 kou3 shu4",
+    "length": 6
+  },
+  {
+    "term": "模糊",
+    "pinyin": "mo2 hu2",
+    "pinyin_tone": "mo2 hu2",
+    "length": 2
+  },
+  {
+    "term": "欠佳",
+    "pinyin": "qian4 jia1",
+    "pinyin_tone": "qian4 jia1",
+    "length": 2
+  },
+  {
+    "term": "正常范围",
+    "pinyin": "zheng4 chang2 fan4 wei2",
+    "pinyin_tone": "zheng4 chang2 fan4 wei2",
+    "length": 4
+  },
+  {
+    "term": "每周1次",
+    "pinyin": "mei3 zhou1 1 ci4",
+    "pinyin_tone": "mei3 zhou1 1 ci4",
+    "length": 4
+  },
+  {
+    "term": "每日",
+    "pinyin": "mei3 ri4",
+    "pinyin_tone": "mei3 ri4",
+    "length": 2
+  },
+  {
+    "term": "每日1次",
+    "pinyin": "mei3 ri4 1 ci4",
+    "pinyin_tone": "mei3 ri4 1 ci4",
+    "length": 4
+  },
+  {
+    "term": "每日2次",
+    "pinyin": "mei3 ri4 2 ci4",
+    "pinyin_tone": "mei3 ri4 2 ci4",
+    "length": 4
+  },
+  {
+    "term": "每日3次",
+    "pinyin": "mei3 ri4 3 ci4",
+    "pinyin_tone": "mei3 ri4 3 ci4",
+    "length": 4
+  },
+  {
+    "term": "每日4次",
+    "pinyin": "mei3 ri4 4 ci4",
+    "pinyin_tone": "mei3 ri4 4 ci4",
+    "length": 4
+  },
+  {
+    "term": "每日一次",
+    "pinyin": "mei3 ri4 yi1 ci4",
+    "pinyin_tone": "mei3 ri4 yi1 ci4",
+    "length": 4
+  },
+  {
+    "term": "每日三次",
+    "pinyin": "mei3 ri4 san1 ci4",
+    "pinyin_tone": "mei3 ri4 san1 ci4",
+    "length": 4
+  },
+  {
+    "term": "每日两次",
+    "pinyin": "mei3 ri4 liang3 ci4",
+    "pinyin_tone": "mei3 ri4 liang3 ci4",
+    "length": 4
+  },
+  {
+    "term": "每日四次",
+    "pinyin": "mei3 ri4 si4 ci4",
+    "pinyin_tone": "mei3 ri4 si4 ci4",
+    "length": 4
+  },
+  {
+    "term": "每晚睡前",
+    "pinyin": "mei3 wan3 shui4 qian2",
+    "pinyin_tone": "mei3 wan3 shui4 qian2",
+    "length": 4
+  },
+  {
+    "term": "每次",
+    "pinyin": "mei3 ci4",
+    "pinyin_tone": "mei3 ci4",
+    "length": 2
+  },
+  {
+    "term": "沙得慌",
+    "pinyin": "sha1 de2 huang1",
+    "pinyin_tone": "sha1 de2 huang1",
+    "length": 3
+  },
+  {
+    "term": "没熟的白内障",
+    "pinyin": "mei2 shu2 de bai2 nei4 zhang4",
+    "pinyin_tone": "mei2 shu2 de bai2 nei4 zhang4",
+    "length": 6
+  },
+  {
+    "term": "治疗效果",
+    "pinyin": "zhi4 liao2 xiao4 guo3",
+    "pinyin_tone": "zhi4 liao2 xiao4 guo3",
+    "length": 4
+  },
+  {
+    "term": "波动",
+    "pinyin": "bo1 dong4",
+    "pinyin_tone": "bo1 dong4",
+    "length": 2
+  },
+  {
+    "term": "注意事项",
+    "pinyin": "zhu4 yi4 shi4 xiang4",
+    "pinyin_tone": "zhu4 yi4 shi4 xiang4",
+    "length": 4
+  },
+  {
+    "term": "注药",
+    "pinyin": "zhu4 yao4",
+    "pinyin_tone": "zhu4 yao4",
+    "length": 2
+  },
+  {
+    "term": "泪囊",
+    "pinyin": "lei4 nang2",
+    "pinyin_tone": "lei4 nang2",
+    "length": 2
+  },
+  {
+    "term": "泪小点",
+    "pinyin": "lei4 xiao3 dian3",
+    "pinyin_tone": "lei4 xiao3 dian3",
+    "length": 3
+  },
+  {
+    "term": "泪阜",
+    "pinyin": "lei4 fu4",
+    "pinyin_tone": "lei4 fu4",
+    "length": 2
+  },
+  {
+    "term": "流泪",
+    "pinyin": "liu2 lei4",
+    "pinyin_tone": "liu2 lei4",
+    "length": 2
+  },
+  {
+    "term": "涂眼",
+    "pinyin": "tu2 yan3",
+    "pinyin_tone": "tu2 yan3",
+    "length": 2
+  },
+  {
+    "term": "渐进性视力下降",
+    "pinyin": "jian4 jin4 xing4 shi4 li4 xia4 jiang4",
+    "pinyin_tone": "jian4 jin4 xing4 shi4 li4 xia4 jiang4",
+    "length": 7
+  },
+  {
+    "term": "渗出",
+    "pinyin": "shen4 chu1",
+    "pinyin_tone": "shen4 chu1",
+    "length": 2
+  },
+  {
+    "term": "渗出性年龄相关性黄斑变性",
+    "pinyin": "shen4 chu1 xing4 nian2 ling2 xiang1 guan1 xing4 huang2 ban1 bian4 xing4",
+    "pinyin_tone": "shen4 chu1 xing4 nian2 ling2 xiang1 guan1 xing4 huang2 ban1 bian4 xing4",
+    "length": 12
+  },
+  {
+    "term": "湿性",
+    "pinyin": "shi1 xing4",
+    "pinyin_tone": "shi1 xing4",
+    "length": 2
+  },
+  {
+    "term": "湿性AMD",
+    "pinyin": "shi1 xing4 AMD",
+    "pinyin_tone": "shi1 xing4 AMD",
+    "length": 5
+  },
+  {
+    "term": "湿性黄斑变性",
+    "pinyin": "shi1 xing4 huang2 ban1 bian4 xing4",
+    "pinyin_tone": "shi1 xing4 huang2 ban1 bian4 xing4",
+    "length": 6
+  },
+  {
+    "term": "溢泪",
+    "pinyin": "yi4 lei4",
+    "pinyin_tone": "yi4 lei4",
+    "length": 2
+  },
+  {
+    "term": "激素引起的白内障",
+    "pinyin": "ji1 su4 yin3 qi3 de bai2 nei4 zhang4",
+    "pinyin_tone": "ji1 su4 yin3 qi3 de bai2 nei4 zhang4",
+    "length": 8
+  },
+  {
+    "term": "点右眼",
+    "pinyin": "dian3 you4 yan3",
+    "pinyin_tone": "dian3 you4 yan3",
+    "length": 3
+  },
+  {
+    "term": "点眼",
+    "pinyin": "dian3 yan3",
+    "pinyin_tone": "dian3 yan3",
+    "length": 2
+  },
+  {
+    "term": "熟了",
+    "pinyin": "shu2 le",
+    "pinyin_tone": "shu2 le",
+    "length": 2
+  },
+  {
+    "term": "片生长",
+    "pinyin": "pian4 sheng1 zhang3",
+    "pinyin_tone": "pian4 sheng1 zhang3",
+    "length": 3
+  },
+  {
+    "term": "物模糊",
+    "pinyin": "wu4 mo2 hu2",
+    "pinyin_tone": "wu4 mo2 hu2",
+    "length": 3
+  },
+  {
+    "term": "牵拉性视网膜脱离",
+    "pinyin": "qian1 la1 xing4 shi4 wang3 mo2 tuo1 li2",
+    "pinyin_tone": "qian1 la1 xing4 shi4 wang3 mo2 tuo1 li2",
+    "length": 8
+  },
+  {
+    "term": "现病史",
+    "pinyin": "xian4 bing4 shi3",
+    "pinyin_tone": "xian4 bing4 shi3",
+    "length": 3
+  },
+  {
+    "term": "现病史要素",
+    "pinyin": "xian4 bing4 shi3 yao4 su4",
+    "pinyin_tone": "xian4 bing4 shi3 yao4 su4",
+    "length": 5
+  },
+  {
+    "term": "玻璃体",
+    "pinyin": "bo1 li2 ti3",
+    "pinyin_tone": "bo1 li2 ti3",
+    "length": 3
+  },
+  {
+    "term": "玻璃体切割",
+    "pinyin": "bo1 li2 ti3 qie1 ge1",
+    "pinyin_tone": "bo1 li2 ti3 qie1 ge1",
+    "length": 5
+  },
+  {
+    "term": "玻璃体后脱离",
+    "pinyin": "bo1 li2 ti3 hou4 tuo1 li2",
+    "pinyin_tone": "bo1 li2 ti3 hou4 tuo1 li2",
+    "length": 6
+  },
+  {
+    "term": "玻璃体注药",
+    "pinyin": "bo1 li2 ti3 zhu4 yao4",
+    "pinyin_tone": "bo1 li2 ti3 zhu4 yao4",
+    "length": 5
+  },
+  {
+    "term": "玻璃体浓缩",
+    "pinyin": "bo1 li2 ti3 nong2 suo1",
+    "pinyin_tone": "bo1 li2 ti3 nong2 suo1",
+    "length": 5
+  },
+  {
+    "term": "玻璃体液化",
+    "pinyin": "bo1 li2 ti3 ye4 hua4",
+    "pinyin_tone": "bo1 li2 ti3 ye4 hua4",
+    "length": 5
+  },
+  {
+    "term": "玻璃体混浊",
+    "pinyin": "bo1 li2 ti3 hun4 zhuo2",
+    "pinyin_tone": "bo1 li2 ti3 hun4 zhuo2",
+    "length": 5
+  },
+  {
+    "term": "玻璃体积血",
+    "pinyin": "bo1 li2 ti3 ji1 xue4",
+    "pinyin_tone": "bo1 li2 ti3 ji1 xue4",
+    "length": 5
+  },
+  {
+    "term": "玻璃体腔注射",
+    "pinyin": "bo1 li2 ti3 qiang1 zhu4 she4",
+    "pinyin_tone": "bo1 li2 ti3 qiang1 zhu4 she4",
+    "length": 6
+  },
+  {
+    "term": "玻璃体腔药物注射术",
+    "pinyin": "bo1 li2 ti3 qiang1 yao4 wu4 zhu4 she4 shu4",
+    "pinyin_tone": "bo1 li2 ti3 qiang1 yao4 wu4 zhu4 she4 shu4",
+    "length": 9
+  },
+  {
+    "term": "玻璃体药物注",
+    "pinyin": "bo1 li2 ti3 yao4 wu4 zhu4",
+    "pinyin_tone": "bo1 li2 ti3 yao4 wu4 zhu4",
+    "length": 6
+  },
+  {
+    "term": "瓷白色",
+    "pinyin": "ci2 bai2 se4",
+    "pinyin_tone": "ci2 bai2 se4",
+    "length": 3
+  },
+  {
+    "term": "生命体征",
+    "pinyin": "sheng1 ming4 ti3 zheng1",
+    "pinyin_tone": "sheng1 ming4 ti3 zheng1",
+    "length": 4
+  },
+  {
+    "term": "生理盲点扩大",
+    "pinyin": "sheng1 li3 mang2 dian3 kuo4 da4",
+    "pinyin_tone": "sheng1 li3 mang2 dian3 kuo4 da4",
+    "length": 6
+  },
+  {
+    "term": "男性",
+    "pinyin": "nan2 xing4",
+    "pinyin_tone": "nan2 xing4",
+    "length": 2
+  },
+  {
+    "term": "畏光",
+    "pinyin": "wei4 guang1",
+    "pinyin_tone": "wei4 guang1",
+    "length": 2
+  },
+  {
+    "term": "病理性近视",
+    "pinyin": "bing4 li3 xing4 jin4 shi4",
+    "pinyin_tone": "bing4 li3 xing4 jin4 shi4",
+    "length": 5
+  },
+  {
+    "term": "病理性近视性脉络膜新生血管",
+    "pinyin": "bing4 li3 xing4 jin4 shi4 xing4 mai4 luo4 mo2 xin1 sheng1 xue4 guan3",
+    "pinyin_tone": "bing4 li3 xing4 jin4 shi4 xing4 mai4 luo4 mo2 xin1 sheng1 xue4 guan3",
+    "length": 13
+  },
+  {
+    "term": "病程",
+    "pinyin": "bing4 cheng2",
+    "pinyin_tone": "bing4 cheng2",
+    "length": 2
+  },
+  {
+    "term": "白内障",
+    "pinyin": "bai2 nei4 zhang4",
+    "pinyin_tone": "bai2 nei4 zhang4",
+    "length": 3
+  },
+  {
+    "term": "白内障囊外摘除+人工晶体置入术",
+    "pinyin": "bai2 nei4 zhang4 nang2 wai4 zhai1 chu2 + ren2 gong1 jing1 ti3 zhi4 ru4 shu4",
+    "pinyin_tone": "bai2 nei4 zhang4 nang2 wai4 zhai1 chu2 + ren2 gong1 jing1 ti3 zhi4 ru4 shu4",
+    "length": 15
+  },
+  {
+    "term": "白内障手术",
+    "pinyin": "bai2 nei4 zhang4 shou3 shu4",
+    "pinyin_tone": "bai2 nei4 zhang4 shou3 shu4",
+    "length": 5
+  },
+  {
+    "term": "白内障超声乳化吸除",
+    "pinyin": "bai2 nei4 zhang4 chao1 sheng1 ru3 hua4 xi1 chu2",
+    "pinyin_tone": "bai2 nei4 zhang4 chao1 sheng1 ru3 hua4 xi1 chu2",
+    "length": 9
+  },
+  {
+    "term": "白内障超声乳化吸除+人工晶体一期置入术",
+    "pinyin": "bai2 nei4 zhang4 chao1 sheng1 ru3 hua4 xi1 chu2 + ren2 gong1 jing1 ti3 yi1 qi1 zhi4 ru4 shu4",
+    "pinyin_tone": "bai2 nei4 zhang4 chao1 sheng1 ru3 hua4 xi1 chu2 + ren2 gong1 jing1 ti3 yi1 qi1 zhi4 ru4 shu4",
+    "length": 19
+  },
+  {
+    "term": "皮下注射",
+    "pinyin": "pi2 xia4 zhu4 she4",
+    "pinyin_tone": "pi2 xia4 zhu4 she4",
+    "length": 4
+  },
+  {
+    "term": "皮质性白内障",
+    "pinyin": "pi2 zhi4 xing4 bai2 nei4 zhang4",
+    "pinyin_tone": "pi2 zhi4 xing4 bai2 nei4 zhang4",
+    "length": 6
+  },
+  {
+    "term": "盘沿变窄",
+    "pinyin": "pan2 yan2 bian4 zhai3",
+    "pinyin_tone": "pan2 yan2 bian4 zhai3",
+    "length": 4
+  },
+  {
+    "term": "直接及间接对",
+    "pinyin": "zhi2 jie1 ji2 jian4 jie1 dui4",
+    "pinyin_tone": "zhi2 jie1 ji2 jian4 jie1 dui4",
+    "length": 6
+  },
+  {
+    "term": "直的变成弯的",
+    "pinyin": "zhi2 de bian4 cheng2 wan1 de",
+    "pinyin_tone": "zhi2 de bian4 cheng2 wan1 de",
+    "length": 6
+  },
+  {
+    "term": "看一会就累",
+    "pinyin": "kan4 yi1 hui4 jiu4 lei4",
+    "pinyin_tone": "kan4 yi1 hui4 jiu4 lei4",
+    "length": 5
+  },
+  {
+    "term": "看不清",
+    "pinyin": "kan4 bu4 qing1",
+    "pinyin_tone": "kan4 bu4 qing1",
+    "length": 3
+  },
+  {
+    "term": "看不清楚",
+    "pinyin": "kan4 bu4 qing1 chu3",
+    "pinyin_tone": "kan4 bu4 qing1 chu3",
+    "length": 4
+  },
+  {
+    "term": "看东西变形",
+    "pinyin": "kan4 dong1 xi1 bian4 xing2",
+    "pinyin_tone": "kan4 dong1 xi1 bian4 xing2",
+    "length": 5
+  },
+  {
+    "term": "看灯有刺眼的光",
+    "pinyin": "kan4 deng1 you3 ci4 yan3 de guang1",
+    "pinyin_tone": "kan4 deng1 you3 ci4 yan3 de guang1",
+    "length": 7
+  },
+  {
+    "term": "眩光",
+    "pinyin": "xuan4 guang1",
+    "pinyin_tone": "xuan4 guang1",
+    "length": 2
+  },
+  {
+    "term": "眩光感",
+    "pinyin": "xuan4 guang1 gan3",
+    "pinyin_tone": "xuan4 guang1 gan3",
+    "length": 3
+  },
+  {
+    "term": "眼内打针",
+    "pinyin": "yan3 nei4 da3 zhen1",
+    "pinyin_tone": "yan3 nei4 da3 zhen1",
+    "length": 4
+  },
+  {
+    "term": "眼内炎",
+    "pinyin": "yan3 nei4 yan2",
+    "pinyin_tone": "yan3 nei4 yan2",
+    "length": 3
+  },
+  {
+    "term": "眼前有小虫飞",
+    "pinyin": "yan3 qian2 you3 xiao3 chong2 fei1",
+    "pinyin_tone": "yan3 qian2 you3 xiao3 chong2 fei1",
+    "length": 6
+  },
+  {
+    "term": "眼前黑影",
+    "pinyin": "yan3 qian2 hei1 ying3",
+    "pinyin_tone": "yan3 qian2 hei1 ying3",
+    "length": 4
+  },
+  {
+    "term": "眼压",
+    "pinyin": "yan3 ya1",
+    "pinyin_tone": "yan3 ya1",
+    "length": 2
+  },
+  {
+    "term": "眼压正常",
+    "pinyin": "yan3 ya1 zheng4 chang2",
+    "pinyin_tone": "yan3 ya1 zheng4 chang2",
+    "length": 4
+  },
+  {
+    "term": "眼外肌",
+    "pinyin": "yan3 wai4 ji1",
+    "pinyin_tone": "yan3 wai4 ji1",
+    "length": 3
+  },
+  {
+    "term": "眼屎多",
+    "pinyin": "yan3 shi3 duo1",
+    "pinyin_tone": "yan3 shi3 duo1",
+    "length": 3
+  },
+  {
+    "term": "眼干",
+    "pinyin": "yan3 gan4",
+    "pinyin_tone": "yan3 gan4",
+    "length": 2
+  },
+  {
+    "term": "眼干涩",
+    "pinyin": "yan3 gan1 se4",
+    "pinyin_tone": "yan3 gan1 se4",
+    "length": 3
+  },
+  {
+    "term": "眼底出血",
+    "pinyin": "yan3 di3 chu1 xie3",
+    "pinyin_tone": "yan3 di3 chu1 xie3",
+    "length": 4
+  },
+  {
+    "term": "眼底检查",
+    "pinyin": "yan3 di3 jian3 cha2",
+    "pinyin_tone": "yan3 di3 jian3 cha2",
+    "length": 4
+  },
+  {
+    "term": "眼底荧光血管造影",
+    "pinyin": "yan3 di3 ying2 guang1 xue4 guan3 zao4 ying3",
+    "pinyin_tone": "yan3 di3 ying2 guang1 xue4 guan3 zao4 ying3",
+    "length": 8
+  },
+  {
+    "term": "眼痛",
+    "pinyin": "yan3 tong4",
+    "pinyin_tone": "yan3 tong4",
+    "length": 2
+  },
+  {
+    "term": "眼睑",
+    "pinyin": "yan3 jian3",
+    "pinyin_tone": "yan3 jian3",
+    "length": 2
+  },
+  {
+    "term": "眼睛中间有黑影",
+    "pinyin": "yan3 jing1 zhong1 jian1 you3 hei1 ying3",
+    "pinyin_tone": "yan3 jing1 zhong1 jian1 you3 hei1 ying3",
+    "length": 7
+  },
+  {
+    "term": "眼睛干",
+    "pinyin": "yan3 jing1 gan4",
+    "pinyin_tone": "yan3 jing1 gan4",
+    "length": 3
+  },
+  {
+    "term": "眼睛流泪",
+    "pinyin": "yan3 jing1 liu2 lei4",
+    "pinyin_tone": "yan3 jing1 liu2 lei4",
+    "length": 4
+  },
+  {
+    "term": "眼睛疼",
+    "pinyin": "yan3 jing1 teng2",
+    "pinyin_tone": "yan3 jing1 teng2",
+    "length": 3
+  },
+  {
+    "term": "眼睛磨得慌",
+    "pinyin": "yan3 jing1 mo2 de2 huang1",
+    "pinyin_tone": "yan3 jing1 mo2 de2 huang1",
+    "length": 5
+  },
+  {
+    "term": "眼睛累了",
+    "pinyin": "yan3 jing1 lei4 le",
+    "pinyin_tone": "yan3 jing1 lei4 le",
+    "length": 4
+  },
+  {
+    "term": "眼红",
+    "pinyin": "yan3 hong2",
+    "pinyin_tone": "yan3 hong2",
+    "length": 2
+  },
+  {
+    "term": "眼胀",
+    "pinyin": "yan3 zhang4",
+    "pinyin_tone": "yan3 zhang4",
+    "length": 2
+  },
+  {
+    "term": "眼角肉多",
+    "pinyin": "yan3 jiao3 rou4 duo1",
+    "pinyin_tone": "yan3 jiao3 rou4 duo1",
+    "length": 4
+  },
+  {
+    "term": "眼角长东西",
+    "pinyin": "yan3 jiao3 zhang3 dong1 xi1",
+    "pinyin_tone": "yan3 jiao3 zhang3 dong1 xi1",
+    "length": 5
+  },
+  {
+    "term": "眼轴",
+    "pinyin": "yan3 zhou2",
+    "pinyin_tone": "yan3 zhou2",
+    "length": 2
+  },
+  {
+    "term": "眼轴长度",
+    "pinyin": "yan3 zhou2 chang2 du4",
+    "pinyin_tone": "yan3 zhou2 chang2 du4",
+    "length": 4
+  },
+  {
+    "term": "眼部",
+    "pinyin": "yan3 bu4",
+    "pinyin_tone": "yan3 bu4",
+    "length": 2
+  },
+  {
+    "term": "眼部B超",
+    "pinyin": "yan3 bu4 B chao1",
+    "pinyin_tone": "yan3 bu4 B chao1",
+    "length": 4
+  },
+  {
+    "term": "睑板",
+    "pinyin": "jian3 ban3",
+    "pinyin_tone": "jian3 ban3",
+    "length": 2
+  },
+  {
+    "term": "睑板腺囊肿",
+    "pinyin": "jian3 ban3 xian4 nang2 zhong3",
+    "pinyin_tone": "jian3 ban3 xian4 nang2 zhong3",
+    "length": 5
+  },
+  {
+    "term": "睑缘",
+    "pinyin": "jian3 yuan2",
+    "pinyin_tone": "jian3 yuan2",
+    "length": 2
+  },
+  {
+    "term": "睑裂区",
+    "pinyin": "jian3 lie4 qu1",
+    "pinyin_tone": "jian3 lie4 qu1",
+    "length": 3
+  },
+  {
+    "term": "睑裂斑",
+    "pinyin": "jian3 lie4 ban1",
+    "pinyin_tone": "jian3 lie4 ban1",
+    "length": 3
+  },
+  {
+    "term": "睡前",
+    "pinyin": "shui4 qian2",
+    "pinyin_tone": "shui4 qian2",
+    "length": 2
+  },
+  {
+    "term": "睡眠可",
+    "pinyin": "shui4 mian2 ke3",
+    "pinyin_tone": "shui4 mian2 ke3",
+    "length": 3
+  },
+  {
+    "term": "睡眠尚可",
+    "pinyin": "shui4 mian2 shang4 ke3",
+    "pinyin_tone": "shui4 mian2 shang4 ke3",
+    "length": 4
+  },
+  {
+    "term": "睫状体",
+    "pinyin": "jie2 zhuang4 ti3",
+    "pinyin_tone": "jie2 zhuang4 ti3",
+    "length": 3
+  },
+  {
+    "term": "瞳孔",
+    "pinyin": "tong2 kong3",
+    "pinyin_tone": "tong2 kong3",
+    "length": 2
+  },
+  {
+    "term": "瞳孔区",
+    "pinyin": "tong2 kong3 qu1",
+    "pinyin_tone": "tong2 kong3 qu1",
+    "length": 3
+  },
+  {
+    "term": "矫正视力",
+    "pinyin": "jiao3 zheng4 shi4 li4",
+    "pinyin_tone": "jiao3 zheng4 shi4 li4",
+    "length": 4
+  },
+  {
+    "term": "矫正远视力",
+    "pinyin": "jiao3 zheng4 yuan3 shi4 li4",
+    "pinyin_tone": "jiao3 zheng4 yuan3 shi4 li4",
+    "length": 5
+  },
+  {
+    "term": "硅油填充",
+    "pinyin": "gui1 you2 tian2 chong1",
+    "pinyin_tone": "gui1 you2 tian2 chong1",
+    "length": 4
+  },
+  {
+    "term": "硬性渗出",
+    "pinyin": "ying4 xing4 shen4 chu1",
+    "pinyin_tone": "ying4 xing4 shen4 chu1",
+    "length": 4
+  },
+  {
+    "term": "硬核白内障",
+    "pinyin": "ying4 he2 bai2 nei4 zhang4",
+    "pinyin_tone": "ying4 he2 bai2 nei4 zhang4",
+    "length": 5
+  },
+  {
+    "term": "碎片",
+    "pinyin": "sui4 pian4",
+    "pinyin_tone": "sui4 pian4",
+    "length": 2
+  },
+  {
+    "term": "神经纤维层缺损",
+    "pinyin": "shen2 jing1 xian1 wei2 ceng2 que1 sun3",
+    "pinyin_tone": "shen2 jing1 xian1 wei2 ceng2 que1 sun3",
+    "length": 7
+  },
+  {
+    "term": "移植片",
+    "pinyin": "yi2 zhi2 pian4",
+    "pinyin_tone": "yi2 zhi2 pian4",
+    "length": 3
+  },
+  {
+    "term": "程度",
+    "pinyin": "cheng2 du4",
+    "pinyin_tone": "cheng2 du4",
+    "length": 2
+  },
+  {
+    "term": "稳定",
+    "pinyin": "wen3 ding4",
+    "pinyin_tone": "wen3 ding4",
+    "length": 2
+  },
+  {
+    "term": "突发性视力下降",
+    "pinyin": "tu1 fa1 xing4 shi4 li4 xia4 jiang4",
+    "pinyin_tone": "tu1 fa1 xing4 shi4 li4 xia4 jiang4",
+    "length": 7
+  },
+  {
+    "term": "突然看不清",
+    "pinyin": "tu1 ran2 kan4 bu4 qing1",
+    "pinyin_tone": "tu1 ran2 kan4 bu4 qing1",
+    "length": 5
+  },
+  {
+    "term": "米粒",
+    "pinyin": "mi3 li4",
+    "pinyin_tone": "mi3 li4",
+    "length": 2
+  },
+  {
+    "term": "精神食欲",
+    "pinyin": "jing1 shen2 shi2 yu4",
+    "pinyin_tone": "jing1 shen2 shi2 yu4",
+    "length": 4
+  },
+  {
+    "term": "糖尿病",
+    "pinyin": "tang2 niao4 bing4",
+    "pinyin_tone": "tang2 niao4 bing4",
+    "length": 3
+  },
+  {
+    "term": "糖尿病引起的白内障",
+    "pinyin": "tang2 niao4 bing4 yin3 qi3 de bai2 nei4 zhang4",
+    "pinyin_tone": "tang2 niao4 bing4 yin3 qi3 de bai2 nei4 zhang4",
+    "length": 9
+  },
+  {
+    "term": "糖尿病性白内障",
+    "pinyin": "tang2 niao4 bing4 xing4 bai2 nei4 zhang4",
+    "pinyin_tone": "tang2 niao4 bing4 xing4 bai2 nei4 zhang4",
+    "length": 7
+  },
+  {
+    "term": "糖尿病性黄斑水肿",
+    "pinyin": "tang2 niao4 bing4 xing4 huang2 ban1 shui3 zhong3",
+    "pinyin_tone": "tang2 niao4 bing4 xing4 huang2 ban1 shui3 zhong3",
+    "length": 8
+  },
+  {
+    "term": "糖尿病视网膜病变",
+    "pinyin": "tang2 niao4 bing4 shi4 wang3 mo2 bing4 bian4",
+    "pinyin_tone": "tang2 niao4 bing4 shi4 wang3 mo2 bing4 bian4",
+    "length": 8
+  },
+  {
+    "term": "糖网",
+    "pinyin": "tang2 wang3",
+    "pinyin_tone": "tang2 wang3",
+    "length": 2
+  },
+  {
+    "term": "红绿色觉",
+    "pinyin": "hong2 lv4 se4 jue2",
+    "pinyin_tone": "hong2 lv4 se4 jue2",
+    "length": 4
+  },
+  {
+    "term": "纤维增殖",
+    "pinyin": "xian1 wei2 zeng1 zhi2",
+    "pinyin_tone": "xian1 wei2 zeng1 zhi2",
+    "length": 4
+  },
+  {
+    "term": "纹理清晰",
+    "pinyin": "wen2 li3 qing1 xi1",
+    "pinyin_tone": "wen2 li3 qing1 xi1",
+    "length": 4
+  },
+  {
+    "term": "经检查",
+    "pinyin": "jing1 jian3 cha2",
+    "pinyin_tone": "jing1 jian3 cha2",
+    "length": 3
+  },
+  {
+    "term": "结膜",
+    "pinyin": "jie2 mo2",
+    "pinyin_tone": "jie2 mo2",
+    "length": 2
+  },
+  {
+    "term": "结膜下出血",
+    "pinyin": "jie2 mo2 xia4 chu1 xie3",
+    "pinyin_tone": "jie2 mo2 xia4 chu1 xie3",
+    "length": 5
+  },
+  {
+    "term": "结膜充血",
+    "pinyin": "jie2 mo2 chong1 xue4",
+    "pinyin_tone": "jie2 mo2 chong1 xue4",
+    "length": 4
+  },
+  {
+    "term": "结膜炎",
+    "pinyin": "jie2 mo2 yan2",
+    "pinyin_tone": "jie2 mo2 yan2",
+    "length": 3
+  },
+  {
+    "term": "结膜瓣",
+    "pinyin": "jie2 mo2 ban4",
+    "pinyin_tone": "jie2 mo2 ban4",
+    "length": 3
+  },
+  {
+    "term": "结膜睑裂斑",
+    "pinyin": "jie2 mo2 jian3 lie4 ban1",
+    "pinyin_tone": "jie2 mo2 jian3 lie4 ban1",
+    "length": 5
+  },
+  {
+    "term": "缝线松动",
+    "pinyin": "feng2 xian4 song1 dong4",
+    "pinyin_tone": "feng2 xian4 song1 dong4",
+    "length": 4
+  },
+  {
+    "term": "置入",
+    "pinyin": "zhi4 ru4",
+    "pinyin_tone": "zhi4 ru4",
+    "length": 2
+  },
+  {
+    "term": "羊膜移植术",
+    "pinyin": "yang2 mo2 yi2 zhi2 shu4",
+    "pinyin_tone": "yang2 mo2 yi2 zhi2 shu4",
+    "length": 5
+  },
+  {
+    "term": "翼子",
+    "pinyin": "yi4 zi",
+    "pinyin_tone": "yi4 zi",
+    "length": 2
+  },
+  {
+    "term": "翼状",
+    "pinyin": "yi4 zhuang4",
+    "pinyin_tone": "yi4 zhuang4",
+    "length": 2
+  },
+  {
+    "term": "翼状胬肉",
+    "pinyin": "yi4 zhuang4 nu3 rou4",
+    "pinyin_tone": "yi4 zhuang4 nu3 rou4",
+    "length": 4
+  },
+  {
+    "term": "翼状胬肉切除",
+    "pinyin": "yi4 zhuang4 nu3 rou4 qie1 chu2",
+    "pinyin_tone": "yi4 zhuang4 nu3 rou4 qie1 chu2",
+    "length": 6
+  },
+  {
+    "term": "翼状胬肉切除+结膜转位术",
+    "pinyin": "yi4 zhuang4 nu3 rou4 qie1 chu2 + jie2 mo2 zhuan3 wei4 shu4",
+    "pinyin_tone": "yi4 zhuang4 nu3 rou4 qie1 chu2 + jie2 mo2 zhuan3 wei4 shu4",
+    "length": 12
+  },
+  {
+    "term": "翼状胬肉切除+羊膜移植术",
+    "pinyin": "yi4 zhuang4 nu3 rou4 qie1 chu2 + yang2 mo2 yi2 zhi2 shu4",
+    "pinyin_tone": "yi4 zhuang4 nu3 rou4 qie1 chu2 + yang2 mo2 yi2 zhi2 shu4",
+    "length": 12
+  },
+  {
+    "term": "翼状胬肉切除+自体结膜瓣移植术",
+    "pinyin": "yi4 zhuang4 nu3 rou4 qie1 chu2 + zi4 ti3 jie2 mo2 ban4 yi2 zhi2 shu4",
+    "pinyin_tone": "yi4 zhuang4 nu3 rou4 qie1 chu2 + zi4 ti3 jie2 mo2 ban4 yi2 zhi2 shu4",
+    "length": 15
+  },
+  {
+    "term": "翼状胬肉（侵入角膜）",
+    "pinyin": "yi4 zhuang4 nu3 rou4  qin1 ru4 jiao3 mo2 ",
+    "pinyin_tone": "yi4 zhuang4 nu3 rou4 （ qin1 ru4 jiao3 mo2 ）",
+    "length": 10
+  },
+  {
+    "term": "老年性白内障",
+    "pinyin": "lao3 nian2 xing4 bai2 nei4 zhang4",
+    "pinyin_tone": "lao3 nian2 xing4 bai2 nei4 zhang4",
+    "length": 6
+  },
+  {
+    "term": "老花",
+    "pinyin": "lao3 hua1",
+    "pinyin_tone": "lao3 hua1",
+    "length": 2
+  },
+  {
+    "term": "老花眼",
+    "pinyin": "lao3 hua1 yan3",
+    "pinyin_tone": "lao3 hua1 yan3",
+    "length": 3
+  },
+  {
+    "term": "肌肉注射",
+    "pinyin": "ji1 rou4 zhu4 she4",
+    "pinyin_tone": "ji1 rou4 zhu4 she4",
+    "length": 4
+  },
+  {
+    "term": "胀痛",
+    "pinyin": "zhang4 tong4",
+    "pinyin_tone": "zhang4 tong4",
+    "length": 2
+  },
+  {
+    "term": "胬肉",
+    "pinyin": "nu3 rou4",
+    "pinyin_tone": "nu3 rou4",
+    "length": 2
+  },
+  {
+    "term": "胬肉切除",
+    "pinyin": "nu3 rou4 qie1 chu2",
+    "pinyin_tone": "nu3 rou4 qie1 chu2",
+    "length": 4
+  },
+  {
+    "term": "胬肉切除+羊膜",
+    "pinyin": "nu3 rou4 qie1 chu2 + yang2 mo2",
+    "pinyin_tone": "nu3 rou4 qie1 chu2 + yang2 mo2",
+    "length": 7
+  },
+  {
+    "term": "胬肉又长了",
+    "pinyin": "nu3 rou4 you4 zhang3 le",
+    "pinyin_tone": "nu3 rou4 you4 zhang3 le",
+    "length": 5
+  },
+  {
+    "term": "胬肉转位",
+    "pinyin": "nu3 rou4 zhuan3 wei4",
+    "pinyin_tone": "nu3 rou4 zhuan3 wei4",
+    "length": 4
+  },
+  {
+    "term": "胬肉长到黑眼珠上了",
+    "pinyin": "nu3 rou4 zhang3 dao4 hei1 yan3 zhu1 shang4 le",
+    "pinyin_tone": "nu3 rou4 zhang3 dao4 hei1 yan3 zhu1 shang4 le",
+    "length": 9
+  },
+  {
+    "term": "胸片",
+    "pinyin": "xiong1 pian4",
+    "pinyin_tone": "xiong1 pian4",
+    "length": 2
+  },
+  {
+    "term": "脉络膜",
+    "pinyin": "mai4 luo4 mo2",
+    "pinyin_tone": "mai4 luo4 mo2",
+    "length": 3
+  },
+  {
+    "term": "自体结膜瓣移植术",
+    "pinyin": "zi4 ti3 jie2 mo2 ban4 yi2 zhi2 shu4",
+    "pinyin_tone": "zi4 ti3 jie2 mo2 ban4 yi2 zhi2 shu4",
+    "length": 8
+  },
+  {
+    "term": "自觉",
+    "pinyin": "zi4 jue2",
+    "pinyin_tone": "zi4 jue2",
+    "length": 2
+  },
+  {
+    "term": "良好",
+    "pinyin": "liang2 hao3",
+    "pinyin_tone": "liang2 hao3",
+    "length": 2
+  },
+  {
+    "term": "色素上皮脱离",
+    "pinyin": "se4 su4 shang4 pi2 tuo1 li2",
+    "pinyin_tone": "se4 su4 shang4 pi2 tuo1 li2",
+    "length": 6
+  },
+  {
+    "term": "色素沉着",
+    "pinyin": "se4 su4 chen2 zhuo2",
+    "pinyin_tone": "se4 su4 chen2 zhuo2",
+    "length": 4
+  },
+  {
+    "term": "色红界清",
+    "pinyin": "se4 hong2 jie4 qing1",
+    "pinyin_tone": "se4 hong2 jie4 qing1",
+    "length": 4
+  },
+  {
+    "term": "色觉",
+    "pinyin": "se4 jue2",
+    "pinyin_tone": "se4 jue2",
+    "length": 2
+  },
+  {
+    "term": "色觉改变",
+    "pinyin": "se4 jue2 gai3 bian4",
+    "pinyin_tone": "se4 jue2 gai3 bian4",
+    "length": 4
+  },
+  {
+    "term": "艾力雅(Eylea)",
+    "pinyin": "ai4 li4 ya3 (Eylea)",
+    "pinyin_tone": "ai4 li4 ya3 (Eylea)",
+    "length": 10
+  },
+  {
+    "term": "范例二",
+    "pinyin": "fan4 li4 er4",
+    "pinyin_tone": "fan4 li4 er4",
+    "length": 3
+  },
+  {
+    "term": "葡萄膜炎",
+    "pinyin": "pu2 tao2 mo2 yan2",
+    "pinyin_tone": "pu2 tao2 mo2 yan2",
+    "length": 4
+  },
+  {
+    "term": "蒙了一层纱",
+    "pinyin": "meng2 le yi1 ceng2 sha1",
+    "pinyin_tone": "meng2 le yi1 ceng2 sha1",
+    "length": 5
+  },
+  {
+    "term": "虹膜",
+    "pinyin": "hong2 mo2",
+    "pinyin_tone": "hong2 mo2",
+    "length": 2
+  },
+  {
+    "term": "虹视",
+    "pinyin": "hong2 shi4",
+    "pinyin_tone": "hong2 shi4",
+    "length": 2
+  },
+  {
+    "term": "血压控制可",
+    "pinyin": "xue4 ya1 kong4 zhi4 ke3",
+    "pinyin_tone": "xue4 ya1 kong4 zhi4 ke3",
+    "length": 5
+  },
+  {
+    "term": "血压高",
+    "pinyin": "xue4 ya1 gao1",
+    "pinyin_tone": "xue4 ya1 gao1",
+    "length": 3
+  },
+  {
+    "term": "血常规",
+    "pinyin": "xue4 chang2 gui1",
+    "pinyin_tone": "xue4 chang2 gui1",
+    "length": 3
+  },
+  {
+    "term": "血糖控制一般",
+    "pinyin": "xue4 tang2 kong4 zhi4 yi4 ban1",
+    "pinyin_tone": "xue4 tang2 kong4 zhi4 yi4 ban1",
+    "length": 6
+  },
+  {
+    "term": "血糖高",
+    "pinyin": "xue4 tang2 gao1",
+    "pinyin_tone": "xue4 tang2 gao1",
+    "length": 3
+  },
+  {
+    "term": "血脂稠",
+    "pinyin": "xue4 zhi1 chou2",
+    "pinyin_tone": "xue4 zhi1 chou2",
+    "length": 3
+  },
+  {
+    "term": "表面麻醉",
+    "pinyin": "biao3 mian4 ma2 zui4",
+    "pinyin_tone": "biao3 mian4 ma2 zui4",
+    "length": 4
+  },
+  {
+    "term": "裂孔",
+    "pinyin": "lie4 kong3",
+    "pinyin_tone": "lie4 kong3",
+    "length": 2
+  },
+  {
+    "term": "裂隙灯检查",
+    "pinyin": "lie4 xi4 deng1 jian3 cha2",
+    "pinyin_tone": "lie4 xi4 deng1 jian3 cha2",
+    "length": 5
+  },
+  {
+    "term": "裸眼视力",
+    "pinyin": "luo3 yan3 shi4 li4",
+    "pinyin_tone": "luo3 yan3 shi4 li4",
+    "length": 4
+  },
+  {
+    "term": "裸眼远视力",
+    "pinyin": "luo3 yan3 yuan3 shi4 li4",
+    "pinyin_tone": "luo3 yan3 yuan3 shi4 li4",
+    "length": 5
+  },
+  {
+    "term": "见光就睁不开眼",
+    "pinyin": "jian4 guang1 jiu4 zheng1 bu4 kai1 yan3",
+    "pinyin_tone": "jian4 guang1 jiu4 zheng1 bu4 kai1 yan3",
+    "length": 7
+  },
+  {
+    "term": "视力下降",
+    "pinyin": "shi4 li4 xia4 jiang4",
+    "pinyin_tone": "shi4 li4 xia4 jiang4",
+    "length": 4
+  },
+  {
+    "term": "视力进行性下降",
+    "pinyin": "shi4 li4 jin4 xing2 xing4 xia4 jiang4",
+    "pinyin_tone": "shi4 li4 jin4 xing2 xing4 xia4 jiang4",
+    "length": 7
+  },
+  {
+    "term": "视杯扩大",
+    "pinyin": "shi4 bei1 kuo4 da4",
+    "pinyin_tone": "shi4 bei1 kuo4 da4",
+    "length": 4
+  },
+  {
+    "term": "视物变形",
+    "pinyin": "shi4 wu4 bian4 xing2",
+    "pinyin_tone": "shi4 wu4 bian4 xing2",
+    "length": 4
+  },
+  {
+    "term": "视物变色",
+    "pinyin": "shi4 wu4 bian4 se4",
+    "pinyin_tone": "shi4 wu4 bian4 se4",
+    "length": 4
+  },
+  {
+    "term": "视物朦胧",
+    "pinyin": "shi4 wu4 meng2 long2",
+    "pinyin_tone": "shi4 wu4 meng2 long2",
+    "length": 4
+  },
+  {
+    "term": "视物模糊",
+    "pinyin": "shi4 wu4 mo2 hu2",
+    "pinyin_tone": "shi4 wu4 mo2 hu2",
+    "length": 4
+  },
+  {
+    "term": "视疲劳",
+    "pinyin": "shi4 pi2 lao2",
+    "pinyin_tone": "shi4 pi2 lao2",
+    "length": 3
+  },
+  {
+    "term": "视盘",
+    "pinyin": "shi4 pan2",
+    "pinyin_tone": "shi4 pan2",
+    "length": 2
+  },
+  {
+    "term": "视神经",
+    "pinyin": "shi4 shen2 jing1",
+    "pinyin_tone": "shi4 shen2 jing1",
+    "length": 3
+  },
+  {
+    "term": "视网膜",
+    "pinyin": "shi4 wang3 mo2",
+    "pinyin_tone": "shi4 wang3 mo2",
+    "length": 3
+  },
+  {
+    "term": "视网膜下出血",
+    "pinyin": "shi4 wang3 mo2 xia4 chu1 xie3",
+    "pinyin_tone": "shi4 wang3 mo2 xia4 chu1 xie3",
+    "length": 6
+  },
+  {
+    "term": "视网膜下积液",
+    "pinyin": "shi4 wang3 mo2 xia4 ji1 ye4",
+    "pinyin_tone": "shi4 wang3 mo2 xia4 ji1 ye4",
+    "length": 6
+  },
+  {
+    "term": "视网膜中央",
+    "pinyin": "shi4 wang3 mo2 zhong1 yang1",
+    "pinyin_tone": "shi4 wang3 mo2 zhong1 yang1",
+    "length": 5
+  },
+  {
+    "term": "视网膜内积液",
+    "pinyin": "shi4 wang3 mo2 nei4 ji1 ye4",
+    "pinyin_tone": "shi4 wang3 mo2 nei4 ji1 ye4",
+    "length": 6
+  },
+  {
+    "term": "视网膜出血",
+    "pinyin": "shi4 wang3 mo2 chu1 xie3",
+    "pinyin_tone": "shi4 wang3 mo2 chu1 xie3",
+    "length": 5
+  },
+  {
+    "term": "视网膜前膜",
+    "pinyin": "shi4 wang3 mo2 qian2 mo2",
+    "pinyin_tone": "shi4 wang3 mo2 qian2 mo2",
+    "length": 5
+  },
+  {
+    "term": "视网膜神经纤维层厚度",
+    "pinyin": "shi4 wang3 mo2 shen2 jing1 xian1 wei2 ceng2 hou4 du4",
+    "pinyin_tone": "shi4 wang3 mo2 shen2 jing1 xian1 wei2 ceng2 hou4 du4",
+    "length": 10
+  },
+  {
+    "term": "视网膜脱离",
+    "pinyin": "shi4 wang3 mo2 tuo1 li2",
+    "pinyin_tone": "shi4 wang3 mo2 tuo1 li2",
+    "length": 5
+  },
+  {
+    "term": "视网膜静脉阻",
+    "pinyin": "shi4 wang3 mo2 jing4 mai4 zu3",
+    "pinyin_tone": "shi4 wang3 mo2 jing4 mai4 zu3",
+    "length": 6
+  },
+  {
+    "term": "视网膜静脉阻塞",
+    "pinyin": "shi4 wang3 mo2 jing4 mai4 zu3 se4",
+    "pinyin_tone": "shi4 wang3 mo2 jing4 mai4 zu3 se4",
+    "length": 7
+  },
+  {
+    "term": "视网膜静脉阻塞+黄斑水肿",
+    "pinyin": "shi4 wang3 mo2 jing4 mai4 zu3 se4 + huang2 ban1 shui3 zhong3",
+    "pinyin_tone": "shi4 wang3 mo2 jing4 mai4 zu3 se4 + huang2 ban1 shui3 zhong3",
+    "length": 12
+  },
+  {
+    "term": "视网膜静脉阻塞伴黄斑水肿",
+    "pinyin": "shi4 wang3 mo2 jing4 mai4 zu3 se4 ban4 huang2 ban1 shui3 zhong3",
+    "pinyin_tone": "shi4 wang3 mo2 jing4 mai4 zu3 se4 ban4 huang2 ban1 shui3 zhong3",
+    "length": 12
+  },
+  {
+    "term": "视野",
+    "pinyin": "shi4 ye3",
+    "pinyin_tone": "shi4 ye3",
+    "length": 2
+  },
+  {
+    "term": "视野缩小",
+    "pinyin": "shi4 ye3 suo1 xiao3",
+    "pinyin_tone": "shi4 ye3 suo1 xiao3",
+    "length": 4
+  },
+  {
+    "term": "视野缺损",
+    "pinyin": "shi4 ye3 que1 sun3",
+    "pinyin_tone": "shi4 ye3 que1 sun3",
+    "length": 4
+  },
+  {
+    "term": "角膜",
+    "pinyin": "jiao3 mo2",
+    "pinyin_tone": "jiao3 mo2",
+    "length": 2
+  },
+  {
+    "term": "角膜内皮计数",
+    "pinyin": "jiao3 mo2 nei4 pi2 ji4 shu4",
+    "pinyin_tone": "jiao3 mo2 nei4 pi2 ji4 shu4",
+    "length": 6
+  },
+  {
+    "term": "角膜水肿",
+    "pinyin": "jiao3 mo2 shui3 zhong3",
+    "pinyin_tone": "jiao3 mo2 shui3 zhong3",
+    "length": 4
+  },
+  {
+    "term": "角膜炎",
+    "pinyin": "jiao3 mo2 yan2",
+    "pinyin_tone": "jiao3 mo2 yan2",
+    "length": 3
+  },
+  {
+    "term": "角膜白斑",
+    "pinyin": "jiao3 mo2 bai2 ban1",
+    "pinyin_tone": "jiao3 mo2 bai2 ban1",
+    "length": 4
+  },
+  {
+    "term": "角膜缘",
+    "pinyin": "jiao3 mo2 yuan2",
+    "pinyin_tone": "jiao3 mo2 yuan2",
+    "length": 3
+  },
+  {
+    "term": "诊断为",
+    "pinyin": "zhen3 duan4 wei4",
+    "pinyin_tone": "zhen3 duan4 wei4",
+    "length": 3
+  },
+  {
+    "term": "诊疗经过",
+    "pinyin": "zhen3 liao2 jing1 guo4",
+    "pinyin_tone": "zhen3 liao2 jing1 guo4",
+    "length": 4
+  },
+  {
+    "term": "诱因",
+    "pinyin": "you4 yin1",
+    "pinyin_tone": "you4 yin1",
+    "length": 2
+  },
+  {
+    "term": "诺适得(Lucentis)",
+    "pinyin": "nuo4 shi4 de2 (Lucentis)",
+    "pinyin_tone": "nuo4 shi4 de2 (Lucentis)",
+    "length": 13
+  },
+  {
+    "term": "贝伐珠单抗",
+    "pinyin": "bei4 fa2 zhu1 dan1 kang4",
+    "pinyin_tone": "bei4 fa2 zhu1 dan1 kang4",
+    "length": 5
+  },
+  {
+    "term": "赘片",
+    "pinyin": "zhui4 pian4",
+    "pinyin_tone": "zhui4 pian4",
+    "length": 2
+  },
+  {
+    "term": "走行正常",
+    "pinyin": "zou3 xing2 zheng4 chang2",
+    "pinyin_tone": "zou3 xing2 zheng4 chang2",
+    "length": 4
+  },
+  {
+    "term": "超乳",
+    "pinyin": "chao1 ru3",
+    "pinyin_tone": "chao1 ru3",
+    "length": 2
+  },
+  {
+    "term": "超声乳化",
+    "pinyin": "chao1 sheng1 ru3 hua4",
+    "pinyin_tone": "chao1 sheng1 ru3 hua4",
+    "length": 4
+  },
+  {
+    "term": "超声生物显微镜",
+    "pinyin": "chao1 sheng1 sheng1 wu4 xian3 wei1 jing4",
+    "pinyin_tone": "chao1 sheng1 sheng1 wu4 xian3 wei1 jing4",
+    "length": 7
+  },
+  {
+    "term": "越来越看不清楚",
+    "pinyin": "yue4 lai2 yue4 kan4 bu4 qing1 chu3",
+    "pinyin_tone": "yue4 lai2 yue4 kan4 bu4 qing1 chu3",
+    "length": 7
+  },
+  {
+    "term": "软性白内障",
+    "pinyin": "ruan3 xing4 bai2 nei4 zhang4",
+    "pinyin_tone": "ruan3 xing4 bai2 nei4 zhang4",
+    "length": 5
+  },
+  {
+    "term": "轴深约",
+    "pinyin": "zhou2 shen1 yue1",
+    "pinyin_tone": "zhou2 shen1 yue1",
+    "length": 3
+  },
+  {
+    "term": "较前加重",
+    "pinyin": "jiao4 qian2 jia1 zhong4",
+    "pinyin_tone": "jiao4 qian2 jia1 zhong4",
+    "length": 4
+  },
+  {
+    "term": "较前好转",
+    "pinyin": "jiao4 qian2 hao3 zhuan3",
+    "pinyin_tone": "jiao4 qian2 hao3 zhuan3",
+    "length": 4
+  },
+  {
+    "term": "辅助检查",
+    "pinyin": "fu3 zhu4 jian3 cha2",
+    "pinyin_tone": "fu3 zhu4 jian3 cha2",
+    "length": 4
+  },
+  {
+    "term": "输入",
+    "pinyin": "shu1 ru4",
+    "pinyin_tone": "shu1 ru4",
+    "length": 2
+  },
+  {
+    "term": "过敏史",
+    "pinyin": "guo4 min3 shi3",
+    "pinyin_tone": "guo4 min3 shi3",
+    "length": 3
+  },
+  {
+    "term": "过熟",
+    "pinyin": "guo4 shu2",
+    "pinyin_tone": "guo4 shu2",
+    "length": 2
+  },
+  {
+    "term": "近视",
+    "pinyin": "jin4 shi4",
+    "pinyin_tone": "jin4 shi4",
+    "length": 2
+  },
+  {
+    "term": "近视力",
+    "pinyin": "jin4 shi4 li4",
+    "pinyin_tone": "jin4 shi4 li4",
+    "length": 3
+  },
+  {
+    "term": "近视力下降",
+    "pinyin": "jin4 shi4 li4 xia4 jiang4",
+    "pinyin_tone": "jin4 shi4 li4 xia4 jiang4",
+    "length": 5
+  },
+  {
+    "term": "近视度数加深",
+    "pinyin": "jin4 shi4 du4 shu4 jia1 shen1",
+    "pinyin_tone": "jin4 shi4 du4 shu4 jia1 shen1",
+    "length": 6
+  },
+  {
+    "term": "远视",
+    "pinyin": "yuan3 shi4",
+    "pinyin_tone": "yuan3 shi4",
+    "length": 2
+  },
+  {
+    "term": "透明",
+    "pinyin": "tou4 ming2",
+    "pinyin_tone": "tou4 ming2",
+    "length": 2
+  },
+  {
+    "term": "通用名",
+    "pinyin": "tong1 yong4 ming2",
+    "pinyin_tone": "tong1 yong4 ming2",
+    "length": 3
+  },
+  {
+    "term": "通畅",
+    "pinyin": "tong1 chang4",
+    "pinyin_tone": "tong1 chang4",
+    "length": 2
+  },
+  {
+    "term": "重度(核呈深褐色)",
+    "pinyin": "zhong4 du4 ( he2 cheng2 shen1 he4 se4 )",
+    "pinyin_tone": "zhong4 du4 ( he2 cheng2 shen1 he4 se4 )",
+    "length": 9
+  },
+  {
+    "term": "重影",
+    "pinyin": "chong2 ying3",
+    "pinyin_tone": "chong2 ying3",
+    "length": 2
+  },
+  {
+    "term": "鉴别诊断",
+    "pinyin": "jian4 bie2 zhen3 duan4",
+    "pinyin_tone": "jian4 bie2 zhen3 duan4",
+    "length": 4
+  },
+  {
+    "term": "门诊复查",
+    "pinyin": "men2 zhen3 fu4 cha2",
+    "pinyin_tone": "men2 zhen3 fu4 cha2",
+    "length": 4
+  },
+  {
+    "term": "闪光感",
+    "pinyin": "shan3 guang1 gan3",
+    "pinyin_tone": "shan3 guang1 gan3",
+    "length": 3
+  },
+  {
+    "term": "间病区",
+    "pinyin": "jian1 bing4 qu1",
+    "pinyin_tone": "jian1 bing4 qu1",
+    "length": 3
+  },
+  {
+    "term": "阿柏西普",
+    "pinyin": "a1 bai3 xi1 pu3",
+    "pinyin_tone": "a1 bai3 xi1 pu3",
+    "length": 4
+  },
+  {
+    "term": "阿柏西普玻璃体腔注射",
+    "pinyin": "a1 bai3 xi1 pu3 bo1 li2 ti3 qiang1 zhu4 she4",
+    "pinyin_tone": "a1 bai3 xi1 pu3 bo1 li2 ti3 qiang1 zhu4 she4",
+    "length": 10
+  },
+  {
+    "term": "随访计划",
+    "pinyin": "sui2 fang3 ji4 hua4",
+    "pinyin_tone": "sui2 fang3 ji4 hua4",
+    "length": 4
+  },
+  {
+    "term": "雷珠单抗",
+    "pinyin": "lei2 zhu1 dan1 kang4",
+    "pinyin_tone": "lei2 zhu1 dan1 kang4",
+    "length": 4
+  },
+  {
+    "term": "雷珠单抗玻璃体腔注射",
+    "pinyin": "lei2 zhu1 dan1 kang4 bo1 li2 ti3 qiang1 zhu4 she4",
+    "pinyin_tone": "lei2 zhu1 dan1 kang4 bo1 li2 ti3 qiang1 zhu4 she4",
+    "length": 10
+  },
+  {
+    "term": "雾蒙蒙",
+    "pinyin": "wu4 meng2 meng2",
+    "pinyin_tone": "wu4 meng2 meng2",
+    "length": 3
+  },
+  {
+    "term": "霰粒肿",
+    "pinyin": "xian4 li4 zhong3",
+    "pinyin_tone": "xian4 li4 zhong3",
+    "length": 3
+  },
+  {
+    "term": "青光眼",
+    "pinyin": "qing1 guang1 yan3",
+    "pinyin_tone": "qing1 guang1 yan3",
+    "length": 3
+  },
+  {
+    "term": "静脉注射",
+    "pinyin": "jing4 mai4 zhu4 she4",
+    "pinyin_tone": "jing4 mai4 zhu4 she4",
+    "length": 4
+  },
+  {
+    "term": "静脉滴注",
+    "pinyin": "jing4 mai4 di1 zhu4",
+    "pinyin_tone": "jing4 mai4 di1 zhu4",
+    "length": 4
+  },
+  {
+    "term": "静脉阻塞",
+    "pinyin": "jing4 mai4 zu3 se4",
+    "pinyin_tone": "jing4 mai4 zu3 se4",
+    "length": 4
+  },
+  {
+    "term": "非渗出性年龄相关性黄斑变性",
+    "pinyin": "fei1 shen4 chu1 xing4 nian2 ling2 xiang1 guan1 xing4 huang2 ban1 bian4 xing4",
+    "pinyin_tone": "fei1 shen4 chu1 xing4 nian2 ling2 xiang1 guan1 xing4 huang2 ban1 bian4 xing4",
+    "length": 13
+  },
+  {
+    "term": "项目",
+    "pinyin": "xiang4 mu4",
+    "pinyin_tone": "xiang4 mu4",
+    "length": 2
+  },
+  {
+    "term": "颞侧",
+    "pinyin": "nie4 ce4",
+    "pinyin_tone": "nie4 ce4",
+    "length": 2
+  },
+  {
+    "term": "飞蚊症",
+    "pinyin": "fei1 wen2 zheng4",
+    "pinyin_tone": "fei1 wen2 zheng4",
+    "length": 3
+  },
+  {
+    "term": "食欲可",
+    "pinyin": "shi2 yu4 ke3",
+    "pinyin_tone": "shi2 yu4 ke3",
+    "length": 3
+  },
+  {
+    "term": "高度近视引起的",
+    "pinyin": "gao1 du4 jin4 shi4 yin3 qi3 de",
+    "pinyin_tone": "gao1 du4 jin4 shi4 yin3 qi3 de",
+    "length": 7
+  },
+  {
+    "term": "高眼压",
+    "pinyin": "gao1 yan3 ya1",
+    "pinyin_tone": "gao1 yan3 ya1",
+    "length": 3
+  },
+  {
+    "term": "高脂血症",
+    "pinyin": "gao1 zhi1 xue4 zheng4",
+    "pinyin_tone": "gao1 zhi1 xue4 zheng4",
+    "length": 4
+  },
+  {
+    "term": "高血压",
+    "pinyin": "gao1 xue4 ya1",
+    "pinyin_tone": "gao1 xue4 ya1",
+    "length": 3
+  },
+  {
+    "term": "高血脂",
+    "pinyin": "gao1 xue4 zhi1",
+    "pinyin_tone": "gao1 xue4 zhi1",
+    "length": 3
+  },
+  {
+    "term": "麦粒肿",
+    "pinyin": "mai4 li4 zhong3",
+    "pinyin_tone": "mai4 li4 zhong3",
+    "length": 3
+  },
+  {
+    "term": "黄斑",
+    "pinyin": "huang2 ban1",
+    "pinyin_tone": "huang2 ban1",
+    "length": 2
+  },
+  {
+    "term": "黄斑前膜",
+    "pinyin": "huang2 ban1 qian2 mo2",
+    "pinyin_tone": "huang2 ban1 qian2 mo2",
+    "length": 4
+  },
+  {
+    "term": "黄斑变性",
+    "pinyin": "huang2 ban1 bian4 xing4",
+    "pinyin_tone": "huang2 ban1 bian4 xing4",
+    "length": 4
+  },
+  {
+    "term": "黄斑水肿",
+    "pinyin": "huang2 ban1 shui3 zhong3",
+    "pinyin_tone": "huang2 ban1 shui3 zhong3",
+    "length": 4
+  },
+  {
+    "term": "黄斑裂孔",
+    "pinyin": "huang2 ban1 lie4 kong3",
+    "pinyin_tone": "huang2 ban1 lie4 kong3",
+    "length": 4
+  },
+  {
+    "term": "鼻侧",
+    "pinyin": "bi2 ce4",
+    "pinyin_tone": "bi2 ce4",
+    "length": 2
+  }
+]
