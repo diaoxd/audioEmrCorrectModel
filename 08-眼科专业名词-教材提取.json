@@ -1,0 +1,8912 @@
+[
+  {
+    "term": "1型神经纤维瘤病",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "A-V 型斜视",
+    "category": "疾病诊断",
+    "english": "A-V"
+  },
+  {
+    "term": "A、V型斜视",
+    "category": "疾病诊断",
+    "english": "A and V patterns"
+  },
+  {
+    "term": "Behcet 病",
+    "category": "疾病诊断",
+    "english": "Behcet disease"
+  },
+  {
+    "term": "Best 病",
+    "category": "疾病诊断",
+    "english": "Best"
+  },
+  {
+    "term": "Best病",
+    "category": "疾病诊断",
+    "english": "Best disease"
+  },
+  {
+    "term": "Bowen病",
+    "category": "疾病诊断",
+    "english": "Bowen"
+  },
+  {
+    "term": "Coats 病",
+    "category": "疾病诊断",
+    "english": "Coats"
+  },
+  {
+    "term": "Coats病",
+    "category": "疾病诊断",
+    "english": "Coats disease"
+  },
+  {
+    "term": "Eales病",
+    "category": "疾病诊断",
+    "english": "Eales disease"
+  },
+  {
+    "term": "Fuchs 虹膜异色性虹膜睫状体炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "Fuchs 角膜内皮营养不良",
+    "category": "疾病诊断",
+    "english": "Fuchs endothelial dystrophy of cornea"
+  },
+  {
+    "term": "Fuchs角膜内皮营养不良",
+    "category": "疾病诊断",
+    "english": "Fuchs endothelial dystrophy of cornea"
+  },
+  {
+    "term": "Graves眼病",
+    "category": "疾病诊断",
+    "english": "Graves’ ophthalmopathy"
+  },
+  {
+    "term": "Kimura病",
+    "category": "疾病诊断",
+    "english": "Kimura"
+  },
+  {
+    "term": "Leber遗传性视神经病变",
+    "category": "疾病诊断",
+    "english": "Leber hereditary optic neuropathy, LHON"
+  },
+  {
+    "term": "Morgagnian 白内障",
+    "category": "疾病诊断",
+    "english": "Morgagnian"
+  },
+  {
+    "term": "Peters异常",
+    "category": "疾病诊断",
+    "english": "Peters"
+  },
+  {
+    "term": "Stargardt 病",
+    "category": "疾病诊断",
+    "english": "Stargardt"
+  },
+  {
+    "term": "Stargardt病",
+    "category": "疾病诊断",
+    "english": "Stargardt disease"
+  },
+  {
+    "term": "Terrien 边缘变性",
+    "category": "疾病诊断",
+    "english": "Terrien marginal degeneration"
+  },
+  {
+    "term": "Thygeson 浅层点状角膜炎",
+    "category": "疾病诊断",
+    "english": "superficial punctate keratitis of Thygeson"
+  },
+  {
+    "term": "Valsalva视网膜病变",
+    "category": "疾病诊断",
+    "english": "Valsalva 视网膜病变"
+  },
+  {
+    "term": "Vogt-小柳原田病",
+    "category": "疾病诊断",
+    "english": "Vogt-Koyanagi-Harada disease"
+  },
+  {
+    "term": "V型斜视",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "Wegener肉芽肿",
+    "category": "疾病诊断",
+    "english": "Wegener"
+  },
+  {
+    "term": "X 连锁视网膜劈裂症",
+    "category": "疾病诊断",
+    "english": "X"
+  },
+  {
+    "term": "X连锁视网膜劈裂症",
+    "category": "疾病诊断",
+    "english": "X-linked retinoschisis"
+  },
+  {
+    "term": "von Hippel-Lindau病",
+    "category": "疾病诊断",
+    "english": "von Hippel-Lindau"
+  },
+  {
+    "term": "三侧性视网膜母细胞瘤",
+    "category": "疾病诊断",
+    "english": "RB"
+  },
+  {
+    "term": "上斜肌麻痹",
+    "category": "疾病诊断",
+    "english": "superior oblique muscle palsy"
+  },
+  {
+    "term": "上皮型角膜炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "上皮基底膜营养不良",
+    "category": "疾病诊断",
+    "english": "epithelial basement membrane dystrophy"
+  },
+  {
+    "term": "上睑下垂",
+    "category": "疾病诊断",
+    "english": "ptosis"
+  },
+  {
+    "term": "下睑外翻",
+    "category": "疾病诊断",
+    "english": "ectropion"
+  },
+  {
+    "term": "不规则散光",
+    "category": "疾病诊断",
+    "english": "irregular astigmatism"
+  },
+  {
+    "term": "丝状角膜炎",
+    "category": "疾病诊断",
+    "english": "filamentary keratitis"
+  },
+  {
+    "term": "中心性浆液性脉络膜视网膜病变",
+    "category": "疾病诊断",
+    "english": "central serous chorioretinopathy, CSC"
+  },
+  {
+    "term": "中心性浆液性视网膜脉络膜病变",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "中心注视性弱视",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "中毒性或代谢性视神经病变",
+    "category": "疾病诊断",
+    "english": "toxic or metabolic optic neuropathy"
+  },
+  {
+    "term": "中间葡萄膜炎",
+    "category": "疾病诊断",
+    "english": "intermediate uveitis"
+  },
+  {
+    "term": "乳头状瘤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "交感性眼炎",
+    "category": "疾病诊断",
+    "english": "sympathetic ophthalmia"
+  },
+  {
+    "term": "交替性斜视",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "交界痣",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "代谢性白内障",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "伪盲",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "低视力",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "低钙性白内障",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "倒睫",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "假性胬肉",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "假性视盘水肿",
+    "category": "疾病诊断",
+    "english": "pseudo-papilloedema"
+  },
+  {
+    "term": "假性视盘炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "假膜性结膜炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "儿童眼外伤",
+    "category": "疾病诊断",
+    "english": "pediatric ocular trauma"
+  },
+  {
+    "term": "儿童青光眼",
+    "category": "疾病诊断",
+    "english": "pediatric glaucoma"
+  },
+  {
+    "term": "先天性上斜肌麻痹",
+    "category": "疾病诊断",
+    "english": "congenital superior oblique muscle palsy"
+  },
+  {
+    "term": "先天性上睑下垂",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "先天性内斜视",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "先天性外斜视",
+    "category": "疾病诊断",
+    "english": "congenital exotropia"
+  },
+  {
+    "term": "先天性小眼球",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "先天性小眼球和无眼球",
+    "category": "疾病诊断",
+    "english": "congenital microphthalmia and anophthalmia"
+  },
+  {
+    "term": "先天性斜视",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "先天性白内障",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "先天性眼外肌纤维化",
+    "category": "疾病诊断",
+    "english": "congenital fibrosis of the extraocular muscles"
+  },
+  {
+    "term": "先天性眼球震颤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "先天性睑内翻",
+    "category": "疾病诊断",
+    "english": "congenital entropion"
+  },
+  {
+    "term": "先天性脑神经异常支配疾病",
+    "category": "疾病诊断",
+    "english": "congenital cranial dysinnervation disorders"
+  },
+  {
+    "term": "先天性色觉障碍",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "先天性视网膜色素上皮肥大",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "先天性运动性眼球震颤",
+    "category": "疾病诊断",
+    "english": "congenital motor nystagmus"
+  },
+  {
+    "term": "先天性青光眼",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "先天性静止性夜盲症",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "先天眼眶异常",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "免疫性基质型角膜炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "免疫性结膜炎",
+    "category": "疾病诊断",
+    "english": "immunologic conjunctivitis"
+  },
+  {
+    "term": "全眼球炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "全色盲",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "全葡萄膜炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "全远视",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "共同性内斜视",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "共同性斜视",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "内斜视",
+    "category": "疾病诊断",
+    "english": "esotropia"
+  },
+  {
+    "term": "内皮型角膜炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "内睑腺炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "内翻性乳头状瘤",
+    "category": "疾病诊断",
+    "english": "inverted papilloma"
+  },
+  {
+    "term": "内隐斜",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "冲动型眼球震颤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "前巩膜炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "前房积血",
+    "category": "疾病诊断",
+    "english": "hyphema"
+  },
+  {
+    "term": "前葡萄膜炎",
+    "category": "疾病诊断",
+    "english": "anterior uveitis"
+  },
+  {
+    "term": "前部缺血性视神经病变",
+    "category": "疾病诊断",
+    "english": "anterior ischemic optic neuropathy, AION"
+  },
+  {
+    "term": "前部葡萄膜炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "动眼神经麻痹",
+    "category": "疾病诊断",
+    "english": "oculomotor nerve palsy"
+  },
+  {
+    "term": "动脉硬化性视网膜病变",
+    "category": "疾病诊断",
+    "english": "arteriosclerotic retinopathy"
+  },
+  {
+    "term": "动静脉畸形",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "包涵体性结膜炎",
+    "category": "疾病诊断",
+    "english": "inclusion conjunctivitis"
+  },
+  {
+    "term": "化学伤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "化学烧伤",
+    "category": "疾病诊断",
+    "english": "chemical burn"
+  },
+  {
+    "term": "化脓性眼内炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "半乳糖性白内障",
+    "category": "疾病诊断",
+    "english": "galactose cataract"
+  },
+  {
+    "term": "单眼上转不足",
+    "category": "疾病诊断",
+    "english": "monocular elevation deficiency"
+  },
+  {
+    "term": "单眼弱视",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "单眼性斜视",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "单眼斜视",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "单眼无晶状体",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "单纯性近视",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "单纯疱疹病毒性睑皮炎",
+    "category": "疾病诊断",
+    "english": "herpes simplex dermatitis of eyelid"
+  },
+  {
+    "term": "单纯疱疹病毒性角膜炎",
+    "category": "疾病诊断",
+    "english": "herpes simplex keratitis"
+  },
+  {
+    "term": "单纯近视散光",
+    "category": "疾病诊断",
+    "english": "simple myopic astigmatism"
+  },
+  {
+    "term": "单纯远视散光",
+    "category": "疾病诊断",
+    "english": "simple hyperopic astigmatism"
+  },
+  {
+    "term": "卡波西肉瘤",
+    "category": "疾病诊断",
+    "english": "Kaposi sarcoma"
+  },
+  {
+    "term": "卵黄样黄斑营养不良",
+    "category": "疾病诊断",
+    "english": "vitelliform macular dystrophy"
+  },
+  {
+    "term": "压迫性视神经病变",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "原位癌",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "原位黑色素瘤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "原发先天性青光眼",
+    "category": "疾病诊断",
+    "english": "primary congenital glaucoma"
+  },
+  {
+    "term": "原发性开角型青光眼",
+    "category": "疾病诊断",
+    "english": "primary open-angle glaucoma"
+  },
+  {
+    "term": "原发性眼球震颤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "原发性视网膜色素变性",
+    "category": "疾病诊断",
+    "english": "RP"
+  },
+  {
+    "term": "原发性闭角型青光眼",
+    "category": "疾病诊断",
+    "english": "primary angle-closure glaucoma"
+  },
+  {
+    "term": "原发性青光眼",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "双上转肌麻痹",
+    "category": "疾病诊断",
+    "english": "double elevator palsy"
+  },
+  {
+    "term": "变态反应性结膜炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "同型半胱氨酸尿症",
+    "category": "疾病诊断",
+    "english": "homocystinuria"
+  },
+  {
+    "term": "后发性白内障",
+    "category": "疾病诊断",
+    "english": "after-cataract"
+  },
+  {
+    "term": "后囊下白内障",
+    "category": "疾病诊断",
+    "english": "posterior subcapsular cataract"
+  },
+  {
+    "term": "后囊膜混浊",
+    "category": "疾病诊断",
+    "english": "posterior capsular opacification"
+  },
+  {
+    "term": "后天性眼球震颤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "后巩膜炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "后巩膜破裂伤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "后弹力层膨出",
+    "category": "疾病诊断",
+    "english": "descemetocele"
+  },
+  {
+    "term": "后葡萄膜炎",
+    "category": "疾病诊断",
+    "english": "posterior uveitis"
+  },
+  {
+    "term": "周期交替性眼球震颤",
+    "category": "疾病诊断",
+    "english": "periodic alternating nystagmus"
+  },
+  {
+    "term": "周期性内斜视",
+    "category": "疾病诊断",
+    "english": "cyclic esotropia"
+  },
+  {
+    "term": "周边渗出性出血性脉络膜病变",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "咽结膜热",
+    "category": "疾病诊断",
+    "english": "pharyngoconjunctival fever"
+  },
+  {
+    "term": "圆锥形晶状体",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "圆锥角膜",
+    "category": "疾病诊断",
+    "english": "keratoconus"
+  },
+  {
+    "term": "地图-点状-指纹状营养不良",
+    "category": "疾病诊断",
+    "english": "map-dot-finger print dystrophy"
+  },
+  {
+    "term": "地图状角膜溃疡",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "坏死性基质型角膜炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "坏死性视网膜炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "垂直分离性斜视",
+    "category": "疾病诊断",
+    "english": "dissociated vertical deviation"
+  },
+  {
+    "term": "垂直性眼球震颤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "垂直斜视",
+    "category": "疾病诊断",
+    "english": "vertical strabismus"
+  },
+  {
+    "term": "基底细胞癌",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "基本型内斜视",
+    "category": "疾病诊断",
+    "english": "basic esotropia"
+  },
+  {
+    "term": "基质型角膜炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "增生性糖尿病视网膜病变",
+    "category": "疾病诊断",
+    "english": "proliferative diabetic retinopathy, PDR"
+  },
+  {
+    "term": "复合伤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "复合性眼眶骨折",
+    "category": "疾病诊断",
+    "english": "complex orbital fracture"
+  },
+  {
+    "term": "复合痣",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "复合近视散光",
+    "category": "疾病诊断",
+    "english": "compound myopic astigmatism"
+  },
+  {
+    "term": "复合远视散光",
+    "category": "疾病诊断",
+    "english": "compound hyperopic astigmatism"
+  },
+  {
+    "term": "外伤性感染性眼内炎",
+    "category": "疾病诊断",
+    "english": "traumatic infectious endophthalmitis"
+  },
+  {
+    "term": "外伤性视神经病变",
+    "category": "疾病诊断",
+    "english": "traumatic optic neuropathy"
+  },
+  {
+    "term": "外层渗出性视网膜病变",
+    "category": "疾病诊断",
+    "english": "Coats"
+  },
+  {
+    "term": "外斜视",
+    "category": "疾病诊断",
+    "english": "exotropia"
+  },
+  {
+    "term": "外直肌麻痹",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "外睑腺炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "外隐斜",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "多形性腺瘤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "大泡性角膜病变",
+    "category": "疾病诊断",
+    "english": "bullous keratopathy"
+  },
+  {
+    "term": "大角膜",
+    "category": "疾病诊断",
+    "english": "megalocornea"
+  },
+  {
+    "term": "太田痣",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "婴儿型内斜视",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "孔源性视网膜脱离",
+    "category": "疾病诊断",
+    "english": "rhegmatogenous retinal detachment"
+  },
+  {
+    "term": "季节性过敏性结膜炎",
+    "category": "疾病诊断",
+    "english": "seasonal allergic conjunctivitis"
+  },
+  {
+    "term": "实质性结膜干燥症",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "家族性渗出性玻璃体视网膜病变",
+    "category": "疾病诊断",
+    "english": "familial exudative vitreoretinopathy"
+  },
+  {
+    "term": "小口氏病",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "小晶状体",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "小梁炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "小眼球",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "小角膜",
+    "category": "疾病诊断",
+    "english": "microcornea"
+  },
+  {
+    "term": "屈光不正",
+    "category": "疾病诊断",
+    "english": "refractive error"
+  },
+  {
+    "term": "屈光不正性弱视",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "屈光参差",
+    "category": "疾病诊断",
+    "english": "anisometropia"
+  },
+  {
+    "term": "屈光参差性弱视",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "屈光性弱视",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "屈光性调节性内斜视",
+    "category": "疾病诊断",
+    "english": "refractive accommodative esotropia"
+  },
+  {
+    "term": "屈光性近视",
+    "category": "疾病诊断",
+    "english": "refractive myopia"
+  },
+  {
+    "term": "屈光指数性远视",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "屈光间质混浊",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "展神经麻痹",
+    "category": "疾病诊断",
+    "english": "abducens nerve palsy"
+  },
+  {
+    "term": "巨乳头性结膜炎",
+    "category": "疾病诊断",
+    "english": "giant papillary conjunctivitis"
+  },
+  {
+    "term": "巨细胞动脉炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "巨细胞病毒性视网膜炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "巩膜周围炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "巩膜炎",
+    "category": "疾病诊断",
+    "english": "sclera"
+  },
+  {
+    "term": "带状疱疹性角膜炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "带状疱疹病毒性睑皮炎",
+    "category": "疾病诊断",
+    "english": "herpes zoster dermatitis of eyelid"
+  },
+  {
+    "term": "带状角膜病变",
+    "category": "疾病诊断",
+    "english": "band-shaped keratopathy"
+  },
+  {
+    "term": "常年性过敏性结膜炎",
+    "category": "疾病诊断",
+    "english": "perennial allergic conjunctivitis"
+  },
+  {
+    "term": "干眼",
+    "category": "疾病诊断",
+    "english": "dry eye"
+  },
+  {
+    "term": "干眼症",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "年龄相关性白内障",
+    "category": "疾病诊断",
+    "english": "age-related cataract"
+  },
+  {
+    "term": "年龄相关性黄斑变性",
+    "category": "疾病诊断",
+    "english": "AMD"
+  },
+  {
+    "term": "并发性白内障",
+    "category": "疾病诊断",
+    "english": "complicated cataract"
+  },
+  {
+    "term": "开放性眼外伤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "开角型青光眼",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "异物伤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "弓形虫性视网膜脉络膜炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "弥漫性角膜上皮炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "弱视",
+    "category": "疾病诊断",
+    "english": "amblyopia"
+  },
+  {
+    "term": "强直性脊柱炎",
+    "category": "疾病诊断",
+    "english": "ankylosing spondylitis"
+  },
+  {
+    "term": "形觉剥夺性弱视",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "急性共同性内斜视",
+    "category": "疾病诊断",
+    "english": "acute concomitant esotropia"
+  },
+  {
+    "term": "急性前葡萄膜炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "急性化脓性结膜炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "急性卡他性结膜炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "急性或亚急性细菌性结膜炎",
+    "category": "疾病诊断",
+    "english": "acute or subacute bacterial conjunctivitis"
+  },
+  {
+    "term": "急性泪囊炎",
+    "category": "疾病诊断",
+    "english": "acute dacryocystitis"
+  },
+  {
+    "term": "急性泪腺炎",
+    "category": "疾病诊断",
+    "english": "acute dacryoadenitis"
+  },
+  {
+    "term": "急性滤泡性结膜炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "急性细菌性结膜炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "急性虹膜睫状体炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "急性视网膜坏死",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "急性闭角型青光眼",
+    "category": "疾病诊断",
+    "english": "acute angle-closure glaucoma"
+  },
+  {
+    "term": "性病淋巴肉芽肿",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "性病淋巴肉芽肿性结膜炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "恒定性外斜视",
+    "category": "疾病诊断",
+    "english": "constant exotropia"
+  },
+  {
+    "term": "恒定性斜视",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "息肉样脉络膜血管病变",
+    "category": "疾病诊断",
+    "english": "polypoidal choroidal vasculopathy, PCV"
+  },
+  {
+    "term": "恶性混合瘤",
+    "category": "疾病诊断",
+    "english": "malignant mixed tumor"
+  },
+  {
+    "term": "恶性眼球突出",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "恶性青光眼",
+    "category": "疾病诊断",
+    "english": "malignant glaucoma"
+  },
+  {
+    "term": "慢性传染性结膜角膜炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "慢性前葡萄膜炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "慢性泪囊炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "慢性泪腺炎",
+    "category": "疾病诊断",
+    "english": "chronic dacryoadenitis"
+  },
+  {
+    "term": "慢性细菌性结膜炎",
+    "category": "疾病诊断",
+    "english": "chronic bacterial conjunctivitis"
+  },
+  {
+    "term": "慢性结膜炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "慢性闭角型青光眼",
+    "category": "疾病诊断",
+    "english": "chronic angle-closure glaucoma"
+  },
+  {
+    "term": "慢性非肉芽肿性葡萄膜炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "房角后退性青光眼",
+    "category": "疾病诊断",
+    "english": "angle-recession glaucoma"
+  },
+  {
+    "term": "手足搐搦性白内障",
+    "category": "疾病诊断",
+    "english": "tetany cataract"
+  },
+  {
+    "term": "接触性皮炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "接触性睑皮炎",
+    "category": "疾病诊断",
+    "english": "contact dermatitis of eyelid"
+  },
+  {
+    "term": "放射状角膜神经炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "散光",
+    "category": "疾病诊断",
+    "english": "astigmatism"
+  },
+  {
+    "term": "斜视",
+    "category": "疾病诊断",
+    "english": "strabismus"
+  },
+  {
+    "term": "斜视性弱视",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "斜轴散光",
+    "category": "疾病诊断",
+    "english": "oblique astigmatism"
+  },
+  {
+    "term": "新生儿泪囊炎",
+    "category": "疾病诊断",
+    "english": "neonatal dacryocystitis"
+  },
+  {
+    "term": "新生儿淋球菌性结膜炎",
+    "category": "疾病诊断",
+    "english": "neonatal gonococcal conjunctivitis"
+  },
+  {
+    "term": "新生儿淋菌性结膜炎",
+    "category": "疾病诊断",
+    "english": "neonatal gonococcal conjunctivitis"
+  },
+  {
+    "term": "新生血管性青光眼",
+    "category": "疾病诊断",
+    "english": "neovascular glaucoma"
+  },
+  {
+    "term": "新生血管青光眼",
+    "category": "疾病诊断",
+    "english": "neovascular glaucoma"
+  },
+  {
+    "term": "施万细胞瘤",
+    "category": "疾病诊断",
+    "english": "Schwannoma"
+  },
+  {
+    "term": "旁中心注视性弱视",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "旋转性眼球震颤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "无泪症",
+    "category": "疾病诊断",
+    "english": "alacrimia"
+  },
+  {
+    "term": "无色素上皮腺瘤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "无色素上皮腺癌",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "无菌性眶蜂窝织炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "日光性视网膜病变",
+    "category": "疾病诊断",
+    "english": "solar retinopathy"
+  },
+  {
+    "term": "早产儿视网膜病变",
+    "category": "疾病诊断",
+    "english": "retinopathy of prematurity, ROP"
+  },
+  {
+    "term": "星状玻璃体变性",
+    "category": "疾病诊断",
+    "english": "asteroid hyalosis"
+  },
+  {
+    "term": "春季卡他性结膜炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "春季角膜结膜炎",
+    "category": "疾病诊断",
+    "english": "vernal keratoconjunctivitis"
+  },
+  {
+    "term": "显性斜视",
+    "category": "疾病诊断",
+    "english": "tropia"
+  },
+  {
+    "term": "显性眼球震颤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "显性远视",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "晶状体不全脱位",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "晶状体位置异常",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "晶状体异位",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "晶状体性近视",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "晶状体溶解性青光眼",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "晶状体脱位",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "暴露性角膜炎",
+    "category": "疾病诊断",
+    "english": "exposure keratitis"
+  },
+  {
+    "term": "曲率性远视",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "束状角膜炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "板层裂伤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "树枝状角膜炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "核性白内障",
+    "category": "疾病诊断",
+    "english": "nuclear cataract"
+  },
+  {
+    "term": "梅毒",
+    "category": "疾病诊断",
+    "english": "syphilis"
+  },
+  {
+    "term": "梅毒性角膜基质炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "棘阿米巴角巩膜炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "棘阿米巴角膜炎",
+    "category": "疾病诊断",
+    "english": "acanthamoeba keratitis"
+  },
+  {
+    "term": "横纹肌肉瘤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "正常眼压性青光眼",
+    "category": "疾病诊断",
+    "english": "normal tension glaucoma"
+  },
+  {
+    "term": "正视眼",
+    "category": "疾病诊断",
+    "english": "emmetropia"
+  },
+  {
+    "term": "水平性眼球震颤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "水平斜视",
+    "category": "疾病诊断",
+    "english": "horizontal strabismus"
+  },
+  {
+    "term": "水液缺乏型干眼",
+    "category": "疾病诊断",
+    "english": "aqueous tear deficiency"
+  },
+  {
+    "term": "永存原始玻璃体增生症",
+    "category": "疾病诊断",
+    "english": "PHPV"
+  },
+  {
+    "term": "沙眼",
+    "category": "疾病诊断",
+    "english": "trachoma"
+  },
+  {
+    "term": "泡性结膜炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "泡性角膜结膜炎",
+    "category": "疾病诊断",
+    "english": "phlyctenular keratoconjunctivitis"
+  },
+  {
+    "term": "泪器肿瘤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "泪囊乳头状瘤",
+    "category": "疾病诊断",
+    "english": "papilloma of the lacrimal sac"
+  },
+  {
+    "term": "泪囊炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "泪囊瘘管",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "泪囊鳞状细胞癌",
+    "category": "疾病诊断",
+    "english": "squamous carcinoma of the lacrimal sac"
+  },
+  {
+    "term": "泪囊黑色素瘤",
+    "category": "疾病诊断",
+    "english": "melanoma of the lacrimal sac"
+  },
+  {
+    "term": "泪小管炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "泪腺多形性腺瘤",
+    "category": "疾病诊断",
+    "english": "pleomorphic adenomas of the lacrimal gland"
+  },
+  {
+    "term": "泪腺多形性腺癌",
+    "category": "疾病诊断",
+    "english": "pleomorphic adenocarcinoma"
+  },
+  {
+    "term": "泪腺淋巴瘤",
+    "category": "疾病诊断",
+    "english": "lymphoma of the lacrimal gland"
+  },
+  {
+    "term": "泪腺炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "泪腺肿瘤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "泪腺脱垂",
+    "category": "疾病诊断",
+    "english": "dislocation of lacrimal gland"
+  },
+  {
+    "term": "泪腺腺样囊性癌",
+    "category": "疾病诊断",
+    "english": "adenoid cystic carcinoma of the lacrimal gland"
+  },
+  {
+    "term": "泪腺良性混合瘤",
+    "category": "疾病诊断",
+    "english": "benign mixed tumor of the lacrimal gland"
+  },
+  {
+    "term": "泪道不完全阻塞",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "泪道肿瘤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "泪道阻塞",
+    "category": "疾病诊断",
+    "english": "lacrimal passage"
+  },
+  {
+    "term": "流行性出血性结膜炎",
+    "category": "疾病诊断",
+    "english": "epidemic hemorrhagic conjunctivitis"
+  },
+  {
+    "term": "流行性角膜结膜炎",
+    "category": "疾病诊断",
+    "english": "epidemic keratoconjunctivitis"
+  },
+  {
+    "term": "浅层点状角膜炎",
+    "category": "疾病诊断",
+    "english": "superficial punctate keratitis"
+  },
+  {
+    "term": "浆液性视网膜脱离",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "海绵状血管瘤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "海绵状静脉畸形",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "海绵窦瘘",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "海绵窦血栓",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "海绵窦血栓形成",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "淋巴瘤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "淋巴静脉混合畸形",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "淋病",
+    "category": "疾病诊断",
+    "english": "gonorrhea"
+  },
+  {
+    "term": "混合伤",
+    "category": "疾病诊断",
+    "english": "mixed injury"
+  },
+  {
+    "term": "混合性眼球震颤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "混合散光",
+    "category": "疾病诊断",
+    "english": "mixed astigmatism"
+  },
+  {
+    "term": "渗出性视网膜脱离",
+    "category": "疾病诊断",
+    "english": "exudative retinal detachment"
+  },
+  {
+    "term": "溶血性青光眼",
+    "category": "疾病诊断",
+    "english": "hemolytic glaucoma"
+  },
+  {
+    "term": "炎性假瘤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "热烧伤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "牵拉性视网膜脱离",
+    "category": "疾病诊断",
+    "english": "tractional retinal detachment"
+  },
+  {
+    "term": "特发性脱髓鞘性视神经炎",
+    "category": "疾病诊断",
+    "english": "idiopathic demyelinating optic neuritis, IDON"
+  },
+  {
+    "term": "特应性角膜结膜炎",
+    "category": "疾病诊断",
+    "english": "atopic keratoconjunctivitis"
+  },
+  {
+    "term": "玻璃体劈裂",
+    "category": "疾病诊断",
+    "english": "vitreoschisis"
+  },
+  {
+    "term": "玻璃体后脱离",
+    "category": "疾病诊断",
+    "english": "posterior vitreous detachment"
+  },
+  {
+    "term": "玻璃体液化",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "玻璃体猪囊尾蚴病",
+    "category": "疾病诊断",
+    "english": "cysticercosis cellulosae"
+  },
+  {
+    "term": "玻璃体积血",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "玻璃体胆固醇沉着变性",
+    "category": "疾病诊断",
+    "english": "cholesterolosis"
+  },
+  {
+    "term": "玻璃体脱水收缩",
+    "category": "疾病诊断",
+    "english": "syneresis"
+  },
+  {
+    "term": "玻璃体视网膜淋巴瘤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "玻璃体视网膜界面异常",
+    "category": "疾病诊断",
+    "english": "vitreoretinal interface abnormalities"
+  },
+  {
+    "term": "球后视神经炎",
+    "category": "疾病诊断",
+    "english": "retrobulbar optic neuritis"
+  },
+  {
+    "term": "球形晶状体",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "球结膜下出血",
+    "category": "疾病诊断",
+    "english": "subconjunctival hemorrhage"
+  },
+  {
+    "term": "甲状腺相关性眼病",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "甲状腺相关眼病",
+    "category": "疾病诊断",
+    "english": "thyroid-associated ophthalmopathy"
+  },
+  {
+    "term": "甲状腺眼病",
+    "category": "疾病诊断",
+    "english": "thyroid eye disease"
+  },
+  {
+    "term": "电光性眼炎",
+    "category": "疾病诊断",
+    "english": "electric ophthalmia"
+  },
+  {
+    "term": "病毒性睑皮炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "病毒性结膜炎",
+    "category": "疾病诊断",
+    "english": "viral conjunctivitis"
+  },
+  {
+    "term": "病理性近视",
+    "category": "疾病诊断",
+    "english": "pathological myopia"
+  },
+  {
+    "term": "痛性眼肌麻痹",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "瘢痕性睑内翻",
+    "category": "疾病诊断",
+    "english": "cicatricial entropion"
+  },
+  {
+    "term": "瘢痕性睑外翻",
+    "category": "疾病诊断",
+    "english": "cicatricial ectropion"
+  },
+  {
+    "term": "瘢痕性类天疱疮",
+    "category": "疾病诊断",
+    "english": "cicatricial pemphigoid"
+  },
+  {
+    "term": "癌在多形性腺瘤中",
+    "category": "疾病诊断",
+    "english": "carcinoma ex pleomorphic adenoma"
+  },
+  {
+    "term": "白内障",
+    "category": "疾病诊断",
+    "english": "cataract"
+  },
+  {
+    "term": "皮内痣",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "皮样囊肿",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "皮样脂肪瘤",
+    "category": "疾病诊断",
+    "english": "dermolipoma"
+  },
+  {
+    "term": "皮脂腺癌",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "皮质性白内障",
+    "category": "疾病诊断",
+    "english": "cortical cataract"
+  },
+  {
+    "term": "皮质盲",
+    "category": "疾病诊断",
+    "english": "cortical blindness"
+  },
+  {
+    "term": "盘状内皮型角膜炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "真菌性角膜炎",
+    "category": "疾病诊断",
+    "english": "fungal keratitis"
+  },
+  {
+    "term": "眦部结膜炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "眶假瘤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "眶内炎症",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "眶内肿瘤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "眶内脉管性病变",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "眶内脓肿",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "眶深部蜂窝织炎",
+    "category": "疾病诊断",
+    "english": "deep orbital cellulitis"
+  },
+  {
+    "term": "眶蜂窝织炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "眶隔前蜂窝织炎",
+    "category": "疾病诊断",
+    "english": "preseptal cellulitis"
+  },
+  {
+    "term": "眶面裂",
+    "category": "疾病诊断",
+    "english": "orbitofacial cleft"
+  },
+  {
+    "term": "眶颧颌骨折",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "眼上静脉血栓",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "眼内异物",
+    "category": "疾病诊断",
+    "english": "intraocular foreign body"
+  },
+  {
+    "term": "眼内散光",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "眼内炎",
+    "category": "疾病诊断",
+    "english": "endophthalmitis"
+  },
+  {
+    "term": "眼内肿瘤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "眼前节缺血",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "眼外伤",
+    "category": "疾病诊断",
+    "english": "ocular trauma"
+  },
+  {
+    "term": "眼外肌麻痹",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "眼带状疱疹",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "眼底黄色斑点症",
+    "category": "疾病诊断",
+    "english": "fundus flavimaculatus"
+  },
+  {
+    "term": "眼球内异物",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "眼球破裂伤",
+    "category": "疾病诊断",
+    "english": "eyeball rupture"
+  },
+  {
+    "term": "眼球穿通伤",
+    "category": "疾病诊断",
+    "english": "perforating injury of eyeball"
+  },
+  {
+    "term": "眼球肿物",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "眼球萎缩",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "眼球钝挫伤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "眼白化病",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "眼眶内占位病变",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "眼眶动静脉畸形",
+    "category": "疾病诊断",
+    "english": "orbital arteriovenous malformation"
+  },
+  {
+    "term": "眼眶横纹肌肉瘤",
+    "category": "疾病诊断",
+    "english": "orbital rhabdomyosarcoma"
+  },
+  {
+    "term": "眼眶海绵状静脉畸形",
+    "category": "疾病诊断",
+    "english": "orbital cavernous venous malformation"
+  },
+  {
+    "term": "眼眶淋巴瘤",
+    "category": "疾病诊断",
+    "english": "orbital lymphoma"
+  },
+  {
+    "term": "眼眶炎性假瘤",
+    "category": "疾病诊断",
+    "english": "orbital inflammatory pseudotumor"
+  },
+  {
+    "term": "眼眶炎性肿块",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "眼眶爆裂性骨折",
+    "category": "疾病诊断",
+    "english": "orbital blowout fracture"
+  },
+  {
+    "term": "眼眶特发性炎症",
+    "category": "疾病诊断",
+    "english": "idiopathic orbital inflammation"
+  },
+  {
+    "term": "眼眶疾病",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "眼眶皮样囊肿",
+    "category": "疾病诊断",
+    "english": "orbital dermoid cyst"
+  },
+  {
+    "term": "眼眶神经鞘瘤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "眼眶肿瘤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "眼眶脑膜瘤",
+    "category": "疾病诊断",
+    "english": "orbital meningioma"
+  },
+  {
+    "term": "眼眶蜂窝织炎",
+    "category": "疾病诊断",
+    "english": "orbital cellulitis"
+  },
+  {
+    "term": "眼眶血管畸形",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "眼眶血管瘤",
+    "category": "疾病诊断",
+    "english": "orbital hemangioma"
+  },
+  {
+    "term": "眼眶静脉曲张",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "眼眶静脉畸形",
+    "category": "疾病诊断",
+    "english": "orbital venous malformation"
+  },
+  {
+    "term": "眼眶骨折",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "眼眶骨纤维异常增殖症",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "眼睑基底细胞癌",
+    "category": "疾病诊断",
+    "english": "basal cell carcinoma of eyelid"
+  },
+  {
+    "term": "眼睑松弛症",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "眼睑皮肤疱疹",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "眼睑皮脂腺癌",
+    "category": "疾病诊断",
+    "english": "sebaceous carcinoma of eyelid"
+  },
+  {
+    "term": "眼睑肿瘤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "眼睑色素痣",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "眼睑蜂窝织炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "眼睑血管瘤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "眼睑闭合不全",
+    "category": "疾病诊断",
+    "english": "lagophthalmus"
+  },
+  {
+    "term": "眼睑鳞状细胞乳头状瘤",
+    "category": "疾病诊断",
+    "english": "squamous cell papilloma"
+  },
+  {
+    "term": "眼睑鳞状细胞癌",
+    "category": "疾病诊断",
+    "english": "squamous cell carcinoma of eyelid"
+  },
+  {
+    "term": "眼睑黄色瘤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "眼肿瘤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "眼表异物",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "眼表鳞状上皮肿瘤",
+    "category": "疾病诊断",
+    "english": "ocular surface squamous neoplasm, OSSN"
+  },
+  {
+    "term": "眼部热烧伤",
+    "category": "疾病诊断",
+    "english": "thermal burn"
+  },
+  {
+    "term": "眼部肿瘤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "眼铁质沉着症",
+    "category": "疾病诊断",
+    "english": "ocular siderosis"
+  },
+  {
+    "term": "眼铜质沉着症",
+    "category": "疾病诊断",
+    "english": "ocular chalcosis"
+  },
+  {
+    "term": "睑内翻",
+    "category": "疾病诊断",
+    "english": "entropion"
+  },
+  {
+    "term": "睑外翻",
+    "category": "疾病诊断",
+    "english": "ectropion"
+  },
+  {
+    "term": "睑板腺功能障碍",
+    "category": "疾病诊断",
+    "english": "Meibomian gland dysfunction"
+  },
+  {
+    "term": "睑板腺囊肿",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "睑球粘连",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "睑缘炎",
+    "category": "疾病诊断",
+    "english": "blepharitis"
+  },
+  {
+    "term": "睑腺炎",
+    "category": "疾病诊断",
+    "english": "hordeolum"
+  },
+  {
+    "term": "睑裂斑",
+    "category": "疾病诊断",
+    "english": "pinguecula"
+  },
+  {
+    "term": "睑裂斑炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "睫状体上皮肿瘤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "睫状体分离",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "睫状体无色素上皮腺瘤",
+    "category": "疾病诊断",
+    "english": "adenoma of the non-pigmented ciliary epithelium"
+  },
+  {
+    "term": "睫状体色素上皮腺瘤",
+    "category": "疾病诊断",
+    "english": "adenoma of the pigmented ciliary epithelium"
+  },
+  {
+    "term": "睫状体髓上皮瘤",
+    "category": "疾病诊断",
+    "english": "ciliary body medulloepithelioma"
+  },
+  {
+    "term": "睫状体黑色素瘤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "睫状环阻塞性青光眼",
+    "category": "疾病诊断",
+    "english": "ciliary block glaucoma"
+  },
+  {
+    "term": "睫状视网膜动脉阻塞",
+    "category": "疾病诊断",
+    "english": "cilioretinal artery occlusion"
+  },
+  {
+    "term": "知觉性内斜视",
+    "category": "疾病诊断",
+    "english": "sensory esotropia"
+  },
+  {
+    "term": "知觉性外斜视",
+    "category": "疾病诊断",
+    "english": "sensory exotropia"
+  },
+  {
+    "term": "知觉性斜视",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "知觉缺陷型眼球震颤",
+    "category": "疾病诊断",
+    "english": "sensory defect nystagmus"
+  },
+  {
+    "term": "破裂伤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "碱烧伤",
+    "category": "疾病诊断",
+    "english": "alkali burn"
+  },
+  {
+    "term": "神经眼科疾病",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "神经营养性角膜病变",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "神经鞘瘤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "神经麻痹性角膜炎",
+    "category": "疾病诊断",
+    "english": "neuroparalytic keratitis"
+  },
+  {
+    "term": "穿通伤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "粘连性角膜白斑",
+    "category": "疾病诊断",
+    "english": "adherent leukoma of cornea"
+  },
+  {
+    "term": "糖尿病性白内障",
+    "category": "疾病诊断",
+    "english": "diabetic cataract"
+  },
+  {
+    "term": "糖尿病视网膜病变",
+    "category": "疾病诊断",
+    "english": "diabetic retinopathy, DR"
+  },
+  {
+    "term": "糖尿病黄斑水肿",
+    "category": "疾病诊断",
+    "english": "diabetic macular edema, DME"
+  },
+  {
+    "term": "糖皮质激素性青光眼",
+    "category": "疾病诊断",
+    "english": "glucorticoid induced glaucoma"
+  },
+  {
+    "term": "系统性红斑狼疮",
+    "category": "疾病诊断",
+    "english": "systemic lupus erythematosus"
+  },
+  {
+    "term": "红绿色盲",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "红色盲",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "线状角膜炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "细菌性结膜炎",
+    "category": "疾病诊断",
+    "english": "bacterial conjunctivitis"
+  },
+  {
+    "term": "细菌性角膜溃疡",
+    "category": "疾病诊断",
+    "english": "bacterial corneal ulcer"
+  },
+  {
+    "term": "细菌性角膜炎",
+    "category": "疾病诊断",
+    "english": "bacterial keratitis"
+  },
+  {
+    "term": "结膜上皮内上皮瘤",
+    "category": "疾病诊断",
+    "english": "conjunctival intraepithelial epithelioma"
+  },
+  {
+    "term": "结膜上皮内肿瘤",
+    "category": "疾病诊断",
+    "english": "conjunctival intraepithelial neoplasm, CIN"
+  },
+  {
+    "term": "结膜上皮角化不良",
+    "category": "疾病诊断",
+    "english": "conjunctival epithelial dyskeratosis"
+  },
+  {
+    "term": "结膜乳头状瘤",
+    "category": "疾病诊断",
+    "english": "conjunctival papilloma"
+  },
+  {
+    "term": "结膜原发性获得性黑变病",
+    "category": "疾病诊断",
+    "english": "primary acquired melanosis, PAM"
+  },
+  {
+    "term": "结膜囊狭窄",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "结膜淋巴瘤",
+    "category": "疾病诊断",
+    "english": "conjunctival lymphoma"
+  },
+  {
+    "term": "结膜炎",
+    "category": "疾病诊断",
+    "english": "conjunctivitis"
+  },
+  {
+    "term": "结膜皮样瘤",
+    "category": "疾病诊断",
+    "english": "dermoid tumor"
+  },
+  {
+    "term": "结膜皮样脂肪瘤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "结膜类天疱疮",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "结膜结石",
+    "category": "疾病诊断",
+    "english": "conjunctival concretion"
+  },
+  {
+    "term": "结膜肿瘤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "结膜色素痣",
+    "category": "疾病诊断",
+    "english": "conjunctival nevus"
+  },
+  {
+    "term": "结膜鳞状发育不良",
+    "category": "疾病诊断",
+    "english": "conjunctival squamous dysplasia"
+  },
+  {
+    "term": "结膜鳞状细胞癌",
+    "category": "疾病诊断",
+    "english": "squamous cell carcinoma, SCC"
+  },
+  {
+    "term": "结膜黑色素瘤",
+    "category": "疾病诊断",
+    "english": "conjunctival melanoma, CM"
+  },
+  {
+    "term": "结节性动脉炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "结节病",
+    "category": "疾病诊断",
+    "english": "sarcoidosis"
+  },
+  {
+    "term": "绝对性远视",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "继发性视神经萎缩",
+    "category": "疾病诊断",
+    "english": "secondary optic atrophy"
+  },
+  {
+    "term": "继发性青光眼",
+    "category": "疾病诊断",
+    "english": "secondary glaucoma"
+  },
+  {
+    "term": "绿色盲",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "缺血性视神经病变",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "翼状胬肉",
+    "category": "疾病诊断",
+    "english": "pterygium"
+  },
+  {
+    "term": "老年性白内障",
+    "category": "疾病诊断",
+    "english": "senile cataract"
+  },
+  {
+    "term": "老视",
+    "category": "疾病诊断",
+    "english": "presbyopia"
+  },
+  {
+    "term": "肉芽肿性血管炎",
+    "category": "疾病诊断",
+    "english": "granulomatous angiitis"
+  },
+  {
+    "term": "肌炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "脉络膜新生血管",
+    "category": "疾病诊断",
+    "english": "choroidal neovascularization, CNV"
+  },
+  {
+    "term": "脉络膜痣",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "脉络膜破裂",
+    "category": "疾病诊断",
+    "english": "choroidal rupture"
+  },
+  {
+    "term": "脉络膜肿瘤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "脉络膜脱离",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "脉络膜血管瘤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "脉络膜视网膜炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "脉络膜骨瘤",
+    "category": "疾病诊断",
+    "english": "choroidal osteoma"
+  },
+  {
+    "term": "脉络膜黑色素瘤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "脑炎",
+    "category": "疾病诊断",
+    "english": "encephalitis"
+  },
+  {
+    "term": "脑神经麻痹",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "脑膜炎",
+    "category": "疾病诊断",
+    "english": "meningitis"
+  },
+  {
+    "term": "脑膜脑膨出",
+    "category": "疾病诊断",
+    "english": "meningoencephalocele"
+  },
+  {
+    "term": "脑膜膨出",
+    "category": "疾病诊断",
+    "english": "meningocele"
+  },
+  {
+    "term": "脱髓鞘性视神经炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "腺样囊性癌",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "自身免疫性结膜炎",
+    "category": "疾病诊断",
+    "english": "autoimmune conjunctivitis"
+  },
+  {
+    "term": "自身免疫性角膜结膜炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "良性淋巴上皮病",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "色弱",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "色素上皮腺瘤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "色素上皮腺癌",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "色素性青光眼",
+    "category": "疾病诊断",
+    "english": "pigmentary glaucoma"
+  },
+  {
+    "term": "色素痣",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "色觉障碍",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "药物毒性结膜炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "获得性上斜肌麻痹",
+    "category": "疾病诊断",
+    "english": "acquired superior oblique muscle palsy"
+  },
+  {
+    "term": "获得性免疫缺陷综合征",
+    "category": "疾病诊断",
+    "english": "acquired immune deficiency syndrome"
+  },
+  {
+    "term": "获得性斜视",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "获得性色觉障碍",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "葡萄膜炎",
+    "category": "疾病诊断",
+    "english": "uveitis"
+  },
+  {
+    "term": "葡萄膜转移癌",
+    "category": "疾病诊断",
+    "english": "uveal metastasis"
+  },
+  {
+    "term": "葡萄膜黑色素瘤",
+    "category": "疾病诊断",
+    "english": "uveal melanoma, UM"
+  },
+  {
+    "term": "葡萄酒色斑",
+    "category": "疾病诊断",
+    "english": "port wine stain"
+  },
+  {
+    "term": "蓝痣",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "虹膜根部离断",
+    "category": "疾病诊断",
+    "english": "iridodialysis"
+  },
+  {
+    "term": "虹膜炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "虹膜睫状体炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "虹膜高褶型",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "虹膜黑色素瘤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "蚕蚀性角膜溃疡",
+    "category": "疾病诊断",
+    "english": "Mooren’s ulcer"
+  },
+  {
+    "term": "蠕形螨感染",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "血影细胞性青光眼",
+    "category": "疾病诊断",
+    "english": "ghost cell glaucoma"
+  },
+  {
+    "term": "血管瘤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "衣原体性结膜炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "表浅异物",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "裂伤",
+    "category": "疾病诊断",
+    "english": "laceration"
+  },
+  {
+    "term": "规则散光",
+    "category": "疾病诊断",
+    "english": "regular astigmatism"
+  },
+  {
+    "term": "视力损伤",
+    "category": "疾病诊断",
+    "english": "visual impairment"
+  },
+  {
+    "term": "视盘小凹",
+    "category": "疾病诊断",
+    "english": "optic pit"
+  },
+  {
+    "term": "视盘炎",
+    "category": "疾病诊断",
+    "english": "papillitis"
+  },
+  {
+    "term": "视盘玻璃疣",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "视盘玻璃膜疣",
+    "category": "疾病诊断",
+    "english": "optic disc drusen"
+  },
+  {
+    "term": "视盘缺损",
+    "category": "疾病诊断",
+    "english": "coloboma of optic disc"
+  },
+  {
+    "term": "视盘肿瘤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "视盘血管炎",
+    "category": "疾病诊断",
+    "english": "optic disc vasculitis"
+  },
+  {
+    "term": "视盘血管瘤",
+    "category": "疾病诊断",
+    "english": "hemangioma of the optic disc"
+  },
+  {
+    "term": "视盘黑色素细胞瘤",
+    "category": "疾病诊断",
+    "english": "melanocytoma of the optic disc"
+  },
+  {
+    "term": "视神经发育不全",
+    "category": "疾病诊断",
+    "english": "optic nerve hypoplasia"
+  },
+  {
+    "term": "视神经周围炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "视神经撕脱",
+    "category": "疾病诊断",
+    "english": "evulsion of optic nerve"
+  },
+  {
+    "term": "视神经炎",
+    "category": "疾病诊断",
+    "english": "optic neuritis"
+  },
+  {
+    "term": "视神经病变",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "视神经肿瘤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "视神经胶质瘤",
+    "category": "疾病诊断",
+    "english": "optic glioma"
+  },
+  {
+    "term": "视神经脊髓炎谱系疾病",
+    "category": "疾病诊断",
+    "english": "neuromyelitis optica spectrum disorders, NMOSD"
+  },
+  {
+    "term": "视神经萎缩",
+    "category": "疾病诊断",
+    "english": "optic atrophy"
+  },
+  {
+    "term": "视神经视网膜炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "视神经鞘脑膜瘤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "视网膜中央动脉痉挛",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "视网膜中央动脉阻塞",
+    "category": "疾病诊断",
+    "english": "CRAO"
+  },
+  {
+    "term": "视网膜中央血管阻塞",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "视网膜中央静脉阻塞",
+    "category": "疾病诊断",
+    "english": "CRVO"
+  },
+  {
+    "term": "视网膜光损伤",
+    "category": "疾病诊断",
+    "english": "photic damage"
+  },
+  {
+    "term": "视网膜分支动脉阻塞",
+    "category": "疾病诊断",
+    "english": "branch retinal artery occlusion"
+  },
+  {
+    "term": "视网膜分支静脉阻塞",
+    "category": "疾病诊断",
+    "english": "BRVO"
+  },
+  {
+    "term": "视网膜劈裂症",
+    "category": "疾病诊断",
+    "english": "retinoschisis"
+  },
+  {
+    "term": "视网膜动脉炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "视网膜动脉阻塞",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "视网膜母细胞瘤",
+    "category": "疾病诊断",
+    "english": "retinoblastoma, RB"
+  },
+  {
+    "term": "视网膜毛细血管前微动脉阻塞",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "视网膜毛细血管扩张症",
+    "category": "疾病诊断",
+    "english": "retinal telangiectasia"
+  },
+  {
+    "term": "视网膜病变",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "视网膜脱离",
+    "category": "疾病诊断",
+    "english": "retinal detachment"
+  },
+  {
+    "term": "视网膜脱落",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "视网膜色素变性",
+    "category": "疾病诊断",
+    "english": "retinitis pigmentosa"
+  },
+  {
+    "term": "视网膜血管炎",
+    "category": "疾病诊断",
+    "english": "retinal vasculitis"
+  },
+  {
+    "term": "视网膜血管瘤",
+    "category": "疾病诊断",
+    "english": "retinal angiomatosis"
+  },
+  {
+    "term": "视网膜血管瘤样增生",
+    "category": "疾病诊断",
+    "english": "retinal angiomatous proliferation, RAP"
+  },
+  {
+    "term": "视网膜裂孔",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "视网膜震荡",
+    "category": "疾病诊断",
+    "english": "commotio retinae"
+  },
+  {
+    "term": "视网膜静脉周围炎",
+    "category": "疾病诊断",
+    "english": "periphlebitis of retina"
+  },
+  {
+    "term": "视网膜静脉阻塞",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "角结膜干燥症",
+    "category": "疾病诊断",
+    "english": "keratoconjunctivitis sicca"
+  },
+  {
+    "term": "角结膜皮样瘤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "角膜内皮功能失代偿",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "角膜内皮营养不良",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "角膜变性",
+    "category": "疾病诊断",
+    "english": "corneal degeneration"
+  },
+  {
+    "term": "角膜基质炎",
+    "category": "疾病诊断",
+    "english": "interstitial keratitis"
+  },
+  {
+    "term": "角膜外伤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "角膜散光",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "角膜水肿",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "角膜溃疡",
+    "category": "疾病诊断",
+    "english": "corneal ulcer"
+  },
+  {
+    "term": "角膜炎",
+    "category": "疾病诊断",
+    "english": "keratitis"
+  },
+  {
+    "term": "角膜瘘",
+    "category": "疾病诊断",
+    "english": "corneal fistula"
+  },
+  {
+    "term": "角膜瘢痕",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "角膜盲",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "角膜盾形溃疡",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "角膜穿孔",
+    "category": "疾病诊断",
+    "english": "corneal perforation"
+  },
+  {
+    "term": "角膜结膜干燥症",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "角膜老年环",
+    "category": "疾病诊断",
+    "english": "cornea arcus senilis"
+  },
+  {
+    "term": "角膜脂质变性",
+    "category": "疾病诊断",
+    "english": "corneal lipid degeneration"
+  },
+  {
+    "term": "角膜营养不良",
+    "category": "疾病诊断",
+    "english": "corneal dystrophy"
+  },
+  {
+    "term": "角膜葡萄肿",
+    "category": "疾病诊断",
+    "english": "corneal staphyloma"
+  },
+  {
+    "term": "角膜血染",
+    "category": "疾病诊断",
+    "english": "blood staining of cornea"
+  },
+  {
+    "term": "角膜软化症",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "调节性内斜视",
+    "category": "疾病诊断",
+    "english": "accommodative esotropia"
+  },
+  {
+    "term": "贯通伤",
+    "category": "疾病诊断",
+    "english": "penetrating wound"
+  },
+  {
+    "term": "超急性细菌性结膜炎",
+    "category": "疾病诊断",
+    "english": "hyperacute bacterial conjunctivitis"
+  },
+  {
+    "term": "转移性眼内炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "轴性近视",
+    "category": "疾病诊断",
+    "english": "axial myopia"
+  },
+  {
+    "term": "轴性远视",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "辐射伤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "辐射性眼损伤",
+    "category": "疾病诊断",
+    "english": "radiation injuries"
+  },
+  {
+    "term": "边缘性角膜变性",
+    "category": "疾病诊断",
+    "english": "marginal degeneration"
+  },
+  {
+    "term": "边缘性角膜溃疡",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "过敏性结膜炎",
+    "category": "疾病诊断",
+    "english": "allergic conjunctivitis"
+  },
+  {
+    "term": "过敏性鼻炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "近视",
+    "category": "疾病诊断",
+    "english": "myopia"
+  },
+  {
+    "term": "近视性黄斑变性",
+    "category": "疾病诊断",
+    "english": "myopic macular degeneration"
+  },
+  {
+    "term": "近视眼",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "进行性视锥细胞营养不良",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "远视",
+    "category": "疾病诊断",
+    "english": "hypermetropia"
+  },
+  {
+    "term": "远视眼",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "远达性视网膜病变",
+    "category": "疾病诊断",
+    "english": "Purtscher retinopathy"
+  },
+  {
+    "term": "连续性内斜视",
+    "category": "疾病诊断",
+    "english": "consecutive esotropia"
+  },
+  {
+    "term": "连续性外斜视",
+    "category": "疾病诊断",
+    "english": "consecutive exotropia"
+  },
+  {
+    "term": "迷芽瘤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "退行性睑内翻",
+    "category": "疾病诊断",
+    "english": "degenerative entropion"
+  },
+  {
+    "term": "退行性睑外翻",
+    "category": "疾病诊断",
+    "english": "degenerative ectropion"
+  },
+  {
+    "term": "逆规散光",
+    "category": "疾病诊断",
+    "english": "astigmatism against the rule"
+  },
+  {
+    "term": "遮盖性弱视",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "部分调节性内斜视",
+    "category": "疾病诊断",
+    "english": "partially accommodative esotropia"
+  },
+  {
+    "term": "酸烧伤",
+    "category": "疾病诊断",
+    "english": "acid burn"
+  },
+  {
+    "term": "酸碱烧伤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "重症肌无力",
+    "category": "疾病诊断",
+    "english": "myasthenia gravis"
+  },
+  {
+    "term": "钝挫伤",
+    "category": "疾病诊断",
+    "english": "blunt trauma"
+  },
+  {
+    "term": "钟摆型眼球震颤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "铁锈症",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "铜锈症",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "闪辉性玻璃体液化",
+    "category": "疾病诊断",
+    "english": "synchysis scintillans"
+  },
+  {
+    "term": "闭合性眼外伤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "闭角型青光眼",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "间歇性外斜视",
+    "category": "疾病诊断",
+    "english": "intermittent exotropia"
+  },
+  {
+    "term": "间歇性斜视",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "间质性角膜炎",
+    "category": "疾病诊断",
+    "english": "interstitial keratitis"
+  },
+  {
+    "term": "阿波罗 11 号结膜炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "限制性斜视",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "随意性远视",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "隐匿性巩膜破裂伤",
+    "category": "疾病诊断",
+    "english": "occult scleral rupture"
+  },
+  {
+    "term": "隐性斜视",
+    "category": "疾病诊断",
+    "english": "phoria"
+  },
+  {
+    "term": "隐性眼球震颤",
+    "category": "疾病诊断",
+    "english": "latent nystagmus"
+  },
+  {
+    "term": "隐性远视",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "青光眼",
+    "category": "疾病诊断",
+    "english": "glaucoma"
+  },
+  {
+    "term": "青少年开角型青光眼",
+    "category": "疾病诊断",
+    "english": "juvenile open angle glaucoma"
+  },
+  {
+    "term": "青少年视网膜劈裂症",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "青年性视网膜劈裂症",
+    "category": "疾病诊断",
+    "english": "juvenile retinoschisis"
+  },
+  {
+    "term": "静脉畸形",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "静脉窦血栓",
+    "category": "疾病诊断",
+    "english": "venous sinus thrombosis"
+  },
+  {
+    "term": "非共同性内斜视",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "非共同性斜视",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "非增生性糖尿病视网膜病变",
+    "category": "疾病诊断",
+    "english": "nonproliferative diabetic retinopathy, NPDR"
+  },
+  {
+    "term": "非调节性内斜视",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "顺规散光",
+    "category": "疾病诊断",
+    "english": "astigmatism with the rule"
+  },
+  {
+    "term": "颅内动脉瘤",
+    "category": "疾病诊断",
+    "english": "intracranial aneurysm"
+  },
+  {
+    "term": "颗粒状角膜基质营养不良",
+    "category": "疾病诊断",
+    "english": "granular corneal stromal dystrophy"
+  },
+  {
+    "term": "额眶骨折",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "颞动脉炎",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "骨纤维发育不良",
+    "category": "疾病诊断",
+    "english": "fibrous dysplasia"
+  },
+  {
+    "term": "髓上皮瘤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "高AC/A型调节性内斜视",
+    "category": "疾病诊断",
+    "english": "high AC/A ratio accommodative esotropia"
+  },
+  {
+    "term": "高度屈光不正",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "高度屈光不正性弱视",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "高度近视",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "高眼压症",
+    "category": "疾病诊断",
+    "english": "ocular hypertension"
+  },
+  {
+    "term": "高血压性视网膜病变",
+    "category": "疾病诊断",
+    "english": "hypertensive retinopathy"
+  },
+  {
+    "term": "鳞状细胞癌",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "鹦鹉热",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "麻痹性斜视",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "麻痹性睑外翻",
+    "category": "疾病诊断",
+    "english": "paralytic ectropion"
+  },
+  {
+    "term": "黄斑水肿",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "黄斑疾病",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "黄斑病变",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "黄斑裂孔",
+    "category": "疾病诊断",
+    "english": "macular hole"
+  },
+  {
+    "term": "黄斑视网膜前膜",
+    "category": "疾病诊断",
+    "english": "macular epiretinal membrane"
+  },
+  {
+    "term": "黄色瘤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "黏膜相关淋巴组织结外边缘区淋巴瘤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "黑色素细胞瘤",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "鼻眶筛骨折",
+    "category": "疾病诊断",
+    "english": ""
+  },
+  {
+    "term": "Bruch 膜",
+    "category": "解剖结构",
+    "english": "Bruch"
+  },
+  {
+    "term": "Bruch膜",
+    "category": "解剖结构",
+    "english": "Bruch"
+  },
+  {
+    "term": "Cloquet 管",
+    "category": "解剖结构",
+    "english": "Cloquet"
+  },
+  {
+    "term": "Cloquet管",
+    "category": "解剖结构",
+    "english": "Cloquet"
+  },
+  {
+    "term": "Hasner瓣",
+    "category": "解剖结构",
+    "english": "Hasner"
+  },
+  {
+    "term": "Krause腺",
+    "category": "解剖结构",
+    "english": "Krause"
+  },
+  {
+    "term": "Moll腺",
+    "category": "解剖结构",
+    "english": "Moll"
+  },
+  {
+    "term": "Müller 细胞",
+    "category": "解剖结构",
+    "english": "Müller"
+  },
+  {
+    "term": "Müller 肌",
+    "category": "解剖结构",
+    "english": "Müller"
+  },
+  {
+    "term": "Müller细胞",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "Müller肌",
+    "category": "解剖结构",
+    "english": "Müller"
+  },
+  {
+    "term": "Schlemm 管",
+    "category": "解剖结构",
+    "english": "Schlemm"
+  },
+  {
+    "term": "Schlemm管",
+    "category": "解剖结构",
+    "english": "Schlemm"
+  },
+  {
+    "term": "Schwalbe 线",
+    "category": "解剖结构",
+    "english": "Schwalbe"
+  },
+  {
+    "term": "Wieger韧带",
+    "category": "解剖结构",
+    "english": "Wieger"
+  },
+  {
+    "term": "Wolfring腺",
+    "category": "解剖结构",
+    "english": "Wolfring"
+  },
+  {
+    "term": "Zeis腺",
+    "category": "解剖结构",
+    "english": "Zeis"
+  },
+  {
+    "term": "Zinn-Haller环",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "三叉神经节",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "上斜肌",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "上皮下神经丛",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "上皮层",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "上直肌",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "上睑提肌",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "下斜肌",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "下泪点",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "下直肌",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "中心凹",
+    "category": "解剖结构",
+    "english": "fovea"
+  },
+  {
+    "term": "中心小凹",
+    "category": "解剖结构",
+    "english": "foveola"
+  },
+  {
+    "term": "假包膜",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "光感受器",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "内界膜",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "内皮层",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "内直肌",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "内眦",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "内眦动脉",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "内眦韧带",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "前弹力层",
+    "category": "解剖结构",
+    "english": "Bowman membrane"
+  },
+  {
+    "term": "前房",
+    "category": "解剖结构",
+    "english": "anterior chamber"
+  },
+  {
+    "term": "前房角",
+    "category": "解剖结构",
+    "english": "angle of anterior chamber"
+  },
+  {
+    "term": "副泪腺",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "动脉大环",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "半月皱襞",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "双极细胞",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "后弹力层",
+    "category": "解剖结构",
+    "english": "Descemet membrane"
+  },
+  {
+    "term": "后弹力膜",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "后房",
+    "category": "解剖结构",
+    "english": "posterior chamber"
+  },
+  {
+    "term": "基质层",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "外侧膝状体",
+    "category": "解剖结构",
+    "english": "lateral geniculate body"
+  },
+  {
+    "term": "外界膜",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "外直肌",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "外眦部",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "小梁网",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "屈光介质",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "展神经",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "巩膜",
+    "category": "解剖结构",
+    "english": "sclera"
+  },
+  {
+    "term": "巩膜突",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "巩膜筛板",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "巩膜管",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "总腱环",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "悬韧带",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "房水",
+    "category": "解剖结构",
+    "english": "aqueous humor"
+  },
+  {
+    "term": "扁平部",
+    "category": "解剖结构",
+    "english": "pars plana"
+  },
+  {
+    "term": "晶状体",
+    "category": "解剖结构",
+    "english": "lens"
+  },
+  {
+    "term": "晶状体囊",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "晶状体悬韧带",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "晶状体虹膜隔",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "水液层",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "泪器",
+    "category": "解剖结构",
+    "english": "lacrimal apparatus"
+  },
+  {
+    "term": "泪囊",
+    "category": "解剖结构",
+    "english": "lacrimal sac"
+  },
+  {
+    "term": "泪囊窝",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "泪小点",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "泪小管",
+    "category": "解剖结构",
+    "english": "lacrimal canaliculus"
+  },
+  {
+    "term": "泪总管",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "泪液分泌器",
+    "category": "解剖结构",
+    "english": "secretory apparatus"
+  },
+  {
+    "term": "泪液排出器",
+    "category": "解剖结构",
+    "english": "excretory apparatus"
+  },
+  {
+    "term": "泪湖",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "泪点",
+    "category": "解剖结构",
+    "english": "lacrimal puncta"
+  },
+  {
+    "term": "泪腺",
+    "category": "解剖结构",
+    "english": "lacrimal gland"
+  },
+  {
+    "term": "泪腺动脉",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "泪膜",
+    "category": "解剖结构",
+    "english": "tear film"
+  },
+  {
+    "term": "泪道",
+    "category": "解剖结构",
+    "english": "lacrimal passage"
+  },
+  {
+    "term": "泪阜",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "涡静脉",
+    "category": "解剖结构",
+    "english": "vortex vein"
+  },
+  {
+    "term": "滋养血管",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "玻璃体",
+    "category": "解剖结构",
+    "english": "vitreous body"
+  },
+  {
+    "term": "玻璃体基底部",
+    "category": "解剖结构",
+    "english": "vitreous base"
+  },
+  {
+    "term": "玻璃体腔",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "球结膜",
+    "category": "解剖结构",
+    "english": "bulbar conjunctiva"
+  },
+  {
+    "term": "生理盲点",
+    "category": "解剖结构",
+    "english": "physiological blind spot"
+  },
+  {
+    "term": "盘斑束",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "眶上裂",
+    "category": "解剖结构",
+    "english": "superior orbital fissure"
+  },
+  {
+    "term": "眶下裂",
+    "category": "解剖结构",
+    "english": "inferior orbital fissure"
+  },
+  {
+    "term": "眶隔",
+    "category": "解剖结构",
+    "english": "orbital septum"
+  },
+  {
+    "term": "眼外肌",
+    "category": "解剖结构",
+    "english": "extraocular muscle"
+  },
+  {
+    "term": "眼外肌止点",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "眼球后脂肪",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "眼球壁",
+    "category": "解剖结构",
+    "english": "eyewall"
+  },
+  {
+    "term": "眼球筋膜",
+    "category": "解剖结构",
+    "english": "Tenon capsule"
+  },
+  {
+    "term": "眼球结膜",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "眼眶",
+    "category": "解剖结构",
+    "english": "orbit"
+  },
+  {
+    "term": "眼睑",
+    "category": "解剖结构",
+    "english": "eyelids"
+  },
+  {
+    "term": "眼轮匝肌",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "眼轴",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "眼附属器",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "睑动脉弓",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "睑外侧动脉",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "睑板下沟",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "睑板腺",
+    "category": "解剖结构",
+    "english": "Meibomian"
+  },
+  {
+    "term": "睑结膜",
+    "category": "解剖结构",
+    "english": "palpebral conjunctiva"
+  },
+  {
+    "term": "睑缘",
+    "category": "解剖结构",
+    "english": "palpebral margin"
+  },
+  {
+    "term": "睑裂",
+    "category": "解剖结构",
+    "english": "palpebral fissure"
+  },
+  {
+    "term": "睫状体",
+    "category": "解剖结构",
+    "english": "ciliary body"
+  },
+  {
+    "term": "睫状体带",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "睫状体扁平部",
+    "category": "解剖结构",
+    "english": "pars plana"
+  },
+  {
+    "term": "睫状冠",
+    "category": "解剖结构",
+    "english": "ciliary crown"
+  },
+  {
+    "term": "睫状前动脉",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "睫状前静脉",
+    "category": "解剖结构",
+    "english": "anterior ciliary vein"
+  },
+  {
+    "term": "睫状后短动脉",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "睫状后短血管",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "睫状后长动脉",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "睫状短神经",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "睫状神经节",
+    "category": "解剖结构",
+    "english": "ciliary ganglion"
+  },
+  {
+    "term": "睫状突",
+    "category": "解剖结构",
+    "english": "ciliary process"
+  },
+  {
+    "term": "睫状肌",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "睫状视网膜动脉",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "睫状长神经",
+    "category": "解剖结构",
+    "english": "long ciliary nerve"
+  },
+  {
+    "term": "瞳孔",
+    "category": "解剖结构",
+    "english": "pupil"
+  },
+  {
+    "term": "瞳孔开大肌",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "瞳孔括约肌",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "瞳孔缘",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "神经纤维层",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "神经节细胞",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "神经血管单元",
+    "category": "解剖结构",
+    "english": "neurovascular unit, NVU"
+  },
+  {
+    "term": "穹窿",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "穹窿结膜",
+    "category": "解剖结构",
+    "english": "fornical conjunctiva"
+  },
+  {
+    "term": "穹窿部结膜",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "筛板",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "筛板前层",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "筛板后区",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "结膜",
+    "category": "解剖结构",
+    "english": "conjunctiva"
+  },
+  {
+    "term": "结膜上皮基底层",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "结膜前动脉",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "结膜后动脉",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "结膜囊",
+    "category": "解剖结构",
+    "english": "conjunctival sac"
+  },
+  {
+    "term": "结膜杯状细胞",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "肌上皮细胞",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "肌锥外间隙",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "脂褐质",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "脂质层",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "脉络膜",
+    "category": "解剖结构",
+    "english": "choroid"
+  },
+  {
+    "term": "脉络膜上腔",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "脉络膜毛细血管层",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "腺上皮细胞",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "色素上皮",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "葡萄膜",
+    "category": "解剖结构",
+    "english": "uvea"
+  },
+  {
+    "term": "葡萄膜巩膜途径",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "葡萄膜巩膜通道",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "虹膜",
+    "category": "解剖结构",
+    "english": "iris"
+  },
+  {
+    "term": "虹膜小环",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "虹膜根部",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "血-房水屏障",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "血-眼屏障",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "血-视网膜外屏障",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "视乳头",
+    "category": "解剖结构",
+    "english": "optic papillae"
+  },
+  {
+    "term": "视交叉",
+    "category": "解剖结构",
+    "english": "optic chiasm"
+  },
+  {
+    "term": "视放射",
+    "category": "解剖结构",
+    "english": "optic radiation"
+  },
+  {
+    "term": "视杆细胞",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "视束",
+    "category": "解剖结构",
+    "english": "optic tract"
+  },
+  {
+    "term": "视杯",
+    "category": "解剖结构",
+    "english": "optic cup"
+  },
+  {
+    "term": "视皮质",
+    "category": "解剖结构",
+    "english": "visual cortex"
+  },
+  {
+    "term": "视盘",
+    "category": "解剖结构",
+    "english": "optic disc"
+  },
+  {
+    "term": "视神经",
+    "category": "解剖结构",
+    "english": "optic nerve"
+  },
+  {
+    "term": "视神经乳头",
+    "category": "解剖结构",
+    "english": "optic papilla"
+  },
+  {
+    "term": "视神经孔",
+    "category": "解剖结构",
+    "english": "optic foramen"
+  },
+  {
+    "term": "视神经睫状静脉",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "视神经管",
+    "category": "解剖结构",
+    "english": "optic canal"
+  },
+  {
+    "term": "视神经节细胞",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "视神经鞘膜",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "视紫红质",
+    "category": "解剖结构",
+    "english": "rhodopsin"
+  },
+  {
+    "term": "视网膜",
+    "category": "解剖结构",
+    "english": "retina"
+  },
+  {
+    "term": "视网膜-脉络膜屏障",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "视网膜中央动脉",
+    "category": "解剖结构",
+    "english": "central retinal artery"
+  },
+  {
+    "term": "视网膜中央静脉",
+    "category": "解剖结构",
+    "english": "central retinal vein"
+  },
+  {
+    "term": "视网膜神经感觉层",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "视网膜神经纤维层",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "视网膜神经节细胞",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "视网膜色素上皮",
+    "category": "解剖结构",
+    "english": "RPE"
+  },
+  {
+    "term": "视网膜色素上皮细胞",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "视路",
+    "category": "解剖结构",
+    "english": "visual pathway"
+  },
+  {
+    "term": "视轴",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "视锥细胞",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "角巩膜缘",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "角结膜缘",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "角膜",
+    "category": "解剖结构",
+    "english": "cornea"
+  },
+  {
+    "term": "角膜-房水屏障",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "角膜上皮",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "角膜光学区",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "角膜内皮细胞",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "角膜基质",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "角膜基质层",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "角膜缘",
+    "category": "解剖结构",
+    "english": "limbus"
+  },
+  {
+    "term": "角膜缘干细胞",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "角膜缘血管网",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "锯齿缘",
+    "category": "解剖结构",
+    "english": "ora serrata"
+  },
+  {
+    "term": "黄斑",
+    "category": "解剖结构",
+    "english": "macula lutea"
+  },
+  {
+    "term": "黄斑中心凹",
+    "category": "解剖结构",
+    "english": "fovea centralis"
+  },
+  {
+    "term": "黄斑区",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "黄斑部",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "黏蛋白层",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "黑色素细胞",
+    "category": "解剖结构",
+    "english": ""
+  },
+  {
+    "term": "鼻泪管",
+    "category": "解剖结构",
+    "english": "nasolacrimal duct"
+  },
+  {
+    "term": "鼻睫状神经",
+    "category": "解剖结构",
+    "english": "nasociliary nerve"
+  },
+  {
+    "term": "Knapp转位术",
+    "category": "手术操作",
+    "english": "Knapp"
+  },
+  {
+    "term": "上斜肌折叠术",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "上睑下垂矫正术",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "下斜肌转位术",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "人工晶状体植入术",
+    "category": "手术操作",
+    "english": "intraocular lens implantation"
+  },
+  {
+    "term": "光动力治疗",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "光动力疗法",
+    "category": "手术操作",
+    "english": "photodynamic therapy, PDT"
+  },
+  {
+    "term": "免疫吸附治疗",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "全视网膜光凝",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "全视网膜光凝术",
+    "category": "手术操作",
+    "english": "panretinal photocoagulation"
+  },
+  {
+    "term": "全角膜板层移植术",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "内镜泪囊鼻腔吻合术",
+    "category": "手术操作",
+    "english": "endoscopic dacryocystorhinostomy"
+  },
+  {
+    "term": "冷冻治疗",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "准分子激光原位角膜磨镶术",
+    "category": "手术操作",
+    "english": "femto-LASIK"
+  },
+  {
+    "term": "准分子激光屈光性角膜切削术",
+    "category": "手术操作",
+    "english": "photorefractive keratectomy, PRK"
+  },
+  {
+    "term": "准分子激光治疗性角膜切削术",
+    "category": "手术操作",
+    "english": "PTK"
+  },
+  {
+    "term": "前房内注射",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "前房冲洗术",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "前房穿刺术",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "前房角切开术",
+    "category": "手术操作",
+    "english": "goniotomy"
+  },
+  {
+    "term": "动脉化疗",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "化学治疗",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "双眼内直肌后徙术",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "后巩膜加固术",
+    "category": "手术操作",
+    "english": "posterior scleral reinforcement, PSR"
+  },
+  {
+    "term": "周边虹膜切除术",
+    "category": "手术操作",
+    "english": "peripheral iridectomy"
+  },
+  {
+    "term": "外直肌缩短术",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "小梁切开术",
+    "category": "手术操作",
+    "english": "trabeculotomy"
+  },
+  {
+    "term": "小梁切除术",
+    "category": "手术操作",
+    "english": "trabeculectomy"
+  },
+  {
+    "term": "局部切除术",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "局部化疗",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "屈光性晶状体置换术",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "屈光手术",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "巩膜外垫压术",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "巩膜屈光手术",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "巩膜扩张术",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "巩膜环扎术",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "房水引流装置植入术",
+    "category": "手术操作",
+    "english": "implantation drainage device"
+  },
+  {
+    "term": "抗青光眼手术",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "放射治疗",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "放射状角膜切开术",
+    "category": "手术操作",
+    "english": "radial keratotomy, RK"
+  },
+  {
+    "term": "散光性角膜切开术",
+    "category": "手术操作",
+    "english": "astigmatic keratotomy, AK"
+  },
+  {
+    "term": "敷贴放射治疗",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "有晶状体眼人工晶状体植入术",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "板层角膜移植术",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "泪囊鼻腔吻合术",
+    "category": "手术操作",
+    "english": "dacryocystorhinostomy"
+  },
+  {
+    "term": "泪小点成形术",
+    "category": "手术操作",
+    "english": "puncta plasty"
+  },
+  {
+    "term": "泪小管吻合术",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "泪道置管术",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "淋巴结根治性清扫手术",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "激光光凝",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "激光巩膜切除术",
+    "category": "手术操作",
+    "english": "laser sclerostomy"
+  },
+  {
+    "term": "激光治疗",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "激光虹膜切开术",
+    "category": "手术操作",
+    "english": "laser iridotomy"
+  },
+  {
+    "term": "玻璃体切割术",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "玻璃体手术",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "玻璃体腔内注射",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "玻璃体腔内注药",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "玻璃体腔注射化疗",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "玻璃体腔药物注射",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "球内注射抗新生血管药物",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "球后注射",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "球后麻醉",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "球筋膜下注射",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "球结膜下注射",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "白内障晶状体囊内摘除术",
+    "category": "手术操作",
+    "english": "intracapsular cataract extraction"
+  },
+  {
+    "term": "白内障晶状体囊外摘除术",
+    "category": "手术操作",
+    "english": "extracapsular cataract extraction"
+  },
+  {
+    "term": "白内障超声乳化吸除术",
+    "category": "手术操作",
+    "english": "ultrasonic phacoemulsification"
+  },
+  {
+    "term": "白内障超声乳化术",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "白内障针拨术",
+    "category": "手术操作",
+    "english": "couching of lens"
+  },
+  {
+    "term": "眶内容摘除术",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "眼内光凝",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "眼内容摘除术",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "眼内屈光手术",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "眼内注射",
+    "category": "手术操作",
+    "english": "intraocular injection"
+  },
+  {
+    "term": "眼周注射",
+    "category": "手术操作",
+    "english": "periocular injection"
+  },
+  {
+    "term": "眼球摘除术",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "眼眶减压术",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "眼睑手术",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "眼睑缺损修补术",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "眼睑重建术",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "眼肌手术",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "眼表重建手术",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "睑板腺导管探通术",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "睑板腺按摩",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "睑植皮术",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "睑缘缝合术",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "睫状体光凝术",
+    "category": "手术操作",
+    "english": "cyclophotocoagulation"
+  },
+  {
+    "term": "睫状体冷凝术",
+    "category": "手术操作",
+    "english": "cyclocryosurgery"
+  },
+  {
+    "term": "睫状体缝合术",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "睫状体透热术",
+    "category": "手术操作",
+    "english": "cyclodiathermy"
+  },
+  {
+    "term": "硅油填充术",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "硬化治疗",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "穿透性角膜移植术",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "立体定向放射治疗",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "粒子放射治疗",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "紫外线核黄素交联治疗",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "经玻璃体肿瘤切除术",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "经瞳孔温热疗法",
+    "category": "手术操作",
+    "english": "TTT"
+  },
+  {
+    "term": "结膜泪囊鼻腔吻合术",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "羊膜移植",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "羊膜移植术",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "脉络膜上腔注射",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "自体结膜移植",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "虹膜缝合术",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "血浆置换",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "视神经管减压术",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "视网膜下注射",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "角膜内皮移植术",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "角膜基质环植入术",
+    "category": "手术操作",
+    "english": "intrastromal corneal ring segments, ICRS"
+  },
+  {
+    "term": "角膜层间烧灼术",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "角膜屈光手术",
+    "category": "手术操作",
+    "english": "keratorefractive surgery"
+  },
+  {
+    "term": "角膜移植",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "角膜移植术",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "角膜缘干细胞移植",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "角膜胶原交联术",
+    "category": "手术操作",
+    "english": "corneal collagen cross-linking, CXL"
+  },
+  {
+    "term": "超声乳化白内障吸除术",
+    "category": "手术操作",
+    "english": "ultrasonic phacoemulsification"
+  },
+  {
+    "term": "选择性激光小梁成形术",
+    "category": "手术操作",
+    "english": "selective laser trabeculoplasty"
+  },
+  {
+    "term": "针拨内障",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "静脉化疗",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "非穿透性小梁手术",
+    "category": "手术操作",
+    "english": "nonpenetrating trabecular surgery"
+  },
+  {
+    "term": "飞秒激光小切口角膜基质透镜取出术",
+    "category": "手术操作",
+    "english": "femtosecond laser small incision lenticule extraction, SMILE"
+  },
+  {
+    "term": "飞秒激光辅助下白内障手术",
+    "category": "手术操作",
+    "english": "femtosecond laser-assisted cataract surgery"
+  },
+  {
+    "term": "飞秒激光辅助的白内障手术",
+    "category": "手术操作",
+    "english": ""
+  },
+  {
+    "term": "AC/A比率",
+    "category": "检查与体征",
+    "english": "AC/A"
+  },
+  {
+    "term": "Adie 瞳孔",
+    "category": "检查与体征",
+    "english": "Adie"
+  },
+  {
+    "term": "Argyll Robertson 瞳孔",
+    "category": "检查与体征",
+    "english": "Argyll Robertson"
+  },
+  {
+    "term": "Arlt 线",
+    "category": "检查与体征",
+    "english": "Arlt 线"
+  },
+  {
+    "term": "A型超声检查",
+    "category": "检查与体征",
+    "english": "A-scan ultrasonography"
+  },
+  {
+    "term": "Bagolini 线状镜检查",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "Bell现象",
+    "category": "检查与体征",
+    "english": "Bell"
+  },
+  {
+    "term": "Bergmeister视乳头",
+    "category": "检查与体征",
+    "english": "Bergmeister"
+  },
+  {
+    "term": "Bielschowsky试验",
+    "category": "检查与体征",
+    "english": "Bielschowsky"
+  },
+  {
+    "term": "B型超声检查",
+    "category": "检查与体征",
+    "english": "B-scan ultrasonography"
+  },
+  {
+    "term": "CT扫描",
+    "category": "检查与体征",
+    "english": "CT"
+  },
+  {
+    "term": "CT泪道造影",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "Dalen-Fuchs 结节",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "Dalen-Fuchs结节",
+    "category": "检查与体征",
+    "english": "Dalen-Fuchs 结节"
+  },
+  {
+    "term": "Dalrymple征",
+    "category": "检查与体征",
+    "english": "Dalrymple"
+  },
+  {
+    "term": "Diff-Quik 染色",
+    "category": "检查与体征",
+    "english": "Diff-Quik"
+  },
+  {
+    "term": "Elschnig 珠样小体",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "Farnsworth D-15 色调检测法",
+    "category": "检查与体征",
+    "english": "Farnsworth D-15 Hue Test"
+  },
+  {
+    "term": "Farnsworth-Munsell-100 色调检测法",
+    "category": "检查与体征",
+    "english": "Farnsworth Munsell 100 Hue Test"
+  },
+  {
+    "term": "Fuchs斑",
+    "category": "检查与体征",
+    "english": "Fuchs"
+  },
+  {
+    "term": "Haab纹",
+    "category": "检查与体征",
+    "english": "Haab"
+  },
+  {
+    "term": "Herbert 小凹",
+    "category": "检查与体征",
+    "english": "Herbert 小凹"
+  },
+  {
+    "term": "Horner 瞳孔",
+    "category": "检查与体征",
+    "english": "Horner"
+  },
+  {
+    "term": "Horner-Trantas 结节",
+    "category": "检查与体征",
+    "english": "Horner-Trantas"
+  },
+  {
+    "term": "Kappa角",
+    "category": "检查与体征",
+    "english": "Kappa"
+  },
+  {
+    "term": "Koeppe 结节",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "Krukenberg纺锤",
+    "category": "检查与体征",
+    "english": "Krukenberg spindle"
+  },
+  {
+    "term": "MRI扫描",
+    "category": "检查与体征",
+    "english": "MRI"
+  },
+  {
+    "term": "Marcus-Gunn 瞳孔",
+    "category": "检查与体征",
+    "english": "Marcus-Gunn"
+  },
+  {
+    "term": "Mittendorf点",
+    "category": "检查与体征",
+    "english": "Mittendorf"
+  },
+  {
+    "term": "Parks 三步法",
+    "category": "检查与体征",
+    "english": "Parks"
+  },
+  {
+    "term": "Parks三步法",
+    "category": "检查与体征",
+    "english": "Parks"
+  },
+  {
+    "term": "Roth斑",
+    "category": "检查与体征",
+    "english": "Roth 斑"
+  },
+  {
+    "term": "Schirmer Ⅰ 试验",
+    "category": "检查与体征",
+    "english": "Schirmer Ⅰ test"
+  },
+  {
+    "term": "Schirmer Ⅱ 试验",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "Stocker 线",
+    "category": "检查与体征",
+    "english": "Stocker 线"
+  },
+  {
+    "term": "T形征",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "Wernicke偏盲性瞳孔强直",
+    "category": "检查与体征",
+    "english": "Wernicke’s hemianopic pupillary reaction"
+  },
+  {
+    "term": "Worth 四点灯检查",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "Worth 四点试验",
+    "category": "检查与体征",
+    "english": "Worth 4 dot test"
+  },
+  {
+    "term": "von Graefe征",
+    "category": "检查与体征",
+    "english": "von Graefe"
+  },
+  {
+    "term": "三棱镜加遮盖试验",
+    "category": "检查与体征",
+    "english": "prism plus cover test"
+  },
+  {
+    "term": "三棱镜角膜映光法",
+    "category": "检查与体征",
+    "english": "prism corneal reflection test"
+  },
+  {
+    "term": "三棱镜试验",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "下斜肌功能亢进",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "中和点",
+    "category": "检查与体征",
+    "english": "neutral point"
+  },
+  {
+    "term": "中心暗点",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "临床活动性评分",
+    "category": "检查与体征",
+    "english": "clinical activity score"
+  },
+  {
+    "term": "主动牵拉试验",
+    "category": "检查与体征",
+    "english": "active force generation test"
+  },
+  {
+    "term": "主觉验光",
+    "category": "检查与体征",
+    "english": "subjective refraction"
+  },
+  {
+    "term": "丽丝胺绿染色",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "乳头增生",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "交替遮盖试验",
+    "category": "检查与体征",
+    "english": "alternate cover test"
+  },
+  {
+    "term": "代偿头位",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "低头试验",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "假性前房积脓",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "假性前房积血",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "偏盲",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "光学相干断层成像",
+    "category": "检查与体征",
+    "english": "OCT"
+  },
+  {
+    "term": "光学相干断层扫描",
+    "category": "检查与体征",
+    "english": "optical coherence tomography"
+  },
+  {
+    "term": "光学相干断层扫描血管造影",
+    "category": "检查与体征",
+    "english": "optical coherence tomography angiography"
+  },
+  {
+    "term": "光定位",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "光感",
+    "category": "检查与体征",
+    "english": "light perception"
+  },
+  {
+    "term": "免疫组化",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "前房深度",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "前房积脓",
+    "category": "检查与体征",
+    "english": "hypopyon"
+  },
+  {
+    "term": "前房细胞",
+    "category": "检查与体征",
+    "english": "anterior chamber cells"
+  },
+  {
+    "term": "前房闪辉",
+    "category": "检查与体征",
+    "english": "anterior chamber flare"
+  },
+  {
+    "term": "前附加病变",
+    "category": "检查与体征",
+    "english": "preplus disease"
+  },
+  {
+    "term": "动态视野检查",
+    "category": "检查与体征",
+    "english": "kinetic perimetry"
+  },
+  {
+    "term": "包涵体",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "双环征",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "双眼调节平衡",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "双眼运动检查",
+    "category": "检查与体征",
+    "english": "binocular eye movement"
+  },
+  {
+    "term": "双颞侧偏盲",
+    "category": "检查与体征",
+    "english": "bitemporal hemianopsia"
+  },
+  {
+    "term": "双鼻侧偏盲",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "吉姆萨染色",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "同视机法",
+    "category": "检查与体征",
+    "english": "synoptophore"
+  },
+  {
+    "term": "后部反光照明法",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "向日葵样白内障",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "吲哚菁绿血管造影",
+    "category": "检查与体征",
+    "english": "indocyanine green angiography"
+  },
+  {
+    "term": "吲哚青绿血管造影",
+    "category": "检查与体征",
+    "english": "ICGA"
+  },
+  {
+    "term": "图形视网膜电图",
+    "category": "检查与体征",
+    "english": "pattern ERG"
+  },
+  {
+    "term": "复视像检查",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "多焦视网膜电图",
+    "category": "检查与体征",
+    "english": "multifocal ERG"
+  },
+  {
+    "term": "娃娃头试验",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "对比敏感度",
+    "category": "检查与体征",
+    "english": "contrast sensitivity"
+  },
+  {
+    "term": "巩膜外蔓延",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "巩膜透照试验",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "幻影血管",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "异色症",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "弥散光照明法",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "彩色多普勒超声成像",
+    "category": "检查与体征",
+    "english": "color Doppler imaging"
+  },
+  {
+    "term": "彻照法",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "房水细胞",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "房水闪辉",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "房角关闭",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "房角粘连",
+    "category": "检查与体征",
+    "english": "goniosynechia"
+  },
+  {
+    "term": "房角镜检查",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "手动",
+    "category": "检查与体征",
+    "english": "hand motions"
+  },
+  {
+    "term": "抑制检查",
+    "category": "检查与体征",
+    "english": "suppression test"
+  },
+  {
+    "term": "指数",
+    "category": "检查与体征",
+    "english": "fingers counting"
+  },
+  {
+    "term": "挖空征",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "振荡电位",
+    "category": "检查与体征",
+    "english": "oscillatory potentials"
+  },
+  {
+    "term": "数字减影血管造影",
+    "category": "检查与体征",
+    "english": "DSA"
+  },
+  {
+    "term": "旁中心注视",
+    "category": "检查与体征",
+    "english": "eccentric fixation"
+  },
+  {
+    "term": "无光感",
+    "category": "检查与体征",
+    "english": "NLP"
+  },
+  {
+    "term": "日常生活视力",
+    "category": "检查与体征",
+    "english": "presenting vision"
+  },
+  {
+    "term": "晚霞状眼底",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "晶状体后囊下混浊",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "晶状体混浊分类方法",
+    "category": "检查与体征",
+    "english": "lens opacities classification system"
+  },
+  {
+    "term": "晶状体虹膜隔前移",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "暗室俯卧试验",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "暗室试验",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "最小视角",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "染料试验",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "树枝状溃疡",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "检影验光",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "棉绒斑",
+    "category": "检查与体征",
+    "english": "cotton-wool spot"
+  },
+  {
+    "term": "椒盐状眼底",
+    "category": "检查与体征",
+    "english": "pepper and salt fundus"
+  },
+  {
+    "term": "正相对调节",
+    "category": "检查与体征",
+    "english": "positive relative accommodation"
+  },
+  {
+    "term": "歪头试验",
+    "category": "检查与体征",
+    "english": "Bielschowsky head tilt test"
+  },
+  {
+    "term": "波前像差",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "泪液分泌试验",
+    "category": "检查与体征",
+    "english": "Schirmer test"
+  },
+  {
+    "term": "泪膜破裂时间",
+    "category": "检查与体征",
+    "english": "breakup time of tear film"
+  },
+  {
+    "term": "泪膜稳定性",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "泪道冲洗",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "泪道探通",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "流式细胞术",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "流空效应",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "浅前房",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "滤泡",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "漆裂纹",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "牛奶咖啡斑",
+    "category": "检查与体征",
+    "english": "caf é-au-lait macules"
+  },
+  {
+    "term": "牵拉试验",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "猫眼样反光",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "玻璃体细胞活检",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "玻璃体脓肿",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "玻璃膜疣",
+    "category": "检查与体征",
+    "english": "drusen"
+  },
+  {
+    "term": "电脑验光",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "白内障手术率",
+    "category": "检查与体征",
+    "english": "cataract surgical rate"
+  },
+  {
+    "term": "白瞳征",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "皮肤咖啡斑",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "直接对光反射",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "相对传入性瞳孔障碍",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "相对性传入性瞳孔障碍",
+    "category": "检查与体征",
+    "english": "relative afferent pupillary defect"
+  },
+  {
+    "term": "眼内活检",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "眼前节和眼底照相",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "眼压",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "眼压升高",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "眼压测量",
+    "category": "检查与体征",
+    "english": "tonometry"
+  },
+  {
+    "term": "眼底彩照",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "眼底检查",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "眼底自发荧光成像",
+    "category": "检查与体征",
+    "english": "fundus autofluorescence imaging"
+  },
+  {
+    "term": "眼底荧光素血管造影",
+    "category": "检查与体征",
+    "english": "FFA"
+  },
+  {
+    "term": "眼底荧光血管造影",
+    "category": "检查与体征",
+    "english": "FFA"
+  },
+  {
+    "term": "眼底血管造影",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "眼球位置异常",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "眼球内陷",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "眼球运动受限",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "眼球震颤",
+    "category": "检查与体征",
+    "english": "nystagmus"
+  },
+  {
+    "term": "眼电图",
+    "category": "检查与体征",
+    "english": "electrooculogram"
+  },
+  {
+    "term": "眼睑水肿",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "眼睑红肿",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "眼睑退缩",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "眼科影像学检查",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "眼肌形态异常",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "眼部B超",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "眼部磁共振",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "睫毛乱生",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "睫状充血",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "睫状肌麻痹",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "睫状肌麻痹验光",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "瞳孔传入障碍",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "瞳孔变形",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "瞳孔对光反射",
+    "category": "检查与体征",
+    "english": "pupillary light reflex"
+  },
+  {
+    "term": "瞳孔直接光反射",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "瞳孔膜闭",
+    "category": "检查与体征",
+    "english": "occlusion of pupil"
+  },
+  {
+    "term": "瞳孔近反射",
+    "category": "检查与体征",
+    "english": "pupillary near reflex"
+  },
+  {
+    "term": "瞳孔闭锁",
+    "category": "检查与体征",
+    "english": "seclusion of pupil"
+  },
+  {
+    "term": "瞳孔阻滞",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "瞳距",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "瞳高",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "矫正视力",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "磁共振成像",
+    "category": "检查与体征",
+    "english": "magnetic resonance imaging"
+  },
+  {
+    "term": "立体视",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "立体视检查",
+    "category": "检查与体征",
+    "english": "stereopsis test"
+  },
+  {
+    "term": "第一斜视角",
+    "category": "检查与体征",
+    "english": "primary deviation"
+  },
+  {
+    "term": "第二斜视角",
+    "category": "检查与体征",
+    "english": "secondary deviation"
+  },
+  {
+    "term": "结膜下出血",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "结膜乳头",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "结膜充血",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "结膜印迹细胞学检查",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "结膜水肿",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "结膜瘢痕",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "结膜脱垂",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "耳前淋巴结肿大",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "脉络膜凹陷",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "自发荧光",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "荧光素染色",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "荧光素眼底血管造影",
+    "category": "检查与体征",
+    "english": "fundus fluorescein angiography"
+  },
+  {
+    "term": "虎红染色",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "虹膜前粘连",
+    "category": "检查与体征",
+    "english": "anterior synechia of the iris"
+  },
+  {
+    "term": "虹膜后粘连",
+    "category": "检查与体征",
+    "english": "posterior synechia of the iris"
+  },
+  {
+    "term": "虹膜异色症",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "虹膜投影",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "虹膜结节",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "虹膜脱色",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "虹膜脱色素",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "融像性交叉柱镜",
+    "category": "检查与体征",
+    "english": "fused cross cylinder"
+  },
+  {
+    "term": "融合储备力检查",
+    "category": "检查与体征",
+    "english": "fusion potential test"
+  },
+  {
+    "term": "被动牵拉试验",
+    "category": "检查与体征",
+    "english": "forced duction test"
+  },
+  {
+    "term": "裂隙光照明法",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "裂隙灯显微镜检查",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "裸眼视力",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "视力",
+    "category": "检查与体征",
+    "english": "visual acuity"
+  },
+  {
+    "term": "视功能检查",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "视动性眼球震颤",
+    "category": "检查与体征",
+    "english": "optokinetic nystagmus"
+  },
+  {
+    "term": "视盘水肿",
+    "category": "检查与体征",
+    "english": "optic disc edema, papilloedema"
+  },
+  {
+    "term": "视网膜下出血",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "视网膜下积液",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "视网膜出血",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "视网膜电图",
+    "category": "检查与体征",
+    "english": "electroretinogram"
+  },
+  {
+    "term": "视觉诱发电位",
+    "category": "检查与体征",
+    "english": "visual evoked potential"
+  },
+  {
+    "term": "视野",
+    "category": "检查与体征",
+    "english": "visual field"
+  },
+  {
+    "term": "视野损害",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "视野缺损",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "角膜上皮点状缺损",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "角膜云翳",
+    "category": "检查与体征",
+    "english": "corneal nebula"
+  },
+  {
+    "term": "角膜共聚焦显微镜",
+    "category": "检查与体征",
+    "english": "corneal confocal microscope"
+  },
+  {
+    "term": "角膜厚度",
+    "category": "检查与体征",
+    "english": "corneal thickness"
+  },
+  {
+    "term": "角膜后沉着物",
+    "category": "检查与体征",
+    "english": "keratic precipitate"
+  },
+  {
+    "term": "角膜后纤维素沉着",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "角膜地形图",
+    "category": "检查与体征",
+    "english": "corneal topography"
+  },
+  {
+    "term": "角膜地形图检查",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "角膜斑翳",
+    "category": "检查与体征",
+    "english": "corneal macula"
+  },
+  {
+    "term": "角膜新生血管",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "角膜映光法",
+    "category": "检查与体征",
+    "english": "Hirschberg test"
+  },
+  {
+    "term": "角膜沉积物",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "角膜活检",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "角膜浸润",
+    "category": "检查与体征",
+    "english": "corneal infiltration"
+  },
+  {
+    "term": "角膜混浊",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "角膜白斑",
+    "category": "检查与体征",
+    "english": "corneal leukoma"
+  },
+  {
+    "term": "角膜知觉减退",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "角膜知觉检查",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "角膜荧光素染色",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "角膜血管翳",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "计算机体层成像",
+    "category": "检查与体征",
+    "english": "computerized tomography"
+  },
+  {
+    "term": "调节幅度",
+    "category": "检查与体征",
+    "english": "amplitude of accommodation, AMP"
+  },
+  {
+    "term": "豹纹样视网膜",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "豹纹状眼底",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "负相对调节",
+    "category": "检查与体征",
+    "english": "negative relative accommodation"
+  },
+  {
+    "term": "超声生物显微镜",
+    "category": "检查与体征",
+    "english": "UBM"
+  },
+  {
+    "term": "超声生物显微镜检查",
+    "category": "检查与体征",
+    "english": "ultrasound biomicroscopy"
+  },
+  {
+    "term": "车轨征",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "远视离焦",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "遮盖-去遮盖试验",
+    "category": "检查与体征",
+    "english": "cover-uncover test"
+  },
+  {
+    "term": "遮盖试验",
+    "category": "检查与体征",
+    "english": "cover test"
+  },
+  {
+    "term": "酚红棉线检查",
+    "category": "检查与体征",
+    "english": "phenol red thread"
+  },
+  {
+    "term": "闪光视网膜电图",
+    "category": "检查与体征",
+    "english": "flash ERG"
+  },
+  {
+    "term": "间接光反射",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "间接对光反射",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "阈值前病变",
+    "category": "检查与体征",
+    "english": "pre-threshold disease"
+  },
+  {
+    "term": "阈值病变",
+    "category": "检查与体征",
+    "english": "threshold disease"
+  },
+  {
+    "term": "阿-罗瞳孔",
+    "category": "检查与体征",
+    "english": "Argyll Robertson pupil"
+  },
+  {
+    "term": "附加病变",
+    "category": "检查与体征",
+    "english": "plus disease"
+  },
+  {
+    "term": "集合反射",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "集合近点",
+    "category": "检查与体征",
+    "english": "near point of convergence"
+  },
+  {
+    "term": "雪堤样改变",
+    "category": "检查与体征",
+    "english": "snowbank"
+  },
+  {
+    "term": "青光眼斑",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "静态检影",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "静态视野检查",
+    "category": "检查与体征",
+    "english": "static perimetry"
+  },
+  {
+    "term": "静止眼位",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "静脉石",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "验光",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "骨硬化环",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "麻痹睫状肌验光",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "黄斑区新生血管",
+    "category": "检查与体征",
+    "english": "macular neovascularization, MNV"
+  },
+  {
+    "term": "黄斑囊样水肿",
+    "category": "检查与体征",
+    "english": "cystoid macular edema"
+  },
+  {
+    "term": "黄斑回避",
+    "category": "检查与体征",
+    "english": "sparing of macula"
+  },
+  {
+    "term": "黏膜白斑",
+    "category": "检查与体征",
+    "english": ""
+  },
+  {
+    "term": "一过性视力下降",
+    "category": "症状",
+    "english": ""
+  },
+  {
+    "term": "一过性黑矇",
+    "category": "症状",
+    "english": ""
+  },
+  {
+    "term": "不等像",
+    "category": "症状",
+    "english": "aniseikonia image"
+  },
+  {
+    "term": "单眼复视",
+    "category": "症状",
+    "english": ""
+  },
+  {
+    "term": "向心性视野缺损",
+    "category": "症状",
+    "english": ""
+  },
+  {
+    "term": "复视",
+    "category": "症状",
+    "english": "diplopia"
+  },
+  {
+    "term": "夜盲",
+    "category": "症状",
+    "english": ""
+  },
+  {
+    "term": "干涩",
+    "category": "症状",
+    "english": ""
+  },
+  {
+    "term": "异物感",
+    "category": "症状",
+    "english": ""
+  },
+  {
+    "term": "流泪",
+    "category": "症状",
+    "english": "lacrimation"
+  },
+  {
+    "term": "混淆视",
+    "category": "症状",
+    "english": "confusion"
+  },
+  {
+    "term": "溢泪",
+    "category": "症状",
+    "english": ""
+  },
+  {
+    "term": "溢泪症",
+    "category": "症状",
+    "english": ""
+  },
+  {
+    "term": "烧灼感",
+    "category": "症状",
+    "english": ""
+  },
+  {
+    "term": "畏光",
+    "category": "症状",
+    "english": ""
+  },
+  {
+    "term": "眩光",
+    "category": "症状",
+    "english": ""
+  },
+  {
+    "term": "眼前漂浮物",
+    "category": "症状",
+    "english": ""
+  },
+  {
+    "term": "眼前黑影",
+    "category": "症状",
+    "english": ""
+  },
+  {
+    "term": "眼异物感",
+    "category": "症状",
+    "english": ""
+  },
+  {
+    "term": "眼球突出",
+    "category": "症状",
+    "english": ""
+  },
+  {
+    "term": "眼球转动痛",
+    "category": "症状",
+    "english": ""
+  },
+  {
+    "term": "眼痒",
+    "category": "症状",
+    "english": ""
+  },
+  {
+    "term": "眼痛",
+    "category": "症状",
+    "english": ""
+  },
+  {
+    "term": "眼睑痉挛",
+    "category": "症状",
+    "english": ""
+  },
+  {
+    "term": "秃睫",
+    "category": "症状",
+    "english": ""
+  },
+  {
+    "term": "虹视",
+    "category": "症状",
+    "english": ""
+  },
+  {
+    "term": "血泪",
+    "category": "症状",
+    "english": ""
+  },
+  {
+    "term": "视力下降",
+    "category": "症状",
+    "english": ""
+  },
+  {
+    "term": "视力减退",
+    "category": "症状",
+    "english": ""
+  },
+  {
+    "term": "视物变形",
+    "category": "症状",
+    "english": ""
+  },
+  {
+    "term": "视物模糊",
+    "category": "症状",
+    "english": ""
+  },
+  {
+    "term": "视物遮挡",
+    "category": "症状",
+    "english": ""
+  },
+  {
+    "term": "视疲劳",
+    "category": "症状",
+    "english": ""
+  },
+  {
+    "term": "闪光",
+    "category": "症状",
+    "english": ""
+  },
+  {
+    "term": "闪光感",
+    "category": "症状",
+    "english": ""
+  },
+  {
+    "term": "雾视",
+    "category": "症状",
+    "english": ""
+  },
+  {
+    "term": "飞蚊症",
+    "category": "症状",
+    "english": "muscae volitantes"
+  },
+  {
+    "term": "鳄鱼泪",
+    "category": "症状",
+    "english": ""
+  },
+  {
+    "term": "黑矇",
+    "category": "症状",
+    "english": ""
+  },
+  {
+    "term": "A型肉毒毒素",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "万古霉素",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "三氟胸苷",
+    "category": "药物",
+    "english": "trifluoridine"
+  },
+  {
+    "term": "两性霉素 B",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "乙胺丁醇",
+    "category": "药物",
+    "english": "ethambutol"
+  },
+  {
+    "term": "乙酰唑胺",
+    "category": "药物",
+    "english": "acetazolamide"
+  },
+  {
+    "term": "人工泪液",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "他克莫司",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "他克莫司滴眼剂",
+    "category": "药物",
+    "english": "FK506"
+  },
+  {
+    "term": "他莫昔芬",
+    "category": "药物",
+    "english": "tamoxifen"
+  },
+  {
+    "term": "伊曲康唑",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "伏立康唑",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "伐昔洛韦",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "倍他洛尔",
+    "category": "药物",
+    "english": "betaxolol"
+  },
+  {
+    "term": "免疫抑制剂",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "免疫球蛋白",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "利妥昔单抗",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "利巴韦林滴眼液",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "利福平",
+    "category": "药物",
+    "english": "rifampicin"
+  },
+  {
+    "term": "利美索龙",
+    "category": "药物",
+    "english": "rimexolone"
+  },
+  {
+    "term": "半胱氨酸",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "原位凝胶滴眼液",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "吗替麦考酚酯",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "咪康唑",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "噻吗洛尔",
+    "category": "药物",
+    "english": "timolol"
+  },
+  {
+    "term": "四环素眼膏",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "地塞米松",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "地塞米松缓释剂",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "地夸磷索钠",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "多西环素",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "头孢他啶",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "头孢唑林",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "头孢曲松",
+    "category": "药物",
+    "english": "ceftriaxone"
+  },
+  {
+    "term": "奈多罗米",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "奎宁",
+    "category": "药物",
+    "english": "quinine"
+  },
+  {
+    "term": "妥布霉素",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "左氧氟沙星滴眼液",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "布林佐胺",
+    "category": "药物",
+    "english": "brinzolamide"
+  },
+  {
+    "term": "干扰素滴眼液",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "康柏西普",
+    "category": "药物",
+    "english": "conbercept"
+  },
+  {
+    "term": "托吡酯",
+    "category": "药物",
+    "english": "topiramate"
+  },
+  {
+    "term": "托珠单抗",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "抗生素",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "抗组胺药",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "抗胆碱药",
+    "category": "药物",
+    "english": "anticholinergics"
+  },
+  {
+    "term": "抗血管内皮生长因子",
+    "category": "药物",
+    "english": "vascular endothelial growth factor"
+  },
+  {
+    "term": "拉坦前列素",
+    "category": "药物",
+    "english": "latanoprost"
+  },
+  {
+    "term": "新斯的明",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "普萘洛尔",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "曲伏前列素",
+    "category": "药物",
+    "english": "travoprost"
+  },
+  {
+    "term": "曲安奈德",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "更昔洛韦",
+    "category": "药物",
+    "english": "ganciclovir"
+  },
+  {
+    "term": "替妥木单抗",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "樟柳碱",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "毛果芸香碱",
+    "category": "药物",
+    "english": "pilocarpine"
+  },
+  {
+    "term": "氟喹诺酮类",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "氟康唑",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "氟米龙",
+    "category": "药物",
+    "english": "fluorometholone"
+  },
+  {
+    "term": "氟胞嘧啶",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "氯丙嗪",
+    "category": "药物",
+    "english": "chlorpromazine"
+  },
+  {
+    "term": "氯喹",
+    "category": "药物",
+    "english": "chloroquine"
+  },
+  {
+    "term": "氯己定",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "氯胺酮",
+    "category": "药物",
+    "english": "ketamine"
+  },
+  {
+    "term": "泛昔洛韦",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "泼尼松",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "洋地黄",
+    "category": "药物",
+    "english": "digitalis"
+  },
+  {
+    "term": "滴眼液",
+    "category": "药物",
+    "english": "eyedrops"
+  },
+  {
+    "term": "环喷托酯",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "环孢素",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "琥珀酰胆碱",
+    "category": "药物",
+    "english": "succinylcholine"
+  },
+  {
+    "term": "甘油",
+    "category": "药物",
+    "english": "glycerin"
+  },
+  {
+    "term": "甘露醇",
+    "category": "药物",
+    "english": "mannitol"
+  },
+  {
+    "term": "甲氨蝶呤",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "甲泼尼龙",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "盐酸左布诺洛尔",
+    "category": "药物",
+    "english": "levobunolol"
+  },
+  {
+    "term": "眼膏",
+    "category": "药物",
+    "english": "eye ointments"
+  },
+  {
+    "term": "睫状肌麻痹剂",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "硫唑嘌呤",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "糖皮质激素",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "糖皮质激素滴眼剂",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "红霉素眼膏",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "羟乙磺酸双溴丙脒",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "羟氯喹",
+    "category": "药物",
+    "english": "hydroxychloroquine"
+  },
+  {
+    "term": "聚六亚甲基双胍",
+    "category": "药物",
+    "english": "聚六亚甲基双胍"
+  },
+  {
+    "term": "肥大细胞稳定剂",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "胶原酶抑制剂",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "胺碘酮",
+    "category": "药物",
+    "english": "amiodarone"
+  },
+  {
+    "term": "色甘酸钠",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "英夫利西单抗",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "谷胱甘肽",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "贝美前列素",
+    "category": "药物",
+    "english": "bimatoprost"
+  },
+  {
+    "term": "那他霉素",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "酒石酸溴莫尼定",
+    "category": "药物",
+    "english": "brimonidine"
+  },
+  {
+    "term": "酮康唑",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "阿奇霉素",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "阿托品",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "阿托品滴眼液",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "阿托品眼用凝胶",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "阿昔洛韦",
+    "category": "药物",
+    "english": "acyclovir"
+  },
+  {
+    "term": "雷珠单抗",
+    "category": "药物",
+    "english": "ranibizumab"
+  },
+  {
+    "term": "非甾体抗炎药",
+    "category": "药物",
+    "english": ""
+  },
+  {
+    "term": "Amsler 表",
+    "category": "器械材料",
+    "english": "Amsler grid"
+  },
+  {
+    "term": "Bagolini 线状镜",
+    "category": "器械材料",
+    "english": "Bagolini striated glass"
+  },
+  {
+    "term": "Goldmann 三面镜",
+    "category": "器械材料",
+    "english": "Goldmann"
+  },
+  {
+    "term": "Goldmann 压平眼压计",
+    "category": "器械材料",
+    "english": "Goldmann"
+  },
+  {
+    "term": "Goldmann 眼压计",
+    "category": "器械材料",
+    "english": "Goldmann"
+  },
+  {
+    "term": "Goldmann压平眼压计",
+    "category": "器械材料",
+    "english": "Goldmann applanation tonometer"
+  },
+  {
+    "term": "Hertel 眼球突出计",
+    "category": "器械材料",
+    "english": "Hertel exophthalmometer"
+  },
+  {
+    "term": "Hertel眼球突出计",
+    "category": "器械材料",
+    "english": "Hertel exophthalmometer"
+  },
+  {
+    "term": "Jackson 交叉柱镜",
+    "category": "器械材料",
+    "english": "Jackson cross cylinder"
+  },
+  {
+    "term": "Nd：YAG 激光",
+    "category": "器械材料",
+    "english": "Nd：YAG"
+  },
+  {
+    "term": "Perkin 眼压计",
+    "category": "器械材料",
+    "english": "Perkin"
+  },
+  {
+    "term": "Schiötz 眼压计",
+    "category": "器械材料",
+    "english": "Schiötz tonometer"
+  },
+  {
+    "term": "Schiötz眼压计",
+    "category": "器械材料",
+    "english": "Schiötz tonometer"
+  },
+  {
+    "term": "Snellen视力表",
+    "category": "器械材料",
+    "english": ""
+  },
+  {
+    "term": "TNO 立体图",
+    "category": "器械材料",
+    "english": "TNO"
+  },
+  {
+    "term": "Titmus 立体图",
+    "category": "器械材料",
+    "english": "Titmus"
+  },
+  {
+    "term": "Tono-Pen 笔式眼压计",
+    "category": "器械材料",
+    "english": "Tono-Pen"
+  },
+  {
+    "term": "三棱镜",
+    "category": "器械材料",
+    "english": ""
+  },
+  {
+    "term": "三面镜",
+    "category": "器械材料",
+    "english": ""
+  },
+  {
+    "term": "交叉柱镜",
+    "category": "器械材料",
+    "english": "JCC"
+  },
+  {
+    "term": "人工晶状体",
+    "category": "器械材料",
+    "english": ""
+  },
+  {
+    "term": "人工角膜",
+    "category": "器械材料",
+    "english": ""
+  },
+  {
+    "term": "假同色图",
+    "category": "器械材料",
+    "english": "pseudoisochromatic plate"
+  },
+  {
+    "term": "光学助视器",
+    "category": "器械材料",
+    "english": ""
+  },
+  {
+    "term": "前房角镜",
+    "category": "器械材料",
+    "english": "gonioscope"
+  },
+  {
+    "term": "前置镜",
+    "category": "器械材料",
+    "english": ""
+  },
+  {
+    "term": "助视器",
+    "category": "器械材料",
+    "english": ""
+  },
+  {
+    "term": "单光镜",
+    "category": "器械材料",
+    "english": ""
+  },
+  {
+    "term": "双光镜",
+    "category": "器械材料",
+    "english": ""
+  },
+  {
+    "term": "双目间接检眼镜",
+    "category": "器械材料",
+    "english": ""
+  },
+  {
+    "term": "可调节式人工晶状体",
+    "category": "器械材料",
+    "english": "accommodative intraocular lens"
+  },
+  {
+    "term": "同向三棱镜",
+    "category": "器械材料",
+    "english": ""
+  },
+  {
+    "term": "国际标准视力表",
+    "category": "器械材料",
+    "english": ""
+  },
+  {
+    "term": "多焦点人工晶状体",
+    "category": "器械材料",
+    "english": "multifocal intraocular lens"
+  },
+  {
+    "term": "对数视力表",
+    "category": "器械材料",
+    "english": ""
+  },
+  {
+    "term": "对比敏感度测试卡",
+    "category": "器械材料",
+    "english": "functional acuity contrast test chart"
+  },
+  {
+    "term": "巩膜压迫器",
+    "category": "器械材料",
+    "english": ""
+  },
+  {
+    "term": "带状光检影镜",
+    "category": "器械材料",
+    "english": "streak retinoscopes"
+  },
+  {
+    "term": "平面视野计",
+    "category": "器械材料",
+    "english": "campimeter"
+  },
+  {
+    "term": "异向三棱镜",
+    "category": "器械材料",
+    "english": ""
+  },
+  {
+    "term": "弧形视野计",
+    "category": "器械材料",
+    "english": "arc perimeter"
+  },
+  {
+    "term": "手持放大镜",
+    "category": "器械材料",
+    "english": ""
+  },
+  {
+    "term": "接触镜",
+    "category": "器械材料",
+    "english": "contact lens"
+  },
+  {
+    "term": "暗适应计",
+    "category": "器械材料",
+    "english": "dark adaptometer"
+  },
+  {
+    "term": "框架眼镜",
+    "category": "器械材料",
+    "english": "spectacles"
+  },
+  {
+    "term": "检影镜",
+    "category": "器械材料",
+    "english": ""
+  },
+  {
+    "term": "检眼镜",
+    "category": "器械材料",
+    "english": "ophthalmoscope"
+  },
+  {
+    "term": "治疗性角膜接触镜",
+    "category": "器械材料",
+    "english": ""
+  },
+  {
+    "term": "泪道支撑管",
+    "category": "器械材料",
+    "english": ""
+  },
+  {
+    "term": "海丁格刷",
+    "category": "器械材料",
+    "english": ""
+  },
+  {
+    "term": "渐变多焦点镜",
+    "category": "器械材料",
+    "english": "progressive additional lens"
+  },
+  {
+    "term": "湿房镜",
+    "category": "器械材料",
+    "english": ""
+  },
+  {
+    "term": "滤光镜",
+    "category": "器械材料",
+    "english": ""
+  },
+  {
+    "term": "点状光检影镜",
+    "category": "器械材料",
+    "english": "spot retinoscopes"
+  },
+  {
+    "term": "电子助视器",
+    "category": "器械材料",
+    "english": ""
+  },
+  {
+    "term": "直接检眼镜",
+    "category": "器械材料",
+    "english": ""
+  },
+  {
+    "term": "眼前节光学相干断层扫描仪",
+    "category": "器械材料",
+    "english": "anterior segment optical coherence tomography"
+  },
+  {
+    "term": "眼压计",
+    "category": "器械材料",
+    "english": ""
+  },
+  {
+    "term": "眼底照相机",
+    "category": "器械材料",
+    "english": ""
+  },
+  {
+    "term": "硬性接触镜",
+    "category": "器械材料",
+    "english": "rigid contact lens"
+  },
+  {
+    "term": "硬性角膜接触镜",
+    "category": "器械材料",
+    "english": ""
+  },
+  {
+    "term": "硬性透气性接触镜",
+    "category": "器械材料",
+    "english": "rigid gas-permeable contact lens, RGPCL"
+  },
+  {
+    "term": "综合验光仪",
+    "category": "器械材料",
+    "english": "phoropter"
+  },
+  {
+    "term": "老视矫正型人工晶状体",
+    "category": "器械材料",
+    "english": ""
+  },
+  {
+    "term": "脂质体",
+    "category": "器械材料",
+    "english": "liposome"
+  },
+  {
+    "term": "自动视野计",
+    "category": "器械材料",
+    "english": "automated perimeter"
+  },
+  {
+    "term": "色盲镜",
+    "category": "器械材料",
+    "english": "anomaloscope"
+  },
+  {
+    "term": "裂隙灯显微镜",
+    "category": "器械材料",
+    "english": "slit-lamp biomicroscope"
+  },
+  {
+    "term": "视力表",
+    "category": "器械材料",
+    "english": "visual acuity chart"
+  },
+  {
+    "term": "视野计",
+    "category": "器械材料",
+    "english": "perimeter"
+  },
+  {
+    "term": "角膜内皮显微镜",
+    "category": "器械材料",
+    "english": "corneal specular microscope"
+  },
+  {
+    "term": "角膜内皮检查仪",
+    "category": "器械材料",
+    "english": ""
+  },
+  {
+    "term": "角膜塑形镜",
+    "category": "器械材料",
+    "english": "orthokeratology, Ortho-K"
+  },
+  {
+    "term": "角膜接触镜",
+    "category": "器械材料",
+    "english": ""
+  },
+  {
+    "term": "角膜曲率计",
+    "category": "器械材料",
+    "english": ""
+  },
+  {
+    "term": "角膜绷带镜",
+    "category": "器械材料",
+    "english": ""
+  },
+  {
+    "term": "试镜架",
+    "category": "器械材料",
+    "english": ""
+  },
+  {
+    "term": "调整缝线",
+    "category": "器械材料",
+    "english": "adjustable sutures"
+  },
+  {
+    "term": "超声活体显微镜",
+    "category": "器械材料",
+    "english": ""
+  },
+  {
+    "term": "软性接触镜",
+    "category": "器械材料",
+    "english": "soft contact lens"
+  },
+  {
+    "term": "软性角膜接触镜",
+    "category": "器械材料",
+    "english": ""
+  },
+  {
+    "term": "镜片测度仪",
+    "category": "器械材料",
+    "english": ""
+  },
+  {
+    "term": "随机点立体图",
+    "category": "器械材料",
+    "english": "random-dot stereogram"
+  },
+  {
+    "term": "非接触式眼压计",
+    "category": "器械材料",
+    "english": "non-contact tonometer"
+  },
+  {
+    "term": "Adie 综合征",
+    "category": "综合征",
+    "english": "Adie"
+  },
+  {
+    "term": "Axenfeld-Rieger综合征",
+    "category": "综合征",
+    "english": "Axenfeld-Rieger"
+  },
+  {
+    "term": "Chandler综合征",
+    "category": "综合征",
+    "english": "Chandler"
+  },
+  {
+    "term": "Cogan 综合征",
+    "category": "综合征",
+    "english": ""
+  },
+  {
+    "term": "Crouzon综合征",
+    "category": "综合征",
+    "english": "Crouzon syndrome"
+  },
+  {
+    "term": "Cushing综合征",
+    "category": "综合征",
+    "english": ""
+  },
+  {
+    "term": "Duane眼球后退综合征",
+    "category": "综合征",
+    "english": "Duane retraction syndrome"
+  },
+  {
+    "term": "Foster-Kennedy综合征",
+    "category": "综合征",
+    "english": "Foster-Kennedy"
+  },
+  {
+    "term": "Fuchs 综合征",
+    "category": "综合征",
+    "english": "Fuchs"
+  },
+  {
+    "term": "Fuchs 葡萄膜炎综合征",
+    "category": "综合征",
+    "english": "Fuchs uveitis syndrome"
+  },
+  {
+    "term": "Fuchs葡萄膜炎综合征",
+    "category": "综合征",
+    "english": "Fuchs uveitis syndrome"
+  },
+  {
+    "term": "Horner 综合征",
+    "category": "综合征",
+    "english": "Horner"
+  },
+  {
+    "term": "Horner综合征",
+    "category": "综合征",
+    "english": "Horner"
+  },
+  {
+    "term": "Marchesani综合征",
+    "category": "综合征",
+    "english": "Marchesani"
+  },
+  {
+    "term": "Marfan 综合征",
+    "category": "综合征",
+    "english": "Marfan"
+  },
+  {
+    "term": "Marfan综合征",
+    "category": "综合征",
+    "english": "Marfan"
+  },
+  {
+    "term": "Mazabraud综合征",
+    "category": "综合征",
+    "english": "Mazabraud"
+  },
+  {
+    "term": "McCune-Albright综合征",
+    "category": "综合征",
+    "english": "McCune-Albright"
+  },
+  {
+    "term": "Riley-Day综合征",
+    "category": "综合征",
+    "english": "Riley-Day"
+  },
+  {
+    "term": "Sjögren 综合征",
+    "category": "综合征",
+    "english": "Sjögren syndrome"
+  },
+  {
+    "term": "Sjögren综合征",
+    "category": "综合征",
+    "english": "Sjögren"
+  },
+  {
+    "term": "Stevens-Johnson 综合征",
+    "category": "综合征",
+    "english": "Stevens-Johnson"
+  },
+  {
+    "term": "Stevens-Johnson综合征",
+    "category": "综合征",
+    "english": "Stevens-Johnson syndrome"
+  },
+  {
+    "term": "Sturge-Weber综合征",
+    "category": "综合征",
+    "english": "Sturge-Weber"
+  },
+  {
+    "term": "Terson综合征",
+    "category": "综合征",
+    "english": "Terson"
+  },
+  {
+    "term": "Treacher Collins综合征",
+    "category": "综合征",
+    "english": "Treacher Collins syndrome"
+  },
+  {
+    "term": "下颌瞬目综合征",
+    "category": "综合征",
+    "english": "Marcus Gunn"
+  },
+  {
+    "term": "唐氏综合征",
+    "category": "综合征",
+    "english": ""
+  },
+  {
+    "term": "妊娠高血压综合征",
+    "category": "综合征",
+    "english": "pregnancy-induced hypertension syndrome"
+  },
+  {
+    "term": "干燥综合征",
+    "category": "综合征",
+    "english": "Sjögren syndrome"
+  },
+  {
+    "term": "急性视网膜坏死综合征",
+    "category": "综合征",
+    "english": "acute retinal necrosis syndrome"
+  },
+  {
+    "term": "摇晃婴儿综合征",
+    "category": "综合征",
+    "english": "shaken baby syndrome"
+  },
+  {
+    "term": "牵牛花综合征",
+    "category": "综合征",
+    "english": "morning glory syndrome"
+  },
+  {
+    "term": "玻璃体黄斑牵拉综合征",
+    "category": "综合征",
+    "english": "vitreomacular traction syndrome"
+  },
+  {
+    "term": "眼前节毒性综合征",
+    "category": "综合征",
+    "english": "toxic anterior segment syndrome"
+  },
+  {
+    "term": "眼眶综合征",
+    "category": "综合征",
+    "english": ""
+  },
+  {
+    "term": "眼缺血综合征",
+    "category": "综合征",
+    "english": ""
+  },
+  {
+    "term": "睑裂狭小综合征",
+    "category": "综合征",
+    "english": "blepharophimosis syndrome"
+  },
+  {
+    "term": "科根-里斯综合征",
+    "category": "综合征",
+    "english": "Cogan-Reese"
+  },
+  {
+    "term": "空蝶鞍综合征",
+    "category": "综合征",
+    "english": ""
+  },
+  {
+    "term": "虹膜角膜内皮综合征",
+    "category": "综合征",
+    "english": "iridocorneal endothelial syndrome"
+  },
+  {
+    "term": "视交叉综合征",
+    "category": "综合征",
+    "english": "chiasmatic syndrome"
+  },
+  {
+    "term": "青光眼睫状体炎综合征",
+    "category": "综合征",
+    "english": "glaucoma-tocyclitic syndrome"
+  },
+  {
+    "term": "马切山尼综合征",
+    "category": "综合征",
+    "english": "Marchesani syndrome"
+  },
+  {
+    "term": "马方综合征",
+    "category": "综合征",
+    "english": "Marfan syndrome"
+  },
+  {
+    "term": "AC/A",
+    "category": "缩写",
+    "english": "AC/A"
+  },
+  {
+    "term": "ACV",
+    "category": "缩写",
+    "english": "ACV"
+  },
+  {
+    "term": "AIDS",
+    "category": "缩写",
+    "english": "AIDS"
+  },
+  {
+    "term": "AIOL",
+    "category": "缩写",
+    "english": "AIOL"
+  },
+  {
+    "term": "AION",
+    "category": "缩写",
+    "english": "AION"
+  },
+  {
+    "term": "AMD",
+    "category": "缩写",
+    "english": "AMD"
+  },
+  {
+    "term": "ARC",
+    "category": "缩写",
+    "english": "ARC"
+  },
+  {
+    "term": "ARN",
+    "category": "缩写",
+    "english": "ARN"
+  },
+  {
+    "term": "AS-OCT",
+    "category": "缩写",
+    "english": "AS-OCT"
+  },
+  {
+    "term": "ASOP",
+    "category": "缩写",
+    "english": "ASOP"
+  },
+  {
+    "term": "ATD",
+    "category": "缩写",
+    "english": "ATD"
+  },
+  {
+    "term": "BAP1",
+    "category": "缩写",
+    "english": "BAP1"
+  },
+  {
+    "term": "BRAO",
+    "category": "缩写",
+    "english": "BRAO"
+  },
+  {
+    "term": "BRVO",
+    "category": "缩写",
+    "english": "BRVO"
+  },
+  {
+    "term": "BUT",
+    "category": "缩写",
+    "english": "BUT"
+  },
+  {
+    "term": "CAS",
+    "category": "缩写",
+    "english": "CAS"
+  },
+  {
+    "term": "CCDDs",
+    "category": "缩写",
+    "english": "CCDDs"
+  },
+  {
+    "term": "CCT",
+    "category": "缩写",
+    "english": "CCT"
+  },
+  {
+    "term": "CDI",
+    "category": "缩写",
+    "english": "CDI"
+  },
+  {
+    "term": "CFEOM",
+    "category": "缩写",
+    "english": "CFEOM"
+  },
+  {
+    "term": "CRA",
+    "category": "缩写",
+    "english": "CRA"
+  },
+  {
+    "term": "CRAO",
+    "category": "缩写",
+    "english": "CRAO"
+  },
+  {
+    "term": "CRV",
+    "category": "缩写",
+    "english": "CRV"
+  },
+  {
+    "term": "CRVO",
+    "category": "缩写",
+    "english": "CRVO"
+  },
+  {
+    "term": "CSC",
+    "category": "缩写",
+    "english": "CSC"
+  },
+  {
+    "term": "CSOP",
+    "category": "缩写",
+    "english": "CSOP"
+  },
+  {
+    "term": "CSR",
+    "category": "缩写",
+    "english": "CSR"
+  },
+  {
+    "term": "CT",
+    "category": "缩写",
+    "english": "CT"
+  },
+  {
+    "term": "DR",
+    "category": "缩写",
+    "english": "DR"
+  },
+  {
+    "term": "DRS",
+    "category": "缩写",
+    "english": "DRS"
+  },
+  {
+    "term": "DSA",
+    "category": "缩写",
+    "english": "DSA"
+  },
+  {
+    "term": "DVD",
+    "category": "缩写",
+    "english": "DVD"
+  },
+  {
+    "term": "ECCE",
+    "category": "缩写",
+    "english": "ECCE"
+  },
+  {
+    "term": "EOG",
+    "category": "缩写",
+    "english": "EOG"
+  },
+  {
+    "term": "ERG",
+    "category": "缩写",
+    "english": "ERG"
+  },
+  {
+    "term": "ET",
+    "category": "缩写",
+    "english": "ET"
+  },
+  {
+    "term": "ETDRS",
+    "category": "缩写",
+    "english": "ETDRS"
+  },
+  {
+    "term": "FC",
+    "category": "缩写",
+    "english": "FC"
+  },
+  {
+    "term": "FCC",
+    "category": "缩写",
+    "english": "fused cross cylinder"
+  },
+  {
+    "term": "FEVR",
+    "category": "缩写",
+    "english": "FEVR"
+  },
+  {
+    "term": "FFA",
+    "category": "缩写",
+    "english": "FFA"
+  },
+  {
+    "term": "GCV",
+    "category": "缩写",
+    "english": "GCV"
+  },
+  {
+    "term": "GNA11",
+    "category": "缩写",
+    "english": "GNA11"
+  },
+  {
+    "term": "GNAQ",
+    "category": "缩写",
+    "english": "GNAQ"
+  },
+  {
+    "term": "GO",
+    "category": "缩写",
+    "english": "GO"
+  },
+  {
+    "term": "GPC",
+    "category": "缩写",
+    "english": "GPC"
+  },
+  {
+    "term": "HM",
+    "category": "缩写",
+    "english": "HM"
+  },
+  {
+    "term": "HSK",
+    "category": "缩写",
+    "english": "HSK"
+  },
+  {
+    "term": "ICCE",
+    "category": "缩写",
+    "english": "ICCE"
+  },
+  {
+    "term": "ICE",
+    "category": "缩写",
+    "english": "ICE"
+  },
+  {
+    "term": "ICGA",
+    "category": "缩写",
+    "english": "ICGA"
+  },
+  {
+    "term": "IOI",
+    "category": "缩写",
+    "english": "IOI"
+  },
+  {
+    "term": "IVMP",
+    "category": "缩写",
+    "english": "IVMP"
+  },
+  {
+    "term": "IgA",
+    "category": "缩写",
+    "english": "IgA"
+  },
+  {
+    "term": "IgH",
+    "category": "缩写",
+    "english": "IgH"
+  },
+  {
+    "term": "JCC",
+    "category": "缩写",
+    "english": "JCC"
+  },
+  {
+    "term": "JOAG",
+    "category": "缩写",
+    "english": "JOAG"
+  },
+  {
+    "term": "KP",
+    "category": "缩写",
+    "english": "KP"
+  },
+  {
+    "term": "LHON",
+    "category": "缩写",
+    "english": "LHON"
+  },
+  {
+    "term": "LOCS",
+    "category": "缩写",
+    "english": "LOCS"
+  },
+  {
+    "term": "LP",
+    "category": "缩写",
+    "english": "LP"
+  },
+  {
+    "term": "LogMAR",
+    "category": "缩写",
+    "english": "LogMAR"
+  },
+  {
+    "term": "MGD",
+    "category": "缩写",
+    "english": "MGD"
+  },
+  {
+    "term": "MIOL",
+    "category": "缩写",
+    "english": "MIOL"
+  },
+  {
+    "term": "MPMVA",
+    "category": "缩写",
+    "english": "maximum plus to maximum visual acuity"
+  },
+  {
+    "term": "MRI",
+    "category": "缩写",
+    "english": "MRI"
+  },
+  {
+    "term": "NLP",
+    "category": "缩写",
+    "english": "NLP"
+  },
+  {
+    "term": "NMOSD",
+    "category": "缩写",
+    "english": "NMOSD"
+  },
+  {
+    "term": "NPC",
+    "category": "缩写",
+    "english": "NPC"
+  },
+  {
+    "term": "NRA",
+    "category": "缩写",
+    "english": "NRA"
+  },
+  {
+    "term": "NTG",
+    "category": "缩写",
+    "english": "NTG"
+  },
+  {
+    "term": "OCT",
+    "category": "缩写",
+    "english": "OCT"
+  },
+  {
+    "term": "OCTA",
+    "category": "缩写",
+    "english": "OCTA"
+  },
+  {
+    "term": "OKN",
+    "category": "缩写",
+    "english": "OKN"
+  },
+  {
+    "term": "OPs",
+    "category": "缩写",
+    "english": "OPs"
+  },
+  {
+    "term": "OR",
+    "category": "缩写",
+    "english": "OR"
+  },
+  {
+    "term": "Ortho-K",
+    "category": "缩写",
+    "english": "Ortho-K"
+  },
+  {
+    "term": "PACG",
+    "category": "缩写",
+    "english": "PACG"
+  },
+  {
+    "term": "PAL",
+    "category": "缩写",
+    "english": "PAL"
+  },
+  {
+    "term": "PAN",
+    "category": "缩写",
+    "english": "PAN"
+  },
+  {
+    "term": "PCG",
+    "category": "缩写",
+    "english": "PCG"
+  },
+  {
+    "term": "PCV",
+    "category": "缩写",
+    "english": "PCV"
+  },
+  {
+    "term": "PDR",
+    "category": "缩写",
+    "english": "PDR"
+  },
+  {
+    "term": "PET-CT",
+    "category": "缩写",
+    "english": "PET-CT"
+  },
+  {
+    "term": "PHMB",
+    "category": "缩写",
+    "english": "PHMB"
+  },
+  {
+    "term": "PIH",
+    "category": "缩写",
+    "english": "PIH"
+  },
+  {
+    "term": "POAG",
+    "category": "缩写",
+    "english": "POAG"
+  },
+  {
+    "term": "PRA",
+    "category": "缩写",
+    "english": "PRA"
+  },
+  {
+    "term": "PRT",
+    "category": "缩写",
+    "english": "PRT"
+  },
+  {
+    "term": "PSR",
+    "category": "缩写",
+    "english": "PSR"
+  },
+  {
+    "term": "PTK",
+    "category": "缩写",
+    "english": "PTK"
+  },
+  {
+    "term": "PVD",
+    "category": "缩写",
+    "english": "PVD"
+  },
+  {
+    "term": "PWS",
+    "category": "缩写",
+    "english": "PWS"
+  },
+  {
+    "term": "RAPD",
+    "category": "缩写",
+    "english": "RAPD"
+  },
+  {
+    "term": "RGPCL",
+    "category": "缩写",
+    "english": "RGPCL"
+  },
+  {
+    "term": "ROP",
+    "category": "缩写",
+    "english": "ROP"
+  },
+  {
+    "term": "RP",
+    "category": "缩写",
+    "english": "RP"
+  },
+  {
+    "term": "RPE",
+    "category": "缩写",
+    "english": "RPE"
+  },
+  {
+    "term": "RR",
+    "category": "缩写",
+    "english": "RR"
+  },
+  {
+    "term": "SLE",
+    "category": "缩写",
+    "english": "SLE"
+  },
+  {
+    "term": "SLT",
+    "category": "缩写",
+    "english": "SLT"
+  },
+  {
+    "term": "SMILE",
+    "category": "缩写",
+    "english": "SMILE"
+  },
+  {
+    "term": "SOP",
+    "category": "缩写",
+    "english": "SOP"
+  },
+  {
+    "term": "SPK",
+    "category": "缩写",
+    "english": "SPK"
+  },
+  {
+    "term": "SS",
+    "category": "缩写",
+    "english": "SS"
+  },
+  {
+    "term": "T1WI",
+    "category": "缩写",
+    "english": "T1WI"
+  },
+  {
+    "term": "T2WI",
+    "category": "缩写",
+    "english": "T2WI"
+  },
+  {
+    "term": "TAO",
+    "category": "缩写",
+    "english": "TAO"
+  },
+  {
+    "term": "TASS",
+    "category": "缩写",
+    "english": "TASS"
+  },
+  {
+    "term": "TCR",
+    "category": "缩写",
+    "english": "TCR"
+  },
+  {
+    "term": "TED",
+    "category": "缩写",
+    "english": "TED"
+  },
+  {
+    "term": "UBM",
+    "category": "缩写",
+    "english": "UBM"
+  },
+  {
+    "term": "VEGF",
+    "category": "缩写",
+    "english": "VEGF"
+  },
+  {
+    "term": "VEP",
+    "category": "缩写",
+    "english": "VEP"
+  },
+  {
+    "term": "VKC",
+    "category": "缩写",
+    "english": "VKC"
+  },
+  {
+    "term": "VKH 病",
+    "category": "缩写",
+    "english": "VKH"
+  },
+  {
+    "term": "VMTS",
+    "category": "缩写",
+    "english": "VMTS"
+  },
+  {
+    "term": "XT",
+    "category": "缩写",
+    "english": "XT"
+  },
+  {
+    "term": "mfERG",
+    "category": "缩写",
+    "english": "mfERG"
+  },
+  {
+    "term": "B细胞",
+    "category": "其他",
+    "english": "B"
+  },
+  {
+    "term": "IL-10/IL-6",
+    "category": "其他",
+    "english": "IL-10/IL-6"
+  },
+  {
+    "term": "MYCN基因",
+    "category": "其他",
+    "english": "MYCN"
+  },
+  {
+    "term": "MyD88",
+    "category": "其他",
+    "english": "MyD88"
+  },
+  {
+    "term": "RB1基因",
+    "category": "其他",
+    "english": "RB1"
+  },
+  {
+    "term": "Scheie 分级法",
+    "category": "其他",
+    "english": "Scheie"
+  },
+  {
+    "term": "Shaffer 分级法",
+    "category": "其他",
+    "english": "Shaffer"
+  },
+  {
+    "term": "Spaeth 分级法",
+    "category": "其他",
+    "english": "Spaeth"
+  },
+  {
+    "term": "Sturm光锥",
+    "category": "其他",
+    "english": "Sturm conoid"
+  },
+  {
+    "term": "三棱镜度",
+    "category": "其他",
+    "english": "prism diopter"
+  },
+  {
+    "term": "上转",
+    "category": "其他",
+    "english": "supraduction"
+  },
+  {
+    "term": "下转",
+    "category": "其他",
+    "english": "infraduction"
+  },
+  {
+    "term": "优势眼",
+    "category": "其他",
+    "english": "dominant eye"
+  },
+  {
+    "term": "促甲状腺激素受体",
+    "category": "其他",
+    "english": ""
+  },
+  {
+    "term": "光学药物疗法",
+    "category": "其他",
+    "english": ""
+  },
+  {
+    "term": "免疫球蛋白A",
+    "category": "其他",
+    "english": "IgA"
+  },
+  {
+    "term": "内转",
+    "category": "其他",
+    "english": "adduction"
+  },
+  {
+    "term": "协同肌",
+    "category": "其他",
+    "english": "synergistic muscle"
+  },
+  {
+    "term": "单眼运动",
+    "category": "其他",
+    "english": "monocular movement"
+  },
+  {
+    "term": "压抑疗法",
+    "category": "其他",
+    "english": ""
+  },
+  {
+    "term": "双眼分视疗法",
+    "category": "其他",
+    "english": ""
+  },
+  {
+    "term": "双眼单视",
+    "category": "其他",
+    "english": ""
+  },
+  {
+    "term": "双眼同向运动",
+    "category": "其他",
+    "english": "conjugate movement"
+  },
+  {
+    "term": "双眼异向运动",
+    "category": "其他",
+    "english": "disjunctive movement"
+  },
+  {
+    "term": "双眼视觉",
+    "category": "其他",
+    "english": "binocular vision"
+  },
+  {
+    "term": "发散",
+    "category": "其他",
+    "english": "divergence"
+  },
+  {
+    "term": "后像疗法",
+    "category": "其他",
+    "english": ""
+  },
+  {
+    "term": "固视反射",
+    "category": "其他",
+    "english": ""
+  },
+  {
+    "term": "外转",
+    "category": "其他",
+    "english": "abduction"
+  },
+  {
+    "term": "屈光力",
+    "category": "其他",
+    "english": "refractive power"
+  },
+  {
+    "term": "屈光度",
+    "category": "其他",
+    "english": "diopter, D"
+  },
+  {
+    "term": "异常视网膜对应",
+    "category": "其他",
+    "english": "anomalous retinal correspondence"
+  },
+  {
+    "term": "形觉剥夺",
+    "category": "其他",
+    "english": ""
+  },
+  {
+    "term": "感觉融合",
+    "category": "其他",
+    "english": "sensory fusion"
+  },
+  {
+    "term": "抑制",
+    "category": "其他",
+    "english": "suppression"
+  },
+  {
+    "term": "拮抗肌",
+    "category": "其他",
+    "english": "antagonistic muscle"
+  },
+  {
+    "term": "明适应",
+    "category": "其他",
+    "english": "light adaptation"
+  },
+  {
+    "term": "暗适应",
+    "category": "其他",
+    "english": "dark adaptation"
+  },
+  {
+    "term": "最小弥散圆",
+    "category": "其他",
+    "english": "least blur"
+  },
+  {
+    "term": "正位视",
+    "category": "其他",
+    "english": "orthophoria"
+  },
+  {
+    "term": "正常视网膜对应",
+    "category": "其他",
+    "english": ""
+  },
+  {
+    "term": "正视化",
+    "category": "其他",
+    "english": "emmetropization"
+  },
+  {
+    "term": "沙眼衣原体",
+    "category": "其他",
+    "english": "Chlamydia trachomatis"
+  },
+  {
+    "term": "生理性远视",
+    "category": "其他",
+    "english": ""
+  },
+  {
+    "term": "疾病优势比",
+    "category": "其他",
+    "english": "odds ratio"
+  },
+  {
+    "term": "相对危险度",
+    "category": "其他",
+    "english": "relative risk"
+  },
+  {
+    "term": "眼科学",
+    "category": "其他",
+    "english": "ophthalmology"
+  },
+  {
+    "term": "眼科流行病学",
+    "category": "其他",
+    "english": "ocular epidemiology"
+  },
+  {
+    "term": "眼遗传学",
+    "category": "其他",
+    "english": "ophthalmic genetics"
+  },
+  {
+    "term": "神经交互支配定律",
+    "category": "其他",
+    "english": "Sherrington’s law"
+  },
+  {
+    "term": "立体视觉",
+    "category": "其他",
+    "english": "stereoscopic vision"
+  },
+  {
+    "term": "第一眼位",
+    "category": "其他",
+    "english": "primary position"
+  },
+  {
+    "term": "第三眼位",
+    "category": "其他",
+    "english": "tertiary position"
+  },
+  {
+    "term": "第二眼位",
+    "category": "其他",
+    "english": "secondary position"
+  },
+  {
+    "term": "等效球镜度",
+    "category": "其他",
+    "english": "spherical equivalent"
+  },
+  {
+    "term": "红色滤光片法",
+    "category": "其他",
+    "english": ""
+  },
+  {
+    "term": "聚散",
+    "category": "其他",
+    "english": "vergence"
+  },
+  {
+    "term": "融合",
+    "category": "其他",
+    "english": "fusion"
+  },
+  {
+    "term": "视光学",
+    "category": "其他",
+    "english": "optometry"
+  },
+  {
+    "term": "视光师",
+    "category": "其他",
+    "english": "optometrist"
+  },
+  {
+    "term": "视刺激疗法",
+    "category": "其他",
+    "english": ""
+  },
+  {
+    "term": "视紫蓝质",
+    "category": "其他",
+    "english": "iodopsin"
+  },
+  {
+    "term": "视网膜对应",
+    "category": "其他",
+    "english": "retinal correspondence"
+  },
+  {
+    "term": "视能矫正训练",
+    "category": "其他",
+    "english": "orthoptics"
+  },
+  {
+    "term": "视觉科学",
+    "category": "其他",
+    "english": "vision science"
+  },
+  {
+    "term": "诊断眼位",
+    "category": "其他",
+    "english": "diagnostic position"
+  },
+  {
+    "term": "调节",
+    "category": "其他",
+    "english": "accommodation"
+  },
+  {
+    "term": "运动融合",
+    "category": "其他",
+    "english": "motor fusion"
+  },
+  {
+    "term": "近点",
+    "category": "其他",
+    "english": "near point"
+  },
+  {
+    "term": "远点",
+    "category": "其他",
+    "english": "far point"
+  },
+  {
+    "term": "透明质酸",
+    "category": "其他",
+    "english": "hyaluronic acid"
+  },
+  {
+    "term": "遮盖治疗",
+    "category": "其他",
+    "english": ""
+  },
+  {
+    "term": "配偶肌",
+    "category": "其他",
+    "english": "yoke muscle"
+  },
+  {
+    "term": "配偶肌定律",
+    "category": "其他",
+    "english": "Hering’s law"
+  },
+  {
+    "term": "集合",
+    "category": "其他",
+    "english": "convergence"
+  },
+  {
+    "term": "鹦鹉热衣原体",
+    "category": "其他",
+    "english": ""
+  }
+]
