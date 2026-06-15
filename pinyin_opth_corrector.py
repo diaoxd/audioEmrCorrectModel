@@ -28,12 +28,18 @@ Layer 2 — LLM 术语提示（秒级，兜底）：
 
 import re
 import json
+import os
 from typing import List, Dict, Tuple, Optional, Set
 from pypinyin import pinyin, Style
 
 
 class PinyinOpthCorrector:
     """眼科 ASR 拼音纠错器 + LLM 兜底"""
+
+    # 新增教材术语进入「拼音规则层」所需的最小汉字数。
+    # 拼音层做同音/近音替换，短词碰撞风险高 → 罕见短术语只进 LLM 层，
+    # 避免把正常口语误纠成罕见术语（如「肌炎/脑炎/色弱」）。
+    MIN_NEW_TERM_HAN = 3
 
     # ── 字符拆分映射（硬编码高频 1:多 和 多:1 映射）──────────────
     # 来源：眼科术语库 + 中文ASR已知拆分模式
@@ -108,7 +114,12 @@ class PinyinOpthCorrector:
         self.pinyin_index: Dict[tuple, List[str]] = {}
         self.term_pinyin: Dict[str, tuple] = {}
         self.max_pinyin_len: int = 0
+        # 拼音规则层术语集（口语术语 + 长度安全的教材术语）
         self.term_set: Set[str] = set()
+        # LLM 兜底层术语集（拼音层 ∪ 全部教材术语，按需注入 prompt）
+        self.llm_term_set: Set[str] = set()
+        # 术语 → 类别（来自教材提取，仅用于 LLM prompt 标注）
+        self.term_meta: Dict[str, str] = {}
         # 字符拆分 反向索引: "支部" → [("眦", "内眦")]
         self.reverse_split: Dict[str, List[Tuple[str, str]]] = {}
 
@@ -117,11 +128,87 @@ class PinyinOpthCorrector:
     # ================================================================
 
     @classmethod
-    def from_glossary(cls, glossary_path: str) -> "PinyinOpthCorrector":
+    def from_glossary(cls, glossary_path: str,
+                      extracted_json: Optional[str] = None) -> "PinyinOpthCorrector":
+        """从口语术语库（markdown）构建纠错器。
+
+        若同目录存在 ophth_terms_extracted.json（眼科教材提取术语），
+        会自动作为第二数据源融合进来；也可用 extracted_json 显式指定。
+        传 extracted_json="" 可关闭自动加载。
+        """
         corrector = cls()
         corrector._load_from_file(glossary_path)
+
+        base_dir = os.path.dirname(os.path.abspath(glossary_path))
+
+        # 并入既有 term_pinyin_list.json 里的口语 curation（含模板/范例提取的
+        # 术语片段），确保重生成是纯增量、不丢已有口语词。
+        seed = os.path.join(base_dir, "term_pinyin_list.json")
+        if os.path.exists(seed):
+            corrector._seed_from_pinyin_list(seed)
+
+        if extracted_json is None:
+            sibling = os.path.join(base_dir, "ophth_terms_extracted.json")
+            extracted_json = sibling if os.path.exists(sibling) else ""
+        if extracted_json and os.path.exists(extracted_json):
+            corrector._load_from_json(extracted_json)
+
         corrector._build_index()
         return corrector
+
+    def _seed_from_pinyin_list(self, path: str):
+        """把既有导出的术语拼音表当作口语种子并入（两层都进）。"""
+        try:
+            with open(path, encoding="utf-8") as f:
+                data = json.load(f)
+        except (json.JSONDecodeError, OSError):
+            return
+        added = 0
+        for entry in data:
+            term = (entry.get("term") or "").strip()
+            if len(term) < 2 or not re.search(r"[一-鿿]", term):
+                continue
+            if term not in self.term_set:
+                self.term_set.add(term)
+                added += 1
+            self.llm_term_set.add(term)
+        print(f"[拼音纠错器] 既有术语表种子: {os.path.basename(path)} → +{added}")
+
+    def _load_from_json(self, path: str):
+        """融合教材提取术语（带 category）。
+
+        分层接入：
+          · 全部（含 ≥1 汉字的）术语 → LLM 兜底层（term_meta 记类别）
+          · 仅 ≥MIN_NEW_TERM_HAN 个汉字的术语 → 拼音规则层（防误纠）
+        纯英文缩写（0 汉字，如 AC/A）无法拼音纠错，跳过。
+        """
+        with open(path, encoding="utf-8") as f:
+            data = json.load(f)
+
+        added_llm = 0
+        added_pinyin = 0
+        skipped_abbr = 0
+        for entry in data:
+            term = (entry.get("term") or "").strip()
+            if not term:
+                continue
+            han = len(re.findall(r"[一-鿿]", term))
+            if han < 1:
+                skipped_abbr += 1
+                continue
+            category = (entry.get("category") or "").strip()
+            if term not in self.llm_term_set:
+                added_llm += 1
+            self.llm_term_set.add(term)
+            self.term_meta.setdefault(term, category)
+            # 拼音层只收长度安全的术语
+            if han >= self.MIN_NEW_TERM_HAN and term not in self.term_set:
+                self.term_set.add(term)
+                added_pinyin += 1
+
+        print(f"[拼音纠错器] 教材术语融合: {os.path.basename(path)} "
+              f"→ LLM层 +{added_llm}, 拼音层 +{added_pinyin} "
+              f"(跳过纯缩写 {skipped_abbr})")
 
     def _load_from_file(self, path: str):
         with open(path) as f:
@@ -151,6 +238,8 @@ class PinyinOpthCorrector:
             self.term_set.add(t)
 
         self._clean_terms()
+        # 口语术语同时进入 LLM 兜底层
+        self.llm_term_set |= self.term_set
         print(f"[拼音纠错器] 术语库加载: {len(self.term_set)} 个标准术语")
 
     def _extra_terms(self) -> List[str]:
@@ -545,12 +634,48 @@ class PinyinOpthCorrector:
 
         return term_list
 
-    def format_term_list_for_prompt(self, max_terms: int = 200) -> str:
-        """格式化为 LLM prompt 可用的术语参考表"""
-        term_list = self.export_term_pinyin_list()
+    def _term_pinyin_clean(self, term: str) -> str:
+        py = self._get_pinyin_sequence(term)
+        if not py:
+            return ""
+        return " ".join(self._pinyin_strip_tone(p) for p in py)
+
+    def _select_relevant_terms(self, asr_text: str, terms: List[str],
+                               max_terms: int) -> List[str]:
+        """按与 ASR 文本的汉字重叠度挑选最相关术语。
+
+        LLM 层有上千条术语，无法整表塞进 prompt。这里按输入文本里出现的
+        汉字筛出最相关的子集，让全量词表「按需可达」而非被截断。
+        """
+        chars = set(asr_text)
+        scored = []
+        for t in terms:
+            overlap = sum(1 for c in set(t) if c in chars)
+            if overlap:
+                scored.append((overlap, len(t), t))
+        # 重叠多的优先，其次长词优先（更具体、误纠风险低）
+        scored.sort(key=lambda x: (-x[0], -x[1]))
+        relevant = [t for _, _, t in scored[:max_terms]]
+        return relevant if relevant else terms[:max_terms]
+
+    def format_term_list_for_prompt(self, max_terms: int = 200,
+                                    asr_text: Optional[str] = None) -> str:
+        """格式化为 LLM prompt 可用的术语参考表（含类别标注）。
+
+        传入 asr_text 时按相关性挑选术语，否则取前 max_terms 条。
+        """
+        terms = sorted(self.llm_term_set) if self.llm_term_set \
+            else sorted(self.term_pinyin.keys())
+        if asr_text:
+            terms = self._select_relevant_terms(asr_text, terms, max_terms)
+        else:
+            terms = terms[:max_terms]
         lines = []
-        for t in term_list[:max_terms]:
-            lines.append(f"  {t['term']} (拼音: {t['pinyin']})")
+        for t in terms:
+            py = self._term_pinyin_clean(t)
+            cat = self.term_meta.get(t, "")
+            tag = f" [{cat}]" if cat else ""
+            lines.append(f"  {t} (拼音: {py}){tag}")
         return "\n".join(lines)
 
     # ================================================================
@@ -586,7 +711,7 @@ class PinyinOpthCorrector:
 
         client: openai.OpenAI(base_url="http://localhost:8080/v1", api_key="local")
         """
-        term_list = self.format_term_list_for_prompt(max_terms)
+        term_list = self.format_term_list_for_prompt(max_terms, asr_text=asr_text)
         prompt = self.LLM_CORRECT_PROMPT.format(
             term_list=term_list,
             asr_text=asr_text,
@@ -616,7 +741,10 @@ if __name__ == "__main__":
     print("=" * 60)
     corrector = PinyinOpthCorrector.from_glossary(glossary_path)
 
-    # 导出术语拼音表
+    print(f"\n分层术语统计：拼音规则层 {len(corrector.term_set)} 条 | "
+          f"LLM 兜底层 {len(corrector.llm_term_set)} 条")
+
+    # 导出拼音规则层术语表（term_pinyin_list.json = 拼音层）
     term_list = corrector.export_term_pinyin_list("term_pinyin_list.json")
 
     print("\n" + "=" * 60)
